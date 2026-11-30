@@ -66394,7 +66394,6 @@
     "happy_hour": {
       "days": [
         0,
-        1,
         5,
         6
       ],
@@ -66409,13 +66408,13 @@
           ],
           "start": "15:00",
           "end": "17:00",
-          "label": "Happy hour (opens 3pm)"
+          "label": "Tue-Thu (after opening)"
         },
         {
           "days": [
             1
           ],
-          "start": "17:00",
+          "start": "12:00",
           "end": "21:00",
           "label": "Monday open to close"
         }
@@ -66428,13 +66427,13 @@
           "name": "Lager",
           "price": "$6",
           "category": "drink",
-          "description": "Draft lager"
+          "description": "Happy hour lager"
         },
         {
           "name": "Pineapple daiquiri",
           "price": "$8",
           "category": "drink",
-          "description": "Happy hour price"
+          "description": "Cocktail"
         },
         {
           "name": "Aperol spritz",
@@ -66446,7 +66445,7 @@
           "name": "House wine",
           "price": "$8/12",
           "category": "drink",
-          "description": "5oz / 8oz pour"
+          "description": "5oz/8oz pour"
         },
         {
           "name": "Negroni",
@@ -66458,7 +66457,7 @@
           "name": "Olives",
           "price": "$3",
           "category": "food",
-          "description": "Happy hour price"
+          "description": "Happy hour olives"
         },
         {
           "name": "Meatball",
@@ -66470,25 +66469,25 @@
           "name": "Garlic toast",
           "price": "$3",
           "category": "food",
-          "description": "Happy hour price"
+          "description": "Garlic toast"
         },
         {
           "name": "Anchovy toast",
           "price": "$7",
           "category": "food",
-          "description": "Happy hour price"
+          "description": "Anchovy toast"
         },
         {
           "name": "Meatball sliders",
           "price": "$10",
           "category": "food",
-          "description": "Happy hour price"
+          "description": "Meatball sliders"
         },
         {
           "name": "Caesar",
           "price": "$12",
           "category": "food",
-          "description": "Happy hour price"
+          "description": "Caesar salad"
         },
         {
           "name": "Cacio e pepe",
@@ -66523,7 +66522,7 @@
       ]
     },
     "cover_image": null,
-    "last_synced_at": "2026-10-26"
+    "last_synced_at": "2026-11-30"
   },
   {
     "place_id": null,
