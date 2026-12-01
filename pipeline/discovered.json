@@ -4992,17 +4992,17 @@
       "extra_windows": [
         {
           "days": [
-            6,
-            0
+            0,
+            6
           ],
           "start": "17:00",
           "end": "19:00",
-          "label": "Saturday & Sunday"
+          "label": "Weekend happy hour"
         }
       ],
       "verified": false,
       "verified_source": null,
-      "source_url": "http://redheadscafe.com/menu/",
+      "source_url": "https://redheadscafe.com/wp-content/uploads/2026/02/Food-happy-hour.jpg",
       "deals": [
         {
           "name": "Draft Asahi Super Dry",
@@ -5029,63 +5029,63 @@
           "description": "12oz"
         },
         {
-          "name": "House Wine (White/Red)",
+          "name": "House Wine (white/red)",
           "price": "$7.00",
           "category": "drink",
           "description": "5oz"
         },
         {
-          "name": "Aizu Homare Premium Dry (Sake)",
+          "name": "Aizu Homare Premium Dry Sake",
           "price": "$7.50",
           "category": "drink",
           "description": "5oz"
         },
         {
           "name": "Takoyaki",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": "4pcs"
+          "description": "4pcs; dine-in only"
         },
         {
           "name": "Miso pork katsu skewer",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": "2pcs"
+          "description": "2pcs; dine-in only"
         },
         {
           "name": "Osaka style pork katsu skewer",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": "2pcs"
+          "description": "2pcs; dine-in only"
         },
         {
           "name": "Chicken karaage",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": "3pcs"
+          "description": "3pcs; dine-in only"
         },
         {
           "name": "Mini katsu curry rice",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": ""
+          "description": "Dine-in only"
         },
         {
           "name": "Mini karaage curry rice",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": ""
+          "description": "Dine-in only"
         },
         {
           "name": "Nori-shio potato",
-          "price": "$5.00",
+          "price": "$5 ea",
           "category": "food",
-          "description": ""
+          "description": "Dine-in only"
         }
       ]
     },
     "cover_image": null,
-    "last_synced_at": "2026-11-08"
+    "last_synced_at": "2026-12-01"
   },
   {
     "place_id": null,
@@ -70770,47 +70770,49 @@
         1,
         2,
         3,
-        4
+        4,
+        5,
+        6
       ],
-      "start": "21:00",
-      "end": "23:30",
+      "start": "17:00",
+      "end": "18:00",
       "verified": false,
       "verified_source": null,
       "source_url": "https://guu-izakaya.com/Davie_QR",
       "deals": [
         {
           "name": "Sapporo Draft",
-          "price": "$6 pint / $18 pitcher",
+          "price": "$6 pint, $18 pitcher",
           "category": "drink",
           "description": "16oz pint or 60oz pitcher"
         },
         {
           "name": "Draft Seasonal Beer",
-          "price": "$7.5 pint / $21 pitcher",
+          "price": "$7.5 pint, $21 pitcher",
           "category": "drink",
-          "description": "16oz pint or 60oz pitcher; ask your server"
+          "description": "16oz pint or 60oz pitcher; ask server"
         },
         {
           "name": "House White Wine",
           "price": "$6 / 5oz, $16.5 / 16oz",
           "category": "drink",
-          "description": "House white wine"
+          "description": "5oz or 16oz"
         },
         {
           "name": "House Red Wine",
           "price": "$6 / 5oz, $16.5 / 16oz",
           "category": "drink",
-          "description": "House red wine"
+          "description": "5oz or 16oz"
         },
         {
           "name": "Sparkling Red Sangria",
-          "price": "$8 glass / $30 pitcher",
+          "price": "$8 glass, $30 pitcher",
           "category": "drink",
           "description": "200ml glass or 800ml pitcher"
         },
         {
           "name": "Sparkling White Sangria",
-          "price": "$8 glass / $30 pitcher",
+          "price": "$8 glass, $30 pitcher",
           "category": "drink",
           "description": "200ml glass or 800ml pitcher"
         },
@@ -70818,7 +70820,7 @@
           "name": "Kita no Shizuku Sake",
           "price": "$22 / 9oz, $39 / 16oz",
           "category": "drink",
-          "description": "Sake from Fukushima"
+          "description": "Fukushima sake"
         },
         {
           "name": "Happy Tequila Shot",
@@ -70836,18 +70838,29 @@
           "name": "3 Kinds Assorted Oden",
           "price": "$10",
           "category": "food",
-          "description": "Your pick (no more than two of each item) or chef's pick"
+          "description": "Your pick (max two of each item) or chef's pick"
         }
       ],
       "extra_windows": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "21:00",
+          "end": "23:30",
+          "label": "Late night"
+        },
         {
           "days": [
             5,
             6
           ],
           "start": "21:00",
-          "end": "01:00",
-          "label": "Fri-Sat happy hour until close"
+          "end": "00:30",
+          "label": "Late night"
         },
         {
           "days": [
@@ -70855,11 +70868,11 @@
           ],
           "start": "17:00",
           "end": "22:30",
-          "label": "Sunday all-day happy hour"
+          "label": "Sunday all day"
         }
       ]
     },
-    "last_synced_at": "2026-11-16",
+    "last_synced_at": "2026-12-01",
     "cover_image": {
       "url": "https://guu-izakaya.com/wp-content/uploads/2017/01/cropped-Kobachi_0084.jpg",
       "credit_name": "Guu Davie",
