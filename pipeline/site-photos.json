@@ -3468,6 +3468,67 @@
       ]
     }
   },
+  "bonterra-trattoria": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://bonterra.ca/",
+      "https://bonterra.ca/location/",
+      "https://bonterra.ca/private-dining/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-66-940x627.jpg",
+      "page": "https://bonterra.ca/private-dining/",
+      "w": 940,
+      "h": 627
+    },
+    "gallery": [
+      {
+        "url": "https://bonterra.ca/wp-content/uploads/2023/01/Justine_Milton_Photography-110-940x705.jpg",
+        "page": "https://bonterra.ca/private-dining/",
+        "w": 940,
+        "h": 705
+      },
+      {
+        "url": "https://bonterra.ca/wp-content/uploads/2025/10/jamellematt_film_wedding_calgary_church_italian_outdoorreception_timeless_35mm_120_elegant_canadianweddingphotographer_photographybytaiya134-940x689.jpg",
+        "page": "https://bonterra.ca/private-dining/",
+        "w": 940,
+        "h": 689
+      },
+      {
+        "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-31-940x627.jpg",
+        "page": "https://bonterra.ca/private-dining/",
+        "w": 940,
+        "h": 627
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "e25944605028",
+      "rejected": [
+        {
+          "url": "https://bonterra.ca/wp-content/uploads/2023/01/KarinaJared_Previews-96.jpg",
+          "why": "wedding event photo, people as subject"
+        },
+        {
+          "url": "https://bonterra.ca/wp-content/uploads/2025/10/CalgaryWeddingPhotography-SueMoodiePhotography-PereraCohenWedding-Bonterra-SneakPeeks-95-940x627.jpg",
+          "why": "wedding event, group gathering, people as subject"
+        },
+        {
+          "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-115-940x627.jpg",
+          "why": "wedding ceremony, event photo with people as subject"
+        },
+        {
+          "url": "https://bonterra.ca/wp-content/uploads/2025/10/CalgaryWeddingPhotography-SueMoodiePhotography-PereraCohenWedding-Bonterra-SneakPeeks-72-940x627.jpg",
+          "why": "group photo, people posed as subject"
+        },
+        {
+          "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-34-940x627.jpg",
+          "why": "close-up of people socializing, people as subject"
+        }
+      ]
+    }
+  },
   "boomers-bar-grill-coquitlam": {
     "checked_at": "2026-11-24",
     "pages": [
@@ -13118,6 +13179,15 @@
       ]
     }
   },
+  "kildares-ale-house": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://kildares.ca/"
+    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": []
+  },
   "kilt-caber-ale-house": {
     "checked_at": "2026-11-20",
     "pages": [
@@ -14960,6 +15030,52 @@
       "rejected": []
     }
   },
+  "lorette-brasserie": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://lorettebrasserie.com/",
+      "https://lorettebrasserie.com/about/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-guests.jpg",
+      "page": "https://lorettebrasserie.com/about/",
+      "w": 834,
+      "h": 991
+    },
+    "gallery": [
+      {
+        "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-5.webp",
+        "page": "https://lorettebrasserie.com/",
+        "w": 2000,
+        "h": 1333
+      },
+      {
+        "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-restaurant-seating.jpg",
+        "page": "https://lorettebrasserie.com/",
+        "w": 2048,
+        "h": 1152
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "e97c3eff35d7",
+      "rejected": [
+        {
+          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/lorette_head-chef_shane.webp",
+          "why": "chef portrait"
+        },
+        {
+          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-6.webp",
+          "why": "black and white"
+        },
+        {
+          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/lorette-header-2.jpg",
+          "why": "near-duplicate of photo4"
+        }
+      ]
+    }
+  },
   "los-cuervos-taqueria-cantina": {
     "checked_at": "2026-10-24",
     "pages": [
@@ -15305,6 +15421,69 @@
         {
           "url": "http://static1.squarespace.com/static/69795b8fe9e88923f278e047/t/6a04d71514478b145ff8e7db/1778702101320/Untitled+design+%283%29.png?format=1500w",
           "why": "blank/failed image, no content visible"
+        }
+      ]
+    }
+  },
+  "lusi-yyc-italian-kitchen-pizzeria": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://www.lusiyyc.ca/",
+      "https://www.lusiyyc.ca/about-1",
+      "https://www.lusiyyc.ca/events"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4148_1792003042.jpg?width=2400&optimize=medium",
+      "page": "https://www.lusiyyc.ca/",
+      "w": 1152,
+      "h": 1440
+    },
+    "gallery": [
+      {
+        "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/2026-10-14_12-35-03_1792002913.jpg?width=2400&dpr=1",
+        "page": "https://www.lusiyyc.ca/",
+        "w": 1152,
+        "h": 1440
+      },
+      {
+        "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4070_1792003009.jpg?width=2400&optimize=medium",
+        "page": "https://www.lusiyyc.ca/",
+        "w": 1152,
+        "h": 1440
+      },
+      {
+        "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_0063_1772232220.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+        "page": "https://www.lusiyyc.ca/",
+        "w": 1152,
+        "h": 1440
+      },
+      {
+        "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_9609_1772232454.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+        "page": "https://www.lusiyyc.ca/",
+        "w": 1152,
+        "h": 1440
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "e264a1858123",
+      "rejected": [
+        {
+          "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/family_caricature%20%281%29_1742671508.JPG?width=2400&optimize=medium",
+          "why": "illustration/clip art, not real venue photo"
+        },
+        {
+          "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/2026-03-05_13-46-46_1772743635.png?width=2400&dpr=1",
+          "why": "logo, text-heavy parking information graphic"
+        },
+        {
+          "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4424_1792003086.jpg?width=2400&optimize=medium",
+          "why": "close-up focus on person's hand cutting meat"
+        },
+        {
+          "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4690_1792003146.jpg?width=2400&optimize=medium",
+          "why": "people (holding drinks) are the subject"
         }
       ]
     }
@@ -16792,6 +16971,58 @@
       ]
     }
   },
+  "mille-restaurant-cafe": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://milleyyc.ca/",
+      "https://milleyyc.ca/events/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-34853489573453.jpg",
+      "page": "https://milleyyc.ca/events/",
+      "w": 2200,
+      "h": 1699
+    },
+    "gallery": [
+      {
+        "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-457843753495.jpg",
+        "page": "https://milleyyc.ca/",
+        "w": 1500,
+        "h": 1229
+      },
+      {
+        "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-438957843543534.jpg",
+        "page": "https://milleyyc.ca/",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-3498534754354375.jpg",
+        "page": "https://milleyyc.ca/",
+        "w": 1400,
+        "h": 1400
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "dd7bc86b0997",
+      "rejected": [
+        {
+          "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-348953457345345.jpg",
+          "why": "people as subject (hands/toast gesture)"
+        },
+        {
+          "url": "https://milleyyc.ca/wp-content/uploads/2025/07/Mille-Pre-Launch.jpg",
+          "why": "staff portrait"
+        },
+        {
+          "url": "https://milleyyc.ca/wp-content/uploads/2025/07/MICHAEL-GORDON-1.jpg",
+          "why": "chef portrait"
+        }
+      ]
+    }
+  },
   "milltown-bar-grill": {
     "checked_at": "2026-10-24",
     "pages": [
@@ -16975,6 +17206,70 @@
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5893aaaccd0f68ddeaf2184c/1560959879987-1P6M7UWPMLCGY7N113KZ/IMG_5355.jpg",
           "why": "near-duplicate of photo1, same grilled meat close-up"
+        }
+      ]
+    }
+  },
+  "ministere-of-seafood": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://ministereofseafood.ca/",
+      "https://ministereofseafood.ca/about-us"
+    ],
+    "cover_problem": "dark",
+    "cover": {
+      "url": "https://img1.wsimg.com/isteam/getty/2150984777/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1209,h:804",
+      "page": "https://ministereofseafood.ca/",
+      "w": 1209,
+      "h": 804
+    },
+    "gallery": [
+      {
+        "url": "https://img1.wsimg.com/isteam/stock/3779/:/rs=w:1535,m",
+        "page": "https://ministereofseafood.ca/",
+        "w": 1535,
+        "h": 1023
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/stock/11858/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1535,m",
+        "page": "https://ministereofseafood.ca/",
+        "w": 1535,
+        "h": 1020
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/getty/1333565619/:/rs=w:1209",
+        "page": "https://ministereofseafood.ca/",
+        "w": 1209,
+        "h": 807
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/stock/wNazqPB/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:1209,h:605,cg:true",
+        "page": "https://ministereofseafood.ca/about-us",
+        "w": 1209,
+        "h": 605
+      },
+      {
+        "url": "https://img1.wsimg.com/isteam/stock/Npeb97k/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:1209,h:605,cg:true",
+        "page": "https://ministereofseafood.ca/about-us",
+        "w": 1209,
+        "h": 605
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "815e460f35c8",
+      "rejected": [
+        {
+          "url": "https://img1.wsimg.com/isteam/ip/03823c53-15c8-4825-bc76-ab989ec17d3a/Untitled%20design%20(2)-3089832.png/:/rs=w:1209",
+          "why": "people (hands) as subject"
+        },
+        {
+          "url": "https://img1.wsimg.com/isteam/ip/03823c53-15c8-4825-bc76-ab989ec17d3a/Flyer%20-%20Half%20Price%20Wine%20Bottles%20Every%20Tuesday%20.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1209,cg:true",
+          "why": "promotional flyer with text and non-venue space"
+        },
+        {
+          "url": "https://img1.wsimg.com/isteam/ip/03823c53-15c8-4825-bc76-ab989ec17d3a/3-course%20menu%20social%20media%20post.png/:/rs=w:1209,h:1209,cg:true,m/cr=w:1209,h:1209",
+          "why": "menu with mostly text"
         }
       ]
     }
@@ -20743,6 +21038,62 @@
         {
           "url": "https://static.wixstatic.com/media/5c106d_d074684ccee043f89316db643d65a1bc~mv2.jpg/v1/crop/x_0,y_33,w_550,h_375/fill/w_660,h_450,al_c,lg_1,q_80,enc_avif,quality_auto/PureDelightCaf%C3%A9_PrawnPapayaSalad_550x440.jpg",
           "why": "near-duplicate of photo1"
+        }
+      ]
+    }
+  },
+  "quattro-restaurant": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://quattrorestaurants.com/",
+      "https://quattrorestaurants.com/about-us/",
+      "https://quattrorestaurants.com/wp-content/uploads/2025/05/home-gallery-4.webp",
+      "https://quattrorestaurants.com/wp-content/uploads/2025/05/CTA-gallery-1.webp"
+    ],
+    "cover_problem": "graphic",
+    "cover": {
+      "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/9D3FA605-C086-49D3-8B98-6C4CDAF0D014.png",
+      "page": "https://quattrorestaurants.com/",
+      "w": 1536,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/home-banner-bg.webp",
+        "page": "https://quattrorestaurants.com/",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/IMG_1302.jpg",
+        "page": "https://quattrorestaurants.com/",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/locally-img.webp",
+        "page": "https://quattrorestaurants.com/",
+        "w": 2000,
+        "h": 2000
+      },
+      {
+        "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/Group-img.webp",
+        "page": "https://quattrorestaurants.com/",
+        "w": 2560,
+        "h": 2560
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "0681155cce52",
+      "rejected": [
+        {
+          "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/Untitled_design_29-transformed-1024x1024-1.webp",
+          "why": "staff/chef portrait"
+        },
+        {
+          "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/thierrybastian-1024x1024-1.png",
+          "why": "chef headshot"
         }
       ]
     }
@@ -27145,6 +27496,74 @@
       ]
     }
   },
+  "the-inn-on-officers-garden": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://theinncalgary.com/",
+      "https://theinncalgary.com/dining-room/",
+      "https://theinncalgary.com/events/",
+      "https://theinncalgary.com/wedding-venues/"
+    ],
+    "cover_problem": "graphic",
+    "cover": {
+      "url": "https://theinncalgary.com/wp-content/uploads/2025/09/tree-scaled-e1689867827419.webp",
+      "page": "https://theinncalgary.com/dining-room/",
+      "w": 2160,
+      "h": 1440
+    },
+    "gallery": [
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2026/10/diamond-lounge-1-scaled.png",
+        "page": "https://theinncalgary.com/",
+        "w": 2560,
+        "h": 1429
+      },
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2025/08/DSC09150-HDR.webp",
+        "page": "https://theinncalgary.com/",
+        "w": 1440,
+        "h": 962
+      },
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2025/08/DSC09336-HDR.webp",
+        "page": "https://theinncalgary.com/",
+        "w": 1440,
+        "h": 962
+      },
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2025/09/P1050633-scaled.webp",
+        "page": "https://theinncalgary.com/dining-room/",
+        "w": 2560,
+        "h": 1707
+      },
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2025/09/slide-show-2.png",
+        "page": "https://theinncalgary.com/",
+        "w": 1440,
+        "h": 822
+      },
+      {
+        "url": "https://theinncalgary.com/wp-content/uploads/2025/09/slide-show-3.png",
+        "page": "https://theinncalgary.com/",
+        "w": 1440,
+        "h": 822
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "c64ae37d7231",
+      "rejected": [
+        {
+          "url": "https://theinncalgary.com/wp-content/uploads/2025/08/DSC09189-HDR.webp",
+          "why": "near-duplicate of photo2"
+        },
+        {
+          "url": "https://theinncalgary.com/wp-content/uploads/2025/09/slide-show-1.png",
+          "why": "pergola arch with painted text sign graphic"
+        }
+      ]
+    }
+  },
   "the-italian-osteria-cheesebar": {
     "checked_at": "2026-11-24",
     "pages": [
@@ -29973,6 +30392,199 @@
       ]
     }
   },
+  "toscana-italian-grill": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://toscanagrill.ca/",
+      "https://toscanagrill.ca/private-dining",
+      "https://toscanagrill.ca/restaurant-menu"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
+      "page": "https://toscanagrill.ca/",
+      "w": 819,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+        "page": "https://toscanagrill.ca/",
+        "w": 837,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+        "page": "https://toscanagrill.ca/",
+        "w": 512,
+        "h": 512
+      },
+      {
+        "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 512,
+        "h": 512
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "15b08b4d4f51",
+      "rejected": [
+        {
+          "url": "https://framerusercontent.com/images/iCSzDKJmvoy9cAa79Gm2KKdCon8.jpeg?scale-down-to=1024&width=794&height=1123",
+          "why": "promotional flyer with mostly text"
+        },
+        {
+          "url": "https://framerusercontent.com/images/5vlG3r0lSzntsM3OYqPg60fHcU.webp?scale-down-to=1024&width=1600&height=2000",
+          "why": "crowd event photo with staff"
+        },
+        {
+          "url": "https://framerusercontent.com/images/No3T8fDYDfl4VMudH3GIEUJg.png?scale-down-to=1024&width=1792&height=2240",
+          "why": "gift card promotion mostly text"
+        },
+        {
+          "url": "https://framerusercontent.com/images/cqYP5lTj2lQUA42V18i4zEN6bfM.jpg?scale-down-to=1024&width=3024&height=4032",
+          "why": "near-duplicate dining room, less inviting than photo6"
+        }
+      ]
+    }
+  },
+  "toscana-italian-grill-mahogany": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://toscanagrill.ca/",
+      "https://toscanagrill.ca/private-dining",
+      "https://toscanagrill.ca/restaurant-menu"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
+      "page": "https://toscanagrill.ca/private-dining",
+      "w": 768,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+        "page": "https://toscanagrill.ca/",
+        "w": 837,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
+        "page": "https://toscanagrill.ca/",
+        "w": 819,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/cqYP5lTj2lQUA42V18i4zEN6bfM.jpg?scale-down-to=1024&width=3024&height=4032",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+        "page": "https://toscanagrill.ca/",
+        "w": 512,
+        "h": 512
+      },
+      {
+        "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 512,
+        "h": 512
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "ff315f3e176b",
+      "rejected": [
+        {
+          "url": "https://framerusercontent.com/images/iCSzDKJmvoy9cAa79Gm2KKdCon8.jpeg?scale-down-to=1024&width=794&height=1123",
+          "why": "promotional flyer, mostly text"
+        },
+        {
+          "url": "https://framerusercontent.com/images/5vlG3r0lSzntsM3OYqPg60fHcU.webp?scale-down-to=1024&width=1600&height=2000",
+          "why": "event photo of crowd posing"
+        },
+        {
+          "url": "https://framerusercontent.com/images/No3T8fDYDfl4VMudH3GIEUJg.png?scale-down-to=1024&width=1792&height=2240",
+          "why": "gift card promotion, mostly text"
+        }
+      ]
+    }
+  },
+  "toscana-italian-grill-on-10th": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://toscanagrill.ca/",
+      "https://toscanagrill.ca/private-dining",
+      "https://toscanagrill.ca/restaurant-menu"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
+      "page": "https://toscanagrill.ca/private-dining",
+      "w": 768,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+        "page": "https://toscanagrill.ca/",
+        "w": 837,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
+        "page": "https://toscanagrill.ca/",
+        "w": 819,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/cqYP5lTj2lQUA42V18i4zEN6bfM.jpg?scale-down-to=1024&width=3024&height=4032",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+        "page": "https://toscanagrill.ca/",
+        "w": 512,
+        "h": 512
+      },
+      {
+        "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+        "page": "https://toscanagrill.ca/private-dining",
+        "w": 512,
+        "h": 512
+      }
+    ],
+    "review": {
+      "at": "2026-12-02",
+      "key": "ff315f3e176b",
+      "rejected": [
+        {
+          "url": "https://framerusercontent.com/images/iCSzDKJmvoy9cAa79Gm2KKdCon8.jpeg?scale-down-to=1024&width=794&height=1123",
+          "why": "promo flyer, mostly text"
+        },
+        {
+          "url": "https://framerusercontent.com/images/5vlG3r0lSzntsM3OYqPg60fHcU.webp?scale-down-to=1024&width=1600&height=2000",
+          "why": "crowd event photo, people posing"
+        },
+        {
+          "url": "https://framerusercontent.com/images/No3T8fDYDfl4VMudH3GIEUJg.png?scale-down-to=1024&width=1792&height=2240",
+          "why": "gift card promo, mostly text"
+        }
+      ]
+    }
+  },
   "trading-post-brewery-tasting-room": {
     "checked_at": "2026-11-24",
     "pages": [
@@ -30791,6 +31403,34 @@
         {
           "url": "https://images.squarespace-cdn.com/content/v1/66b27ba14653a20d731e1c95/e22f84c5-9af7-4ec3-b22c-2a470a673ca2/small+sgt+pep.jpg",
           "why": "branded pizza box with venue name"
+        }
+      ]
+    }
+  },
+  "walnut-grove-pub-bistro": {
+    "checked_at": "2026-12-02",
+    "pages": [
+      "https://walnutgrovepubandbistro.ca/"
+    ],
+    "cover_problem": "shape",
+    "cover": {
+      "url": "https://walnutgrovepubandbistro.ca/img/night-packed.jpg",
+      "page": "https://walnutgrovepubandbistro.ca/",
+      "w": 2200,
+      "h": 1467
+    },
+    "gallery": [],
+    "review": {
+      "at": "2026-12-02",
+      "key": "46135eebf89a",
+      "rejected": [
+        {
+          "url": "https://walnutgrovepubandbistro.ca/img/night-karaoke.jpg",
+          "why": "people performance as primary subject"
+        },
+        {
+          "url": "https://walnutgrovepubandbistro.ca/img/night-cheers.jpg",
+          "why": "close-up of people/hands as primary subject"
         }
       ]
     }

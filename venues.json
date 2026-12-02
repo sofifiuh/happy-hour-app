@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-02-6aa0f96d",
+ "data_version": "2026-12-02-06dba14e",
  "venues": [
   {
    "id": "ancora",
@@ -8840,7 +8840,44 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2026/10/diamond-lounge-1-scaled.png",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2025/08/DSC09150-HDR.webp",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2025/08/DSC09336-HDR.webp",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2025/09/P1050633-scaled.webp",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/dining-room/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2025/09/slide-show-2.png",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://theinncalgary.com/wp-content/uploads/2025/09/slide-show-3.png",
+     "credit_name": "The Inn on Officers Garden",
+     "credit_url": "https://theinncalgary.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8934,9 +8971,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://theinncalgary.com/wp-content/uploads/2025/08/The-Inn-on-Officers-Garden-Facebook-Thumbnail.jpg",
+    "url": "https://theinncalgary.com/wp-content/uploads/2025/09/tree-scaled-e1689867827419.webp",
     "credit_name": "The Inn on Officers Garden",
-    "credit_url": "https://www.theinncalgary.com/?utm_source=Google&utm_medium=GMB",
+    "credit_url": "https://theinncalgary.com/dining-room/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
@@ -9058,7 +9095,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://walnutgrovepubandbistro.ca/img/p-longtable.jpg",
+    "url": "https://walnutgrovepubandbistro.ca/img/night-packed.jpg",
     "credit_name": "Walnut Grove Pub & Bistro",
     "credit_url": "https://walnutgrovepubandbistro.ca/",
     "source": "official_website"
@@ -9094,7 +9131,26 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://bonterra.ca/wp-content/uploads/2023/01/Justine_Milton_Photography-110-940x705.jpg",
+     "credit_name": "Bonterra Trattoria",
+     "credit_url": "https://bonterra.ca/private-dining/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://bonterra.ca/wp-content/uploads/2025/10/jamellematt_film_wedding_calgary_church_italian_outdoorreception_timeless_35mm_120_elegant_canadianweddingphotographer_photographybytaiya134-940x689.jpg",
+     "credit_name": "Bonterra Trattoria",
+     "credit_url": "https://bonterra.ca/private-dining/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-31-940x627.jpg",
+     "credit_name": "Bonterra Trattoria",
+     "credit_url": "https://bonterra.ca/private-dining/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9270,10 +9326,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/bonterra-trattoria.jpg",
+    "url": "https://bonterra.ca/wp-content/uploads/2018/04/JessicaJames-Photographik-66-940x627.jpg",
     "credit_name": "Bonterra Trattoria",
-    "credit_url": "https://maps.google.com/maps/contrib/110588301668649336962",
-    "source": "google_places"
+    "credit_url": "https://bonterra.ca/private-dining/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -9306,7 +9362,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+     "credit_name": "Toscana Italian Grill",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
+     "credit_name": "Toscana Italian Grill",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+     "credit_name": "Toscana Italian Grill",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+     "credit_name": "Toscana Italian Grill",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9360,10 +9441,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/toscana-italian-grill.jpg",
+    "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
     "credit_name": "Toscana Italian Grill",
-    "credit_url": "https://maps.google.com/maps/contrib/110102843100664673747",
-    "source": "google_places"
+    "credit_url": "https://toscanagrill.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -9396,7 +9477,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/home-banner-bg.webp",
+     "credit_name": "Quattro Restaurant",
+     "credit_url": "https://quattrorestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/IMG_1302.jpg",
+     "credit_name": "Quattro Restaurant",
+     "credit_url": "https://quattrorestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/locally-img.webp",
+     "credit_name": "Quattro Restaurant",
+     "credit_url": "https://quattrorestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/Group-img.webp",
+     "credit_name": "Quattro Restaurant",
+     "credit_url": "https://quattrorestaurants.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9506,9 +9612,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://quattrorestaurants.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-1.57.54-PM.png",
+    "url": "https://quattrorestaurants.com/wp-content/uploads/2025/05/9D3FA605-C086-49D3-8B98-6C4CDAF0D014.png",
     "credit_name": "Quattro Restaurant",
-    "credit_url": "http://quattrorestaurants.com/",
+    "credit_url": "https://quattrorestaurants.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
@@ -9542,7 +9648,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+     "credit_name": "Toscana Italian Grill Mahogany",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
+     "credit_name": "Toscana Italian Grill Mahogany",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/cqYP5lTj2lQUA42V18i4zEN6bfM.jpg?scale-down-to=1024&width=3024&height=4032",
+     "credit_name": "Toscana Italian Grill Mahogany",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+     "credit_name": "Toscana Italian Grill Mahogany",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+     "credit_name": "Toscana Italian Grill Mahogany",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9615,10 +9752,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/toscana-italian-grill-mahogany.jpg",
-    "credit_name": "S W",
-    "credit_url": "https://maps.google.com/maps/contrib/110395157859181800392",
-    "source": "google_places"
+    "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
+    "credit_name": "Toscana Italian Grill Mahogany",
+    "credit_url": "https://toscanagrill.ca/private-dining",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -9651,7 +9788,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://framerusercontent.com/images/snAkGt50vvh5SixrxN1OsvteLE.jpg?scale-down-to=1024&width=1080&height=1321",
+     "credit_name": "Toscana Italian Grill on 10th",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/HSskfSoCaew5ZWYsM93xbI8ts6Q.webp?scale-down-to=1024&width=4010&height=5013",
+     "credit_name": "Toscana Italian Grill on 10th",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/cqYP5lTj2lQUA42V18i4zEN6bfM.jpg?scale-down-to=1024&width=3024&height=4032",
+     "credit_name": "Toscana Italian Grill on 10th",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/GSUhyS9BKVBVoz65NoQwrMcFztc.png?scale-down-to=512&width=1080&height=1080",
+     "credit_name": "Toscana Italian Grill on 10th",
+     "credit_url": "https://toscanagrill.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://framerusercontent.com/images/RST5jawBiomxay8aee5dZo1j9g.jpg?scale-down-to=512&width=1280&height=1280",
+     "credit_name": "Toscana Italian Grill on 10th",
+     "credit_url": "https://toscanagrill.ca/private-dining",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9705,10 +9873,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/toscana-italian-grill-on-10th.jpg",
+    "url": "https://framerusercontent.com/images/JQHqy1vDQ09L0ra2HQ7VdHStBmQ.jpg?scale-down-to=1024&width=4284&height=5712",
     "credit_name": "Toscana Italian Grill on 10th",
-    "credit_url": "https://maps.google.com/maps/contrib/108967456400775117170",
-    "source": "google_places"
+    "credit_url": "https://toscanagrill.ca/private-dining",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -9741,7 +9909,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-5.webp",
+     "credit_name": "Lorette Brasserie",
+     "credit_url": "https://lorettebrasserie.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-restaurant-seating.jpg",
+     "credit_name": "Lorette Brasserie",
+     "credit_url": "https://lorettebrasserie.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9822,10 +10003,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/lorette-brasserie.jpg",
-    "credit_name": "PJLife",
-    "credit_url": "https://maps.google.com/maps/contrib/109897106554402829848",
-    "source": "google_places"
+    "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-guests.jpg",
+    "credit_name": "Lorette Brasserie",
+    "credit_url": "https://lorettebrasserie.com/about/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -9858,7 +10039,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://img1.wsimg.com/isteam/stock/3779/:/rs=w:1535,m",
+     "credit_name": "Ministere of seafood",
+     "credit_url": "https://ministereofseafood.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://img1.wsimg.com/isteam/stock/11858/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1535,m",
+     "credit_name": "Ministere of seafood",
+     "credit_url": "https://ministereofseafood.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://img1.wsimg.com/isteam/getty/1333565619/:/rs=w:1209",
+     "credit_name": "Ministere of seafood",
+     "credit_url": "https://ministereofseafood.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://img1.wsimg.com/isteam/stock/wNazqPB/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:1209,h:605,cg:true",
+     "credit_name": "Ministere of seafood",
+     "credit_url": "https://ministereofseafood.ca/about-us",
+     "source": "official_website"
+    },
+    {
+     "url": "https://img1.wsimg.com/isteam/stock/Npeb97k/:/cr=t:12.5%25,l:0%25,w:100%25,h:75%25/rs=w:1209,h:605,cg:true",
+     "credit_name": "Ministere of seafood",
+     "credit_url": "https://ministereofseafood.ca/about-us",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9925,7 +10137,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://img1.wsimg.com/isteam/ip/03823c53-15c8-4825-bc76-ab989ec17d3a/Instagram%20Post%20-%20Celebrate%20with%20Private%20Gather.png",
+    "url": "https://img1.wsimg.com/isteam/getty/2150984777/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1209,h:804",
     "credit_name": "Ministere of seafood",
     "credit_url": "https://ministereofseafood.ca/",
     "source": "official_website"
@@ -9961,7 +10173,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/2026-10-14_12-35-03_1792002913.jpg?width=2400&dpr=1",
+     "credit_name": "Lusi YYC Italian Kitchen & Pizzeria",
+     "credit_url": "https://www.lusiyyc.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4070_1792003009.jpg?width=2400&optimize=medium",
+     "credit_name": "Lusi YYC Italian Kitchen & Pizzeria",
+     "credit_url": "https://www.lusiyyc.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_0063_1772232220.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+     "credit_name": "Lusi YYC Italian Kitchen & Pizzeria",
+     "credit_url": "https://www.lusiyyc.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_9609_1772232454.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+     "credit_name": "Lusi YYC Italian Kitchen & Pizzeria",
+     "credit_url": "https://www.lusiyyc.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -10031,10 +10268,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/lusi-yyc-italian-kitchen-pizzeria.jpg",
+    "url": "https://e01c872aeb480807b371.cdn6.editmysite.com/uploads/b/e01c872aeb480807b3719538dde2805eff945c94ca22f6d67243a916dfeb0037/Z63_4148_1792003042.jpg?width=2400&optimize=medium",
     "credit_name": "Lusi YYC Italian Kitchen & Pizzeria",
-    "credit_url": "https://maps.google.com/maps/contrib/112831300351286908471",
-    "source": "google_places"
+    "credit_url": "https://www.lusiyyc.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
@@ -10067,7 +10304,26 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-457843753495.jpg",
+     "credit_name": "Mille Restaurant & Cafe",
+     "credit_url": "https://milleyyc.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-438957843543534.jpg",
+     "credit_name": "Mille Restaurant & Cafe",
+     "credit_url": "https://milleyyc.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-3498534754354375.jpg",
+     "credit_name": "Mille Restaurant & Cafe",
+     "credit_url": "https://milleyyc.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -10197,10 +10453,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/mille-restaurant-cafe.jpg",
+    "url": "https://milleyyc.ca/wp-content/uploads/2025/07/o-34853489573453.jpg",
     "credit_name": "Mille Restaurant & Cafe",
-    "credit_url": "https://maps.google.com/maps/contrib/116527433449066963834",
-    "source": "google_places"
+    "credit_url": "https://milleyyc.ca/events/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-02",
    "primary_type": null,
