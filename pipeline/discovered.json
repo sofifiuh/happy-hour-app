@@ -25,6 +25,1255 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "kildares-ale-house",
+    "name": "Kildares Ale House",
+    "formatted_address": "19369 Sheriff King St SW #1202, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.8779192,
+        "lng": -114.07147909999999
+      }
+    },
+    "formatted_phone_number": "(403) 719-0256",
+    "website": "http://www.kildares.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "16:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.kildares.ca/specials",
+      "deals": [
+        {
+          "name": "Pints",
+          "price": "$1.50 off",
+          "category": "drink",
+          "description": "All pints"
+        },
+        {
+          "name": "Wine",
+          "price": "$1.50 off",
+          "category": "drink",
+          "description": "Glasses of wine"
+        },
+        {
+          "name": "Well Highballs",
+          "price": "$1.50 off",
+          "category": "drink",
+          "description": "Well highballs"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "the-inn-on-officers-garden",
+    "name": "The Inn on Officers Garden",
+    "formatted_address": "150 Dieppe Drive SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0174264,
+        "lng": -114.1281897
+      }
+    },
+    "formatted_phone_number": "(587) 885-1995",
+    "website": "https://www.theinncalgary.com/?utm_source=Google&utm_medium=GMB",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://www.theinncalgary.com/specials",
+      "deals": [
+        {
+          "name": "Draft Beer",
+          "price": "$5",
+          "category": "drink",
+          "description": "14oz - Lieutenant's Lager or Officer's Ale"
+        },
+        {
+          "name": "Wine by the Glass",
+          "price": "$10",
+          "category": "drink",
+          "description": "Giorgio & Gianni Negroamaro or Serenissima Pinot Grigio"
+        },
+        {
+          "name": "Fries",
+          "price": "$5",
+          "category": "food",
+          "description": "Make it a poutine add $3"
+        },
+        {
+          "name": "Deep Fried Pickles",
+          "price": "$8",
+          "category": "food",
+          "description": "Served with ranch dipping sauce"
+        },
+        {
+          "name": "Spinach Dip and Chips",
+          "price": "$9",
+          "category": "food",
+          "description": "Warm spinach dip served with corn tortilla"
+        },
+        {
+          "name": "Cauliflower Bites",
+          "price": "$9",
+          "category": "food",
+          "description": "Fried crispy with house dipping sauce"
+        },
+        {
+          "name": "Wings",
+          "price": "$15",
+          "category": "food",
+          "description": "One pound of whole chicken wings tossed in parmesan with truffled garlic dip"
+        },
+        {
+          "name": "Pub Burger",
+          "price": "$13",
+          "category": "food",
+          "description": "Single patty with bacon, cheddar, lettuce, tomato and burger sauce on brioche bun, served with fries"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://theinncalgary.com/wp-content/uploads/2025/08/The-Inn-on-Officers-Garden-Facebook-Thumbnail.jpg",
+      "credit_name": "The Inn on Officers Garden",
+      "credit_url": "https://www.theinncalgary.com/?utm_source=Google&utm_medium=GMB",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "walnut-grove-pub-bistro",
+    "name": "Walnut Grove Pub & Bistro",
+    "formatted_address": "20470 88 Ave, Langley Twp, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.162227599999994,
+        "lng": -122.65501400000001
+      }
+    },
+    "formatted_phone_number": "(604) 513-8748",
+    "website": "https://walnutgrovepubandbistro.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://walnutgrovepubandbistro.ca/",
+      "deals": [
+        {
+          "name": "Value Beer Cans",
+          "price": "$5.49",
+          "category": "drink",
+          "description": "Pabst Blue Ribbon, Busch, Black Label Extra"
+        },
+        {
+          "name": "Domestic Beer Cans",
+          "price": "$5.89",
+          "category": "drink",
+          "description": "Molson Canadian, Budweiser, Coors Light, Old Style Pilsner"
+        },
+        {
+          "name": "Highballs",
+          "price": "$5.99 / $11.79",
+          "category": "drink",
+          "description": "1 oz / 2 oz"
+        },
+        {
+          "name": "House Wine",
+          "price": "$6.49",
+          "category": "drink",
+          "description": "Red or white, 6 oz"
+        },
+        {
+          "name": "Pork Dry Ribs",
+          "price": "$14.99",
+          "category": "food",
+          "description": "Dine-in only, no take-out"
+        },
+        {
+          "name": "Pita & Tzatziki",
+          "price": "$7.99",
+          "category": "food",
+          "description": "Dine-in only, no take-out"
+        },
+        {
+          "name": "Spinach & Artichoke Dip",
+          "price": "$15.99",
+          "category": "food",
+          "description": "Dine-in only, no take-out"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://walnutgrovepubandbistro.ca/img/p-longtable.jpg",
+      "credit_name": "Walnut Grove Pub & Bistro",
+      "credit_url": "https://walnutgrovepubandbistro.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "bonterra-trattoria",
+    "name": "Bonterra Trattoria",
+    "formatted_address": "1016 8 Street SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0434923,
+        "lng": -114.0812246
+      }
+    },
+    "formatted_phone_number": "(403) 262-8480",
+    "website": "http://bonterra.ca/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [
+        {
+          "days": [
+            0,
+            6
+          ],
+          "start": "16:00",
+          "end": "17:00",
+          "label": "Weekend afternoon"
+        },
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": null,
+          "label": "Late night"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://bonterra.ca/happy-hour",
+      "deals": [
+        {
+          "name": "House Made Focaccia",
+          "price": "$5",
+          "category": "food",
+          "description": "cultured butter"
+        },
+        {
+          "name": "Warm Nocellara Olives",
+          "price": "$5",
+          "category": "food",
+          "description": "pepper, lemon, rosemary, garlic"
+        },
+        {
+          "name": "Thick Cut Fries",
+          "price": "$5",
+          "category": "food",
+          "description": "truffle parmesan aioli"
+        },
+        {
+          "name": "Anchovy Toast",
+          "price": "$5",
+          "category": "food",
+          "description": "milk bread, lemon ricotta, chive, pickled shallot"
+        },
+        {
+          "name": "Arancini",
+          "price": "$5",
+          "category": "food",
+          "description": "spinach and pea, whipped goat cheese cream"
+        },
+        {
+          "name": "Chicory Greens",
+          "price": "$10",
+          "category": "food",
+          "description": "roasted grape, fennel, pecorino, pistachio vinaigrette"
+        },
+        {
+          "name": "Eggplant Parmesan",
+          "price": "$10",
+          "category": "food",
+          "description": "labneh, agrodolce calabrese, herb salad, pecorino"
+        },
+        {
+          "name": "Calamari",
+          "price": "$10",
+          "category": "food",
+          "description": "humboldt squid, fennel arugula salad, almond, pickled raisin, olive, tomato, aged balsamic"
+        },
+        {
+          "name": "Spaghetti Cacio e Pepe",
+          "price": "$15",
+          "category": "food",
+          "description": "pecorino, black pepper"
+        },
+        {
+          "name": "Linguine Lemone",
+          "price": "$15",
+          "category": "food",
+          "description": "lemon butter, grana padano"
+        },
+        {
+          "name": "Mushroom Risotto",
+          "price": "$15",
+          "category": "food",
+          "description": "mix mushrooms, grana padano"
+        },
+        {
+          "name": "Bonterra Burger",
+          "price": "$15",
+          "category": "food",
+          "description": "house ground beef, brioche bun, jalapeno bacon jam, american cheddar"
+        },
+        {
+          "name": "Wines by the Glass",
+          "price": "$4 off",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Draft Beer",
+          "price": "$6",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Bonterra Cocktails",
+          "price": "$12",
+          "category": "drink",
+          "description": "excluding diablo rosso"
+        },
+        {
+          "name": "Bottles of Wine",
+          "price": "50% off",
+          "category": "drink",
+          "description": "Under $100"
+        },
+        {
+          "name": "Spritz Flights",
+          "price": "$25",
+          "category": "drink",
+          "description": "flight of Luxardo Aperitivo, Luxardo Limoncello, St-Germain & Cocchi Gold Spritz"
+        },
+        {
+          "name": "BON-TIARA",
+          "price": "$5",
+          "category": "food",
+          "description": "signature mini charcuterie board served with wine"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "toscana-italian-grill",
+    "name": "Toscana Italian Grill",
+    "formatted_address": "8330 Macleod Trl SE #1B, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.979092099999995,
+        "lng": -114.06995459999999
+      }
+    },
+    "formatted_phone_number": "(403) 255-1212",
+    "website": "https://toscanagrill.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            2
+          ],
+          "start": "11:00",
+          "end": "22:00",
+          "label": "All-day happy hour"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://toscanagrill.ca/blog/best-happy-hour-in-calgary",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "quattro-restaurant",
+    "name": "Quattro Restaurant",
+    "formatted_address": "4319 Main St, Whistler, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.1175,
+        "lng": -122.9575
+      }
+    },
+    "formatted_phone_number": "(604) 905-4844",
+    "website": "http://quattrorestaurants.com/",
+    "happy_hour": {
+      "days": [
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "start": "17:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://quattrorestaurants.com/wp-content/uploads/2026/11/QuattroHappyHour-WEB.pdf",
+      "deals": [
+        {
+          "name": "Negroni",
+          "price": "$10",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Aperol Spritz",
+          "price": "$10",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Prosecco",
+          "price": "$5",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Peroni",
+          "price": "$5",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Wines",
+          "price": "$8",
+          "category": "drink",
+          "description": "6oz red or white"
+        },
+        {
+          "name": "Hiro Lake Wagyu Polpette",
+          "price": "$15",
+          "category": "food",
+          "description": "san marzano tomato, burrata cream"
+        },
+        {
+          "name": "Radicchio Bocconcini",
+          "price": "$6",
+          "category": "food",
+          "description": "prosciutto, sour cherry glaze"
+        },
+        {
+          "name": "Warm Sicilian Olives",
+          "price": "$8",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Mozzarella Di Bufala",
+          "price": "$15",
+          "category": "food",
+          "description": "olive oil sourdough, DOP buffalo mozzarella"
+        },
+        {
+          "name": "Affettati",
+          "price": "$22",
+          "category": "food",
+          "description": "30 month aged parma ham, soppressata, prosciutto cotto, tonnato, sourdough"
+        },
+        {
+          "name": "Spaghetti Quattro",
+          "price": "$16",
+          "category": "food",
+          "description": "italians only"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://quattrorestaurants.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-1.57.54-PM.png",
+      "credit_name": "Quattro Restaurant",
+      "credit_url": "http://quattrorestaurants.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "toscana-italian-grill-mahogany",
+    "name": "Toscana Italian Grill Mahogany",
+    "formatted_address": "7 Mahogany Plaza SE Unit 1370, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.898151299999995,
+        "lng": -113.9407737
+      }
+    },
+    "formatted_phone_number": "(403) 455-5050",
+    "website": "https://toscanagrill.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            2
+          ],
+          "start": "11:00",
+          "end": "22:00",
+          "label": "All-day happy hour"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://toscanagrill.ca/blog/best-happy-hour-in-calgary",
+      "deals": [
+        {
+          "name": "Wine bottles",
+          "price": "50% off",
+          "category": "drink",
+          "description": "Select bottles, Wednesday and Sunday"
+        },
+        {
+          "name": "Select wines",
+          "price": "30% off",
+          "category": "drink",
+          "description": "Thursday special"
+        },
+        {
+          "name": "Appetizers",
+          "price": "3 for 2",
+          "category": "food",
+          "description": "Thursday special"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "toscana-italian-grill-on-10th",
+    "name": "Toscana Italian Grill on 10th",
+    "formatted_address": "317 10 Ave SW #100, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0433478,
+        "lng": -114.06918119999999
+      }
+    },
+    "formatted_phone_number": "(403) 300-1414",
+    "website": "https://toscanagrill.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            2
+          ],
+          "start": "11:00",
+          "end": "22:00",
+          "label": "All-day"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://toscanagrill.ca/blog/best-happy-hour-in-calgary",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "lorette-brasserie",
+    "name": "Lorette Brasserie",
+    "formatted_address": "4359 Main St #102B, Whistler, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.1184636,
+        "lng": -122.9570417
+      }
+    },
+    "formatted_phone_number": "(604) 962-1808",
+    "website": "https://lorettebrasserie.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "17:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://lorettebrasserie.com/menu/",
+      "deals": [
+        {
+          "name": "East Coast Oysters",
+          "price": "$3ea",
+          "category": "food",
+          "description": "50% off"
+        },
+        {
+          "name": "West Coast Oysters",
+          "price": "$2.50ea",
+          "category": "food",
+          "description": "50% off"
+        },
+        {
+          "name": "Crémant de Bourgogne",
+          "price": "$7",
+          "category": "drink",
+          "description": "Bailly Lapierre glass, 50% off"
+        },
+        {
+          "name": "Champagne",
+          "price": "$19",
+          "category": "drink",
+          "description": "Louis Roederer glass, 50% off"
+        },
+        {
+          "name": "Two Sip Martini",
+          "price": "$5",
+          "category": "drink",
+          "description": "Gin or vodka with house vermouth"
+        },
+        {
+          "name": "L'Apéritif",
+          "price": "$9",
+          "category": "drink",
+          "description": "Alcohol-free PLACEBO"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "ministere-of-seafood",
+    "name": "Ministere of seafood",
+    "formatted_address": "1900 N Parallel Rd #124, Abbotsford, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.037478899999996,
+        "lng": -122.2304207
+      }
+    },
+    "formatted_phone_number": "(236) 483-0163",
+    "website": "https://ministereofseafood.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [
+        {
+          "days": [
+            2,
+            3
+          ],
+          "start": "17:00",
+          "end": null,
+          "label": "Half-price wine"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://ministereofseafood.ca/",
+      "deals": [
+        {
+          "name": "Fall Special",
+          "price": "25% off",
+          "category": "food",
+          "description": "25% off regular menu"
+        },
+        {
+          "name": "Fall Special",
+          "price": "25% off",
+          "category": "drink",
+          "description": "25% off regular menu"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://img1.wsimg.com/isteam/ip/03823c53-15c8-4825-bc76-ab989ec17d3a/Instagram%20Post%20-%20Celebrate%20with%20Private%20Gather.png",
+      "credit_name": "Ministere of seafood",
+      "credit_url": "https://ministereofseafood.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "lusi-yyc-italian-kitchen-pizzeria",
+    "name": "Lusi YYC Italian Kitchen & Pizzeria",
+    "formatted_address": "1772 33 St SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0381697,
+        "lng": -114.1352244
+      }
+    },
+    "formatted_phone_number": "(403) 455-5222",
+    "website": "http://www.lusiyyc.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.lusiyyc.ca/promos",
+      "deals": [
+        {
+          "name": "Select appetizers",
+          "price": "50% off",
+          "category": "food",
+          "description": "Barese Bruschetta, Sicilian Prawns, Marinated Olives"
+        },
+        {
+          "name": "House-crafted cocktails",
+          "price": "$4 off",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Domestic beers",
+          "price": "$4 off",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "White & red wines (6oz)",
+          "price": "$8",
+          "category": "drink",
+          "description": "Featured selections rotate every other month"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "mille-restaurant-cafe",
+    "name": "Mille Restaurant & Cafe",
+    "formatted_address": "1000 7 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0472658,
+        "lng": -114.08415679999999
+      }
+    },
+    "formatted_phone_number": "(403) 827-9784",
+    "website": "https://milleyyc.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "17:30",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://milleyyc.ca/wp-content/uploads/2026/11/MILLE_Drinks_Booklet_v1.4_Print.pdf",
+      "deals": [
+        {
+          "name": "House Red",
+          "price": "$6",
+          "category": "drink",
+          "description": "6oz glass"
+        },
+        {
+          "name": "House White",
+          "price": "$6",
+          "category": "drink",
+          "description": "6oz glass"
+        },
+        {
+          "name": "House Rosé",
+          "price": "$6",
+          "category": "drink",
+          "description": "6oz glass"
+        },
+        {
+          "name": "Prosecco",
+          "price": "$6",
+          "category": "drink",
+          "description": "6oz glass"
+        },
+        {
+          "name": "Peroni Nastro Azzurro",
+          "price": "$6",
+          "category": "drink",
+          "description": "12oz"
+        },
+        {
+          "name": "Aperol Spritz",
+          "price": "$12",
+          "category": "drink",
+          "description": "2oz"
+        },
+        {
+          "name": "Espresso Martini",
+          "price": "$15",
+          "category": "drink",
+          "description": "2oz"
+        },
+        {
+          "name": "Mille's Big Meatball",
+          "price": "$12",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Prosciutto Blueberry Balsamic Flatbread",
+          "price": "$15",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Calamari",
+          "price": "$12",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Olives",
+          "price": "$6",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Truffle Popcorn",
+          "price": "$8",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "House Wine & Prosecco Bottles",
+          "price": "½ off",
+          "category": "drink",
+          "description": "Wednesday special"
+        },
+        {
+          "name": "Peroni Nastro Azzurro",
+          "price": "$8",
+          "category": "drink",
+          "description": "Friday special, 16oz"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-02"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "prairie-dog-brewing",
     "name": "Prairie Dog Brewing",
     "formatted_address": "105D 58 Ave SE, Calgary, AB",
@@ -61931,61 +63180,61 @@
           "name": "Lime Margarita",
           "price": "$10",
           "category": "drink",
-          "description": "2oz Tequila Blanco, lime juice, simple syrup, salt rim. Substitute Mezcal +$3."
+          "description": "Tequila Blanco, lime juice, simple syrup, salt rim; 2oz. Mezcal substitute +$3"
         },
         {
           "name": "Jalapeño Margarita",
           "price": "$11",
           "category": "drink",
-          "description": "2oz Tequila Reposado, lime juice, house-made jalapeño simple syrup, jalapeño salt rim. Substitute Mezcal +$3; Don Julio or Casamigos Reposado +$5."
+          "description": "2oz Tequila Reposado, lime juice, house-made jalapeño simple syrup, jalapeño salt rim. Mezcal +$3; Don Julio Reposado or Casamigos Reposado +$5"
         },
         {
           "name": "Spicy Mango Margarita",
           "price": "$13",
           "category": "drink",
-          "description": "2oz Tequila Blanco, mango, lime juice, fire bitters, tajin rim. Substitute Mezcal +$3."
+          "description": "2oz Tequila Blanco, mango, lime juice, fire bitters, tajin rim. Mezcal +$3"
         },
         {
           "name": "Coconut Margarita",
           "price": "$11",
           "category": "drink",
-          "description": "2oz Tequila Blanco, lime juice, coconut. Substitute Mezcal +$3; Don Julio or Casamigos Reposado +$5."
+          "description": "2oz Tequila Blanco, lime juice, coconut. Mezcal +$3; Don Julio Reposado or Casamigos Reposado +$5"
         },
         {
           "name": "Guava Margarita",
           "price": "$13",
           "category": "drink",
-          "description": "2oz Tequila Blanco, guava, lime juice. Substitute Mezcal +$3."
+          "description": "2oz Tequila Blanco, guava, lime juice. Mezcal +$3"
         },
         {
           "name": "Passion Fruit Mezcal Margarita",
           "price": "$14",
           "category": "drink",
-          "description": "Mezcal, Cointreau, lime, passion fruit puree, salted rim. 2oz."
+          "description": "Mezcal, Cointreau, lime, passion fruit puree, salted rim; 2oz"
         },
         {
           "name": "House Wine",
           "price": "$6",
           "category": "drink",
-          "description": "House red or white wine, 5 oz."
+          "description": "House red or white wine, 5 oz"
         },
         {
           "name": "Tequila Shot",
           "price": "$5",
           "category": "drink",
-          "description": "Tequila Blanco."
+          "description": "Tequila Blanco"
         },
         {
           "name": "Draft Beer",
-          "price": "",
+          "price": "$6",
           "category": "drink",
-          "description": "All draft beer, 14 oz. Price not shown on the menu page."
+          "description": "All draft beer, 14 oz"
         },
         {
           "name": "Tacos",
           "price": "$4",
           "category": "food",
-          "description": "$4 tacos during happy hour, 2pm-5pm weekdays (per homepage)."
+          "description": "Happy hour $4 tacos per homepage"
         }
       ]
     },
@@ -61995,7 +63244,7 @@
       "credit_url": "https://www.tapsandtacos.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-23"
+    "last_synced_at": "2026-12-02"
   },
   {
     "place_id": null,

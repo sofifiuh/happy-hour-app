@@ -49527,5 +49527,209 @@
     "maps_url": "https://maps.google.com/?cid=3399277882169456623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "matched_name": "The Greek Yaletown",
     "synced_at": "2026-12-01"
+  },
+  "kildares-ale-house": {
+    "place_id": "ChIJqVIblu11cVMRo4luNcP1HII",
+    "rating": 4.3,
+    "user_ratings_total": 1459,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Kildares Ale House",
+    "synced_at": "2026-12-02"
+  },
+  "the-inn-on-officers-garden": {
+    "place_id": "ChIJDeAAs29xcVMRKSV-vTuZrN0",
+    "rating": 4.6,
+    "user_ratings_total": 731,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "The Inn on Officers Garden",
+    "synced_at": "2026-12-02"
+  },
+  "walnut-grove-pub-bistro": {
+    "place_id": "ChIJS_bmAn_RhVQRD1yhyYvdWJs",
+    "rating": 3.9,
+    "user_ratings_total": 396,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Walnut Grove Pub & Bistro",
+    "synced_at": "2026-12-02"
+  },
+  "bonterra-trattoria": {
+    "place_id": "ChIJszWID-FvcVMRiE9kzJFQzwc",
+    "rating": 4.4,
+    "user_ratings_total": 1446,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Bonterra Trattoria",
+    "synced_at": "2026-12-02"
+  },
+  "toscana-italian-grill": {
+    "place_id": "ChIJNRcz0xhxcVMRFtwFuZPRmMc",
+    "rating": 4.4,
+    "user_ratings_total": 1414,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Toscana Italian Grill",
+    "synced_at": "2026-12-02"
+  },
+  "quattro-restaurant": {
+    "place_id": "ChIJuz7pdbM8h1QRDRW6tcDGcDY",
+    "rating": 4.5,
+    "user_ratings_total": 1023,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Quattro Restaurant",
+    "synced_at": "2026-12-02"
+  },
+  "toscana-italian-grill-mahogany": {
+    "place_id": "ChIJXcK-eRp3cVMRvVPlryDKrJE",
+    "rating": 4.5,
+    "user_ratings_total": 805,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Toscana Italian Grill Mahogany",
+    "synced_at": "2026-12-02"
+  },
+  "toscana-italian-grill-on-10th": {
+    "place_id": "ChIJ7whW2I9vcVMRS46HpNfAtyg",
+    "rating": 4.6,
+    "user_ratings_total": 765,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Toscana Italian Grill on 10th",
+    "synced_at": "2026-12-02"
+  },
+  "lorette-brasserie": {
+    "place_id": "ChIJC07tgO49h1QR2Nymb6P_hD8",
+    "rating": 4.7,
+    "user_ratings_total": 411,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Lorette Brasserie",
+    "synced_at": "2026-12-02"
+  },
+  "ministere-of-seafood": {
+    "place_id": "ChIJKSBKf1xLhFQR5b_9MTlkRnk",
+    "rating": 4.6,
+    "user_ratings_total": 389,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Ministere of seafood",
+    "synced_at": "2026-12-02"
+  },
+  "lusi-yyc-italian-kitchen-pizzeria": {
+    "place_id": "ChIJX4AtPdFvcVMR20WxrRcx7o0",
+    "rating": 4.5,
+    "user_ratings_total": 342,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Lusi YYC Italian Kitchen & Pizzeria",
+    "synced_at": "2026-12-02"
+  },
+  "mille-restaurant-cafe": {
+    "place_id": "ChIJ046b7gRvcVMRJgVhSU7wolM",
+    "rating": 4.5,
+    "user_ratings_total": 217,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Mille Restaurant & Cafe",
+    "synced_at": "2026-12-02"
   }
 }
