@@ -49731,5 +49731,107 @@
     },
     "matched_name": "Mille Restaurant & Cafe",
     "synced_at": "2026-12-02"
+  },
+  "mongolie-grill-whistler": {
+    "place_id": "ChIJPZYNykwjh1QR0f8yBLrsRPI",
+    "rating": 4.3,
+    "user_ratings_total": 3152,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Mongolie Grill Whistler",
+    "synced_at": "2026-12-03"
+  },
+  "rodney-s-oyster-house-calgary": {
+    "place_id": "ChIJ43sZ7IJL9UwRNF3L8Lxx0qM",
+    "rating": 4.5,
+    "user_ratings_total": 2251,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Rodney's Oyster House Calgary",
+    "synced_at": "2026-12-03"
+  },
+  "broken-plate-greek-restaurant-yyc": {
+    "place_id": "ChIJn_ZlhTRxcVMRRfOGGcWaN3M",
+    "rating": 4.6,
+    "user_ratings_total": 1468,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Broken Plate Greek Restaurant YYC",
+    "synced_at": "2026-12-03"
+  },
+  "all-seasons-grill-whistler": {
+    "place_id": "ChIJdxmMuWc9h1QRPjwjRKeqOPU",
+    "rating": 3.2,
+    "user_ratings_total": 685,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "All Seasons Grill Whistler",
+    "synced_at": "2026-12-03"
+  },
+  "pizza-garden-ubc": {
+    "place_id": "ChIJ178FBrhyhlQRWLMY43zttrs",
+    "rating": 4.1,
+    "user_ratings_total": 303,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Pizza Garden UBC",
+    "synced_at": "2026-12-03"
+  },
+  "la-torino-trattoria": {
+    "place_id": "ChIJ2xdxfel3cVMR8-fdOHIe0ZQ",
+    "rating": 4.7,
+    "user_ratings_total": 253,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "La Torino Trattoria",
+    "synced_at": "2026-12-03"
   }
 }

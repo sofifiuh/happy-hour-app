@@ -25,6 +25,520 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "mongolie-grill-whistler",
+    "name": "Mongolie Grill Whistler",
+    "formatted_address": "4295 Blackcomb Wy #201, Whistler, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.1153798,
+        "lng": -122.95463159999998
+      }
+    },
+    "formatted_phone_number": "(604) 938-9416",
+    "website": "http://www.mongoliegrill.com/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.mongoliegrill.com/happy-hour-menu",
+      "deals": [
+        {
+          "name": "Stir Fry",
+          "price": "20% off",
+          "category": "food",
+          "description": "20% off stir fry"
+        },
+        {
+          "name": "Drinks",
+          "price": "varies",
+          "category": "drink",
+          "description": "Drink specials"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://www.mongoliegrill.com/_f/images/Q8FfLxcPUJDO4u3iAeuJsBIrTE0.png",
+      "credit_name": "Mongolie Grill Whistler",
+      "credit_url": "http://www.mongoliegrill.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "rodney-s-oyster-house-calgary",
+    "name": "Rodney's Oyster House Calgary",
+    "formatted_address": "355 10 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.043405,
+        "lng": -114.07125959999999
+      }
+    },
+    "formatted_phone_number": "(403) 460-0026",
+    "website": "http://www.rodneysoysterhouse.com/calgary/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "22:00",
+          "end": "00:00",
+          "label": "Late night"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.rodneysoysterhouse.com/happy-hour/",
+      "deals": [
+        {
+          "name": "6 Oysters & a Drink",
+          "price": "$25",
+          "category": "drink",
+          "description": "Choice of select Draft Beer, House Red, White, Prosecco & basic High Balls"
+        },
+        {
+          "name": "House Wine & Prosecco",
+          "price": "$25",
+          "category": "drink",
+          "description": "Bottles"
+        },
+        {
+          "name": "Draft Beer",
+          "price": "$5",
+          "category": "drink",
+          "description": "Select, 16oz"
+        },
+        {
+          "name": "House Red, White & Prosecco",
+          "price": "$5",
+          "category": "drink",
+          "description": "5oz pour"
+        },
+        {
+          "name": "Basic High Balls",
+          "price": "$5",
+          "category": "drink",
+          "description": "1oz"
+        },
+        {
+          "name": "Calamari",
+          "price": "$16",
+          "category": "food",
+          "description": "Dredged and deep fried, tossed in shallots and parsley, side of white boy ranch sauce"
+        },
+        {
+          "name": "Chilled & Marinated Mussels",
+          "price": "$16",
+          "category": "food",
+          "description": "PEI blue mussels marinated with olive oil, garlic, shallots, dill"
+        },
+        {
+          "name": "Haddock Tacos",
+          "price": "3 for $15",
+          "category": "food",
+          "description": "Battered & fried haddock, creamy coleslaw, pico de gallo, salsa verde, chipotle aioli, cilantro"
+        },
+        {
+          "name": "Mini Crab Cakes",
+          "price": "4 for $20",
+          "category": "food",
+          "description": "Panko crusted crab cakes, chipotle aioli"
+        },
+        {
+          "name": "Scallop Sliders",
+          "price": "3 for $20",
+          "category": "food",
+          "description": "Pan seared scallops, lettuce, lemon aioli"
+        },
+        {
+          "name": "Cheeseburger Sliders",
+          "price": "3 for $18",
+          "category": "food",
+          "description": "Prime rib beef, ketchup, mustard, mayonnaise, onions"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "broken-plate-greek-restaurant-yyc",
+    "name": "Broken Plate Greek Restaurant YYC",
+    "formatted_address": "10816 Macleod Trl SE #590, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.957151599999996,
+        "lng": -114.07080859999999
+      }
+    },
+    "formatted_phone_number": "(403) 225-9650",
+    "website": "http://www.brokenplate.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [
+        {
+          "days": [
+            3
+          ],
+          "start": "11:00",
+          "end": null,
+          "label": "Wine Wednesdays"
+        },
+        {
+          "days": [
+            4
+          ],
+          "start": "11:00",
+          "end": null,
+          "label": "Thirsty Thursdays"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.brokenplate.ca/daily-specials",
+      "deals": [
+        {
+          "name": "Tzatziki, hummus, olives and feta",
+          "price": "$6 ea",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "6oz glasses of wine",
+          "price": "$7",
+          "category": "drink",
+          "description": "Select wines"
+        },
+        {
+          "name": "Domestic beer cans",
+          "price": "$4 off",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "House cocktails and mocktails",
+          "price": "$4 off",
+          "category": "drink",
+          "description": ""
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://www.brokenplate.ca/uploads/b/7d6ed2f0-91b2-11ef-8368-ed050567dadc/yMOt7ZRYQ2y4egXgyANT_DSC_1952.png",
+      "credit_name": "Broken Plate Greek Restaurant YYC",
+      "credit_url": "http://www.brokenplate.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "all-seasons-grill-whistler",
+    "name": "All Seasons Grill Whistler",
+    "formatted_address": "4314 Main St #8, Whistler, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.1167063,
+        "lng": -122.9548214
+      }
+    },
+    "formatted_phone_number": "(604) 905-5090",
+    "website": "http://allseasonsgrillwhistler.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://allseasonsgrillwhistler.ca/",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "pizza-garden-ubc",
+    "name": "Pizza Garden UBC",
+    "formatted_address": "5780 University Blvd, Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.266472,
+        "lng": -123.24346899999999
+      }
+    },
+    "formatted_phone_number": "(604) 428-5220",
+    "website": "https://pizzagarden.ca/menu/ubc",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://pizzagarden.ca/images/campain/2b272325-2953-11f1-8784-0e68aca7e08a_web.jpg",
+      "deals": [
+        {
+          "name": "Personal Size Pizza",
+          "price": "$12",
+          "category": "food",
+          "description": "Any 10\" Personal Size Pizza. Does not include gluten-free crust."
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "la-torino-trattoria",
+    "name": "La Torino Trattoria",
+    "formatted_address": "12445 Lake Fraser Dr SE #105, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.9428827,
+        "lng": -114.06925319999999
+      }
+    },
+    "formatted_phone_number": "(587) 317-9458",
+    "website": "https://www.latorino.ca/",
+    "happy_hour": {
+      "days": [
+        3,
+        4,
+        5
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://www.latorino.ca/",
+      "deals": [
+        {
+          "name": "Tavolo, Antipasti & Pizza",
+          "price": "15% off",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Wine Bottles",
+          "price": "15% off",
+          "category": "drink",
+          "description": ""
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://latorino.ca/wp-content/uploads/2025/08/cropped-La-torino-wb.jpg",
+      "credit_name": "La Torino Trattoria",
+      "credit_url": "https://www.latorino.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-03"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "kildares-ale-house",
     "name": "Kildares Ale House",
     "formatted_address": "19369 Sheriff King St SW #1202, Calgary, AB",
@@ -30834,7 +31348,12 @@
       "source_url": "https://admiralpub.ca/",
       "deals": []
     },
-    "cover_image": null,
+    "cover_image": {
+      "url": "https://admiralpub.ca/wp-content/themes/admiral-pub/assets/og-image.jpg",
+      "credit_name": "Admiral Pub",
+      "credit_url": "https://admiralpub.ca/",
+      "source": "official_website"
+    },
     "last_synced_at": "2026-09-03"
   },
   {
@@ -35977,36 +36496,66 @@
           ],
           "start": "20:00",
           "end": "21:00",
-          "label": "Late night"
+          "label": "Evening happy hour"
         }
       ],
       "verified": false,
       "verified_source": null,
-      "source_url": "https://www.virtuouspie.com/vancouver",
+      "source_url": "https://virtuouspie.com/s/Virtuous_Pie_Happy_Hour_Menu-2.pdf",
       "deals": [
         {
-          "name": "Select Pizzas",
-          "price": "$14",
+          "name": "Pizzas",
+          "price": "$6 off",
           "category": "food",
-          "description": "Margherita, Stranger Wings, Sweet Mary Jane"
+          "description": "$6 off any pizza from the main menu"
         },
         {
-          "name": "Classic House Made Sodas",
-          "price": "$4",
-          "category": "drink",
-          "description": "House-made beverages"
+          "name": "Marinated Olives",
+          "price": "$5",
+          "category": "food",
+          "description": "Mixed olives, extra-virgin olive oil, garlic, lemon, rosemary, chili"
         },
         {
-          "name": "Virtuous Lager",
-          "price": "$6",
-          "category": "drink",
-          "description": "16oz draught"
+          "name": "Garlic Focaccia",
+          "price": "$5",
+          "category": "food",
+          "description": "4 pieces; golden focaccia, garlic butter, parsley, sea salt"
+        },
+        {
+          "name": "Chicken Drumsticks",
+          "price": "$11",
+          "category": "food",
+          "description": "4 pieces; oven-baked, with garlic ranch; original, buffalo, maple bbq or hot hunnie"
+        },
+        {
+          "name": "Penne Arrabbiata",
+          "price": "$16",
+          "category": "food",
+          "description": "Tomato, onion, garlic, calabrian chili, basil, parmesan"
+        },
+        {
+          "name": "Baked Mac & Cheese",
+          "price": "$16",
+          "category": "food",
+          "description": "House cashew cheese sauce, smoky bacon, parmesan; add garlic focaccia +$2"
         },
         {
           "name": "Wine",
+          "price": "$7-19",
+          "category": "drink",
+          "description": "Rewild Pinot Grigio or Natural Origins Malbec; 5 oz $7, 8 oz $11, 1/2 litre $19"
+        },
+        {
+          "name": "All Beers",
           "price": "$6",
           "category": "drink",
-          "description": "Strangefellows Wine 250ml"
+          "description": "Includes Athletic Run Wild non-alcoholic IPA"
+        },
+        {
+          "name": "Classic House Lemonade",
+          "price": "$4",
+          "category": "drink",
+          "description": "Non-alcoholic house lemonade"
         }
       ]
     },
@@ -36016,7 +36565,7 @@
       "credit_url": "http://virtuouspie.com/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-09-03"
+    "last_synced_at": "2026-12-03"
   },
   {
     "place_id": null,
