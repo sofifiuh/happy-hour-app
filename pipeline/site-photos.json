@@ -915,6 +915,61 @@
       ]
     }
   },
+  "all-seasons-grill-whistler": {
+    "checked_at": "2026-12-03",
+    "pages": [
+      "https://allseasonsgrillwhistler.ca/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio2-1.jpg",
+      "page": "https://allseasonsgrillwhistler.ca/",
+      "w": 640,
+      "h": 480
+    },
+    "gallery": [
+      {
+        "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Inside3.jpg",
+        "page": "https://allseasonsgrillwhistler.ca/",
+        "w": 2016,
+        "h": 1512
+      }
+    ],
+    "review": {
+      "at": "2026-12-03",
+      "key": "3c45ab12a881",
+      "rejected": [
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio.jpg",
+          "why": "near-duplicate patio scene"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/drink-special-about-us-section-on-homepage-in-carousel-gallery-1-rotated-e1632773198886.jpg",
+          "why": "promotional sign with pricing"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/allseasongrill-main.jpg?id=2203",
+          "why": "doesn't plausibly show this venue"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio6-1.jpg",
+          "why": "near-duplicate patio scene"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio4-1.jpg",
+          "why": "near-duplicate patio scene"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio5-1.jpg",
+          "why": "near-duplicate patio scene"
+        },
+        {
+          "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio3-1.jpg",
+          "why": "near-duplicate patio scene"
+        }
+      ]
+    }
+  },
   "alley-16": {
     "checked_at": "2026-10-24",
     "pages": [
@@ -3782,60 +3837,55 @@
     }
   },
   "bow-stern": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://www.bowandstern.ca/",
       "https://www.bowandstern.ca/our-story",
       "https://www.bowandstern.ca/abbotsford",
       "https://www.bowandstern.ca/our-story"
     ],
-    "cover_problem": "review: people posing and toasting at camera",
-    "cover": {
-      "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/12e045f1-faac-4b13-b43c-dfe5377dc07a/robyn-bessenger-photography-2-1500x1001.jpg",
-      "page": "https://www.bowandstern.ca/abbotsford",
-      "w": 1500,
-      "h": 1001
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "1822ec5e8afe",
       "rejected": [
         {
-          "url": "http://static1.squarespace.com/static/6503f84e4355510ffeffec58/t/654840cc1e7bb17aaa3c7bd1/1699234044660/ANABELXB%2BS-24.jpg?format=1500w",
-          "why": "people posing and toasting at camera"
-        },
-        {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/d90d7e0d-5e62-4e52-a9e0-b0ab59881c16/ANABELXCROSSMITH-45.jpg",
-          "why": "group family portrait posing"
+          "why": "group photo posing, people as subject"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/7c729ce9-5735-4890-9185-6e2948dd8806/ANABELXCROSSMITH-60.jpg",
-          "why": "group headshot of four men posing"
+          "why": "team headshots, people as subject"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/d8dc1aac-0539-409f-ae82-25e401c9148f/ANABELXB%2BS-24.jpg",
-          "why": "duplicate of photo1, people posing"
+          "why": "people posing with drinks/food as main subject"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/5b28a14c-ebbb-4115-a1ff-fdd965df13ea/ANABELXB%2BS-15.jpg",
-          "why": "people as main subjects smiling at camera"
+          "why": "people posing with drinks/food as main subject"
         },
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/77db95ff-5a6c-4515-809d-3ba43c6d1c9c/4.png",
-          "why": "promotional overlay text 'ALL LOCATIONS'"
+          "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/ad5f1cba-17b7-41fe-afcf-53d1e04afab2/5.png",
+          "why": "mostly text overlay (promo/special offer)"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/1e6d9673-acb5-45fb-925d-804cd89201b5/7.png",
-          "why": "promotional text overlay 'SEA YOU SOON' with logo"
+          "why": "mostly text overlay (promo)"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/a576a5e9-92dd-41e2-9fde-2ee12e14da1b/2.png",
-          "why": "promotional text overlay 'JOIN US FOR OYSTER HOUR'"
+          "why": "mostly text overlay (promo/oyster hour)"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/a1e26f98-617a-4a8d-95a2-8c5541132002/3.png",
-          "why": "promotional text overlay 'GREAT DEALS & GOOD EATS'"
+          "why": "mostly text overlay (promo)"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/77db95ff-5a6c-4515-809d-3ba43c6d1c9c/4.png",
+          "why": "mostly text overlay (promo)"
         }
       ]
     }
@@ -4175,6 +4225,76 @@
         {
           "url": "https://www.brixandmortar.ca/wp-content/uploads/2022/10/weddings-bg-compressed.jpg",
           "why": "event photo with people (wedding ceremony) as subject"
+        }
+      ]
+    }
+  },
+  "broken-plate-greek-restaurant-yyc": {
+    "checked_at": "2026-12-03",
+    "pages": [
+      "https://www.brokenplate.ca/",
+      "https://www.brokenplate.ca/about",
+      "https://www.brokenplate.ca/location",
+      "https://www.brokenplate.ca/events"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://www.brokenplate.ca/uploads/b/7d6ed2f0-91b2-11ef-8368-ed050567dadc/yMOt7ZRYQ2y4egXgyANT_DSC_1952.png",
+      "page": "https://www.brokenplate.ca/",
+      "w": 1800,
+      "h": 1125
+    },
+    "gallery": [
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/Broken%20Plate%20Wall_1766875268.jpeg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/events",
+        "w": 1360,
+        "h": 1020
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC08342_1734045826.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+        "page": "https://www.brokenplate.ca/location",
+        "w": 1600,
+        "h": 2000
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/IG_12.23.2024_6768cb90630765.87205680.jpeg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/AL900694_1734045819.jpg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC04323_1734045822.jpg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/Z63_1141_1734044923.jpg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/",
+        "w": 1080,
+        "h": 1350
+      },
+      {
+        "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC04020_1734045823.jpg?width=2400&optimize=medium",
+        "page": "https://www.brokenplate.ca/",
+        "w": 1080,
+        "h": 1350
+      }
+    ],
+    "review": {
+      "at": "2026-12-03",
+      "key": "2ae6b5542157",
+      "rejected": [
+        {
+          "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/2024-12-22_19-30-19_1734921028.jpg?width=2400&dpr=1",
+          "why": "duplicate of photo8 same dish, photo8 provides better context"
         }
       ]
     }
@@ -5167,20 +5287,15 @@
     }
   },
   "caramba-restaurant": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://www.carambarestaurant.com/",
       "https://www.carambarestaurant.com/our-restaurant/",
       "https://www.carambarestaurant.com/wp-content/uploads/2025/05/gallery1-caramba.webp",
       "https://www.carambarestaurant.com/wp-content/uploads/2025/05/gallery10-caramba.webp"
     ],
-    "cover_problem": "graphic",
-    "cover": {
-      "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/08/CarambaRest-JR.webp",
-      "page": "https://www.carambarestaurant.com/our-restaurant/",
-      "w": 1400,
-      "h": 721
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [
       {
         "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/hero-section-caramba.webp",
@@ -5190,20 +5305,24 @@
       }
     ],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "5a6d8d831016",
       "rejected": [
         {
           "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/gallery10-caramba.webp",
-          "why": "people as subject - staff and guests in social interaction"
+          "why": "people as subject (staff and guests)"
+        },
+        {
+          "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/08/CarambaRest-JR.webp",
+          "why": "duplicate of photo1"
         },
         {
           "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/alex-reeve.webp",
-          "why": "chef portrait"
+          "why": "chef portrait, people as subject"
         },
         {
           "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/gallery1-caramba.webp",
-          "why": "staff portrait - bartender making cocktail"
+          "why": "bartender portrait, people as subject"
         }
       ]
     }
@@ -7145,46 +7264,41 @@
     }
   },
   "district-bar-restaurant-garrison": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://garrison.districtbar.ca/",
       "https://garrison.districtbar.ca/about/"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/05/728dc812d3abfc-IS415962629-1.webp",
-      "page": "https://garrison.districtbar.ca/",
-      "w": 960,
-      "h": 640
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "4ab25e0f3e54",
       "rejected": [
         {
           "url": "https://districtbar.ca/wp-content/uploads/2021/09/bar-menu-district-bar-adn-restaurant.jpg",
-          "why": "mostly text overlay (BAR MENU)"
+          "why": "mostly text overlay"
         },
         {
           "url": "https://districtbar.ca/wp-content/uploads/2021/09/district-bar-and-restaurant-vancouver.jpg",
-          "why": "wordmark logo overlay"
+          "why": "venue wordmark/logo visible"
+        },
+        {
+          "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/05/728dc812d3abfc-IS415962629-1.webp",
+          "why": "near-duplicate of photo1"
         },
         {
           "url": "https://garrison.districtbar.ca/wp-content/uploads/2023/05/District-Bar-Web-Bannerss-1200-%C3%97-600-px-1024x512.jpg",
-          "why": "mostly text overlay (BRUNCH SAT & SUN 11AM - 2PM)"
+          "why": "mostly text overlay"
         },
         {
           "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/05/Web-Images-1.jpg",
-          "why": "mostly text overlay (WEEKEND BRUNCH)"
-        },
-        {
-          "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/12/Garrison-District-Bar-Web-Banners-1200-%C3%97-600-px-1024x512.png",
-          "why": "mostly text overlay (ORDER GIFT CARDS ONLINE)"
+          "why": "mostly text overlay"
         },
         {
           "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/05/Web-Images-2.jpg",
-          "why": "mostly text overlay (KITCHEN MENU)"
+          "why": "mostly text overlay"
         }
       ]
     }
@@ -10134,41 +10248,129 @@
     }
   },
   "greek-islands-restaurant": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://greekislandsrestaurants.com/greek-islands-abbotsford-langdon/",
-      "https://greekislandsrestaurants.com/story/"
+      "https://greekislandsrestaurants.com/",
+      "https://greekislandsrestaurants.com/story/",
+      "https://greekislandsrestaurants.com/private-events/"
     ],
-    "cover_problem": "shape",
-    "cover": null,
-    "gallery": [],
+    "cover_problem": "unreadable",
+    "cover": {
+      "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
+      "page": "https://greekislandsrestaurants.com/",
+      "w": 1200,
+      "h": 900
+    },
+    "gallery": [
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+        "page": "https://greekislandsrestaurants.com/greek-islands-abbotsford-langdon/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+        "page": "https://greekislandsrestaurants.com/private-events/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-bar.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 1000,
+        "h": 750
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/dishes/salonika-prawns.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 900,
+        "h": 1126
+      }
+    ],
     "review": {
-      "at": "2026-11-03",
-      "key": "0a633d81c7f1",
+      "at": "2026-12-03",
+      "key": "cdb6e9900be0",
       "rejected": [
         {
-          "url": "https://greekislandsrestaurants.com/wp-content/uploads/2026/02/Gi1-Menu-Lunch_page-0001.jpg",
-          "why": "menu image"
+          "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-team.webp",
+          "why": "staff team portrait (people as subject)"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/share/share-gi1.jpg",
+          "why": "near-duplicate of photo4 (same dining room from similar angle)"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/share/share-greek-islands.jpg",
+          "why": "near-duplicate of photo1 (same booth and mural)"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/story/niko-yianni-tall.webp",
+          "why": "portrait/headshot of people"
         }
       ]
     }
   },
   "greek-islands-restaurant-2": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://greekislandsrestaurants.com/greek-islands-abbotsford-sfraserway/",
-      "https://greekislandsrestaurants.com/story/"
+      "https://greekislandsrestaurants.com/",
+      "https://greekislandsrestaurants.com/story/",
+      "https://greekislandsrestaurants.com/private-events/"
     ],
-    "cover_problem": "review: menu - mostly text",
-    "cover": null,
-    "gallery": [],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
+      "page": "https://greekislandsrestaurants.com/greek-islands-abbotsford-sfraserway/",
+      "w": 1200,
+      "h": 900
+    },
+    "gallery": [
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+        "page": "https://greekislandsrestaurants.com/private-events/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-bar.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 1000,
+        "h": 750
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/dishes/moussaka.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 900,
+        "h": 1126
+      }
+    ],
     "review": {
-      "at": "2026-11-03",
-      "key": "da39a3ee5e6b",
+      "at": "2026-12-03",
+      "key": "2444af0a37bf",
       "rejected": [
         {
-          "url": "https://greekislandsrestaurants.com/wp-content/uploads/2026/02/Gi1-Menu-Appetizers-Salads-Entrees_page-0001-625x1030.jpg",
-          "why": "menu - mostly text"
+          "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-team.webp",
+          "why": "team group photo"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/share/share-gi3.jpg",
+          "why": "near-duplicate of photo1"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/share/share-greek-islands.jpg",
+          "why": "near-duplicate of photo2"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/story/niko-yianni-tall.webp",
+          "why": "portrait of two people"
         }
       ]
     }
@@ -14017,6 +14219,76 @@
       "rejected": []
     }
   },
+  "la-torino-trattoria": {
+    "checked_at": "2026-12-03",
+    "pages": [
+      "https://latorino.ca/",
+      "https://latorino.ca/about-us/",
+      "https://latorino.ca/gallery/",
+      "https://latorino.ca/about-us/"
+    ],
+    "cover_problem": "graphic",
+    "cover": {
+      "url": "https://latorino.ca/wp-content/uploads/2025/08/LA-TORINO5.webp",
+      "page": "https://latorino.ca/",
+      "w": 1920,
+      "h": 1280
+    },
+    "gallery": [
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2025/11/DSCF8594.webp",
+        "page": "https://latorino.ca/",
+        "w": 1920,
+        "h": 1280
+      },
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img7.webp",
+        "page": "https://latorino.ca/",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img110.webp",
+        "page": "https://latorino.ca/",
+        "w": 1536,
+        "h": 1022
+      },
+      {
+        "url": "https://latorino.ca/wp-content/themes/tiss-theme/assets/img/inner-back.webp",
+        "page": "https://latorino.ca/about-us/",
+        "w": 1920,
+        "h": 1280
+      },
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2023/08/latorino-new-images-5-18-2026-4.webp",
+        "page": "https://latorino.ca/",
+        "w": 1195,
+        "h": 896
+      },
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2023/08/latorino-new-images-5-18-2026-16.webp",
+        "page": "https://latorino.ca/",
+        "w": 1264,
+        "h": 842
+      },
+      {
+        "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img117.webp",
+        "page": "https://latorino.ca/",
+        "w": 1248,
+        "h": 832
+      }
+    ],
+    "review": {
+      "at": "2026-12-03",
+      "key": "1e8c16bb2ec9",
+      "rejected": [
+        {
+          "url": "https://latorino.ca/wp-content/uploads/2023/08/latorino-new-images-5-18-2026-25.webp",
+          "why": "duplicate of photo2, same lamb chops dish"
+        }
+      ]
+    }
+  },
   "lakeside-grill": {
     "checked_at": "2026-11-24",
     "pages": [
@@ -17538,6 +17810,70 @@
       ]
     }
   },
+  "mongolie-grill-whistler": {
+    "checked_at": "2026-12-03",
+    "pages": [
+      "https://www.mongoliegrill.com/",
+      "https://www.mongoliegrill.com/about"
+    ],
+    "cover_problem": "dark",
+    "cover": {
+      "url": "https://www.mongoliegrill.com/_f/images/mg-under-stars.s600.jpg",
+      "page": "https://www.mongoliegrill.com/about",
+      "w": 600,
+      "h": 600
+    },
+    "gallery": [
+      {
+        "url": "https://www.mongoliegrill.com/_f/images/mg-table.jpg",
+        "page": "https://www.mongoliegrill.com/about",
+        "w": 2560,
+        "h": 1024
+      },
+      {
+        "url": "https://www.mongoliegrill.com/_f/images/ig-01.s768.jpg",
+        "page": "https://www.mongoliegrill.com/",
+        "w": 768,
+        "h": 1023
+      },
+      {
+        "url": "https://www.mongoliegrill.com/_f/images/ig-03.s768.jpg",
+        "page": "https://www.mongoliegrill.com/",
+        "w": 768,
+        "h": 1023
+      },
+      {
+        "url": "https://www.mongoliegrill.com/_f/images/ig-05.s768.jpg",
+        "page": "https://www.mongoliegrill.com/",
+        "w": 768,
+        "h": 1023
+      },
+      {
+        "url": "https://www.mongoliegrill.com/_f/images/mg-arch.s700.jpg",
+        "page": "https://www.mongoliegrill.com/",
+        "w": 700,
+        "h": 939
+      }
+    ],
+    "review": {
+      "at": "2026-12-03",
+      "key": "77b62e8d1266",
+      "rejected": [
+        {
+          "url": "https://www.mongoliegrill.com/_f/images/ig-04.s768.jpg",
+          "why": "promotional sign, mostly text"
+        },
+        {
+          "url": "https://www.mongoliegrill.com/_f/images/ig-02.s768.jpg",
+          "why": "staff member as subject"
+        },
+        {
+          "url": "https://www.mongoliegrill.com/_f/images/mg-step-watch.s600.jpg",
+          "why": "staff member portrait"
+        }
+      ]
+    }
+  },
   "moose-s-beanery-bar-room": {
     "checked_at": "2026-11-07",
     "pages": [
@@ -20345,6 +20681,13 @@
       ]
     }
   },
+  "pizza-garden-ubc": {
+    "checked_at": "2026-12-03",
+    "error": "timed out",
+    "pages": [],
+    "cover": null,
+    "gallery": []
+  },
   "pizzeria-antico": {
     "checked_at": "2026-11-04",
     "pages": [
@@ -22229,6 +22572,76 @@
       "rejected": []
     }
   },
+  "rodney-s-oyster-house-calgary": {
+    "checked_at": "2026-12-03",
+    "pages": [
+      "http://rodneysoysterhouse.com/calgary/",
+      "https://rodneysoysterhouse.com/calgary/menus/happy-hour-specials/",
+      "https://rodneysoysterhouse.com/calgary/location/",
+      "https://rodneysoysterhouse.com/calgary/news/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-bg-calgary-interior.jpg",
+      "page": "https://rodneysoysterhouse.com/calgary/location/",
+      "w": 1280,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6032.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/news/",
+        "w": 5472,
+        "h": 3648
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6084.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/news/",
+        "w": 5472,
+        "h": 3648
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6074.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/news/",
+        "w": 5472,
+        "h": 3648
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6062.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/news/",
+        "w": 5472,
+        "h": 3648
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-catering-smoked-platter-parallax.jpg?id=11924",
+        "page": "http://rodneysoysterhouse.com/calgary/",
+        "w": 1280,
+        "h": 1024
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-bg-oyster-toronto.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/menus/happy-hour-specials/",
+        "w": 1280,
+        "h": 1024
+      },
+      {
+        "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/07/hero-bg-message-in-bottle.jpg",
+        "page": "https://rodneysoysterhouse.com/calgary/news/",
+        "w": 1280,
+        "h": 1024
+      }
+    ],
+    "review": {
+      "at": "2026-12-03",
+      "key": "c885d8f7f6b6",
+      "rejected": [
+        {
+          "url": "https://rodneysoysterhouse.com/wp-content/uploads/2021/08/IMG_4757_2.jpg?id=15707",
+          "why": "person as subject wearing branded shirt"
+        }
+      ]
+    }
+  },
   "rogue-kitchen-wetbar": {
     "checked_at": "2026-10-24",
     "pages": [
@@ -23583,22 +23996,23 @@
     }
   },
   "sneakers-sports-lounge": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://sneakerssportslounge.ca/",
-      "https://sneakerssportslounge.ca/about.php",
-      "https://sneakerssportslounge.ca/events.php"
+      "https://sneakerssportslounge.ca/events.php",
+      "https://sneakerssportslounge.ca/contact.php",
+      "https://sneakerssportslounge.ca/about.php"
     ],
     "cover_problem": "graphic",
     "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "d529c53c5946",
       "rejected": [
         {
-          "url": "https://sneakerssportslounge.ca/assets/img/karaoke-nights-post.webp",
-          "why": "promotional poster/flyer - mostly text"
+          "url": "https://sneakerssportslounge.ca/assets/img/r/venue-karaoke-1200.avif?v=20261130-refresh2",
+          "why": "people as primary subject, group posing for camera"
         }
       ]
     }
@@ -25830,23 +26244,23 @@
     }
   },
   "the-backyard": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://www.backyardsquamish.com/",
       "https://www.backyardsquamish.com/events"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://static.wixstatic.com/media/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png/v1/fill/w_430,h_543,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png",
-      "page": "https://www.backyardsquamish.com/",
-      "w": 430,
-      "h": 543
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "e1aadd622416",
-      "rejected": []
+      "rejected": [
+        {
+          "url": "https://static.wixstatic.com/media/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png/v1/fill/w_430,h_543,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png",
+          "why": "logo/wordmark (BACKYARD) printed on plate"
+        }
+      ]
     }
   },
   "the-barley-merchant-taproom-kitchen": {
@@ -27087,21 +27501,65 @@
     }
   },
   "the-greek-islands-restaurant": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://greekislandsrestaurants.com/greek-islands-chilliwack/",
-      "https://greekislandsrestaurants.com/story/"
+      "https://greekislandsrestaurants.com/",
+      "https://greekislandsrestaurants.com/story/",
+      "https://greekislandsrestaurants.com/private-events/"
     ],
-    "cover_problem": "review: menu with prices - text/informational, not venue photography",
-    "cover": null,
-    "gallery": [],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+      "page": "https://greekislandsrestaurants.com/private-events/",
+      "w": 1200,
+      "h": 900
+    },
+    "gallery": [
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/share/share-gi2.jpg",
+        "page": "https://greekislandsrestaurants.com/greek-islands-chilliwack/",
+        "w": 1200,
+        "h": 630
+      },
+      {
+        "url": "https://greekislandsrestaurants.com/assets/img/dishes/moussaka.webp",
+        "page": "https://greekislandsrestaurants.com/",
+        "w": 900,
+        "h": 1126
+      }
+    ],
     "review": {
-      "at": "2026-11-03",
-      "key": "da39a3ee5e6b",
+      "at": "2026-12-03",
+      "key": "b68e9cf57455",
       "rejected": [
         {
-          "url": "https://greekislandsrestaurants.com/wp-content/uploads/2026/04/Gi2_250410_Menu_Dining_01_1275_2100-625x1030.webp",
-          "why": "menu with prices - text/informational, not venue photography"
+          "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-team.webp",
+          "why": "group photo, people as subjects"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/share/share-greek-islands.jpg",
+          "why": "near-duplicate of photo2, same booth and mural"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-bar.webp",
+          "why": "near-duplicate of photo5, same bar area"
+        },
+        {
+          "url": "https://greekislandsrestaurants.com/assets/img/story/niko-yianni-tall.webp",
+          "why": "people portrait, staff headshot"
         }
       ]
     }
@@ -29555,13 +30013,13 @@
     }
   },
   "the-tipsy-barrel": {
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-03",
     "pages": [
       "https://www.thetipsybarrelpub.com/",
       "https://www.thetipsybarrelpub.com/about.php",
       "https://www.thetipsybarrelpub.com/events.php"
     ],
-    "cover_problem": "too small",
+    "cover_problem": "dark",
     "cover": {
       "url": "https://www.thetipsybarrelpub.com/wp-content/uploads/nfl-gameday.jpg",
       "page": "https://www.thetipsybarrelpub.com/",
@@ -29570,16 +30028,16 @@
     },
     "gallery": [],
     "review": {
-      "at": "2026-11-03",
+      "at": "2026-12-03",
       "key": "b73bb4df30c9",
       "rejected": [
         {
           "url": "https://www.thetipsybarrelpub.com/wp-content/uploads/nfl-combo.webp",
-          "why": "promotional flyer with mostly text (combo offer, pricing, contact info)"
+          "why": "promotional flyer with significant text overlay"
         },
         {
           "url": "https://www.thetipsybarrelpub.com/wp-content/uploads/2025/07/Dj.png",
-          "why": "promotional poster with mostly text (event announcement, date/time)"
+          "why": "event promo image, crowd of people as subject with text overlay"
         }
       ]
     }

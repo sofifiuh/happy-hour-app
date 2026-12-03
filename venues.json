@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-03-a2675830",
+ "data_version": "2026-12-03-83faa482",
  "venues": [
   {
    "id": "ancora",
@@ -8740,7 +8740,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://www.mongoliegrill.com/_f/images/mg-table.jpg",
+     "credit_name": "Mongolie Grill Whistler",
+     "credit_url": "https://www.mongoliegrill.com/about",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.mongoliegrill.com/_f/images/ig-01.s768.jpg",
+     "credit_name": "Mongolie Grill Whistler",
+     "credit_url": "https://www.mongoliegrill.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.mongoliegrill.com/_f/images/ig-03.s768.jpg",
+     "credit_name": "Mongolie Grill Whistler",
+     "credit_url": "https://www.mongoliegrill.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.mongoliegrill.com/_f/images/ig-05.s768.jpg",
+     "credit_name": "Mongolie Grill Whistler",
+     "credit_url": "https://www.mongoliegrill.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.mongoliegrill.com/_f/images/mg-arch.s700.jpg",
+     "credit_name": "Mongolie Grill Whistler",
+     "credit_url": "https://www.mongoliegrill.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8796,9 +8827,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.mongoliegrill.com/_f/images/Q8FfLxcPUJDO4u3iAeuJsBIrTE0.png",
+    "url": "https://www.mongoliegrill.com/_f/images/mg-under-stars.s600.jpg",
     "credit_name": "Mongolie Grill Whistler",
-    "credit_url": "http://www.mongoliegrill.com/",
+    "credit_url": "https://www.mongoliegrill.com/about",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-03",
@@ -8832,7 +8863,50 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6032.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/news/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6084.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/news/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6074.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/news/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2019/04/IMG_6062.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/news/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-catering-smoked-platter-parallax.jpg?id=11924",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "http://rodneysoysterhouse.com/calgary/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-bg-oyster-toronto.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/menus/happy-hour-specials/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/07/hero-bg-message-in-bottle.jpg",
+     "credit_name": "Rodney's Oyster House Calgary",
+     "credit_url": "https://rodneysoysterhouse.com/calgary/news/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8953,10 +9027,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/rodney-s-oyster-house-calgary.jpg",
+    "url": "https://rodneysoysterhouse.com/wp-content/uploads/2016/04/hero-bg-calgary-interior.jpg",
     "credit_name": "Rodney's Oyster House Calgary",
-    "credit_url": "https://maps.google.com/maps/contrib/103319792263839911790",
-    "source": "google_places"
+    "credit_url": "https://rodneysoysterhouse.com/calgary/location/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-03",
    "primary_type": null,
@@ -8989,7 +9063,50 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/Broken%20Plate%20Wall_1766875268.jpeg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/events",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC08342_1734045826.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/location",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/IG_12.23.2024_6768cb90630765.87205680.jpeg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/AL900694_1734045819.jpg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC04323_1734045822.jpg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/Z63_1141_1734044923.jpg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://6912496ed27c2fc9f238.cdn6.editmysite.com/uploads/b/6912496ed27c2fc9f238be23159ba7ceefa568fa0724f340eccbfc2122c9ff85/DSC04020_1734045823.jpg?width=2400&optimize=medium",
+     "credit_name": "Broken Plate Greek Restaurant YYC",
+     "credit_url": "https://www.brokenplate.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9078,7 +9195,7 @@
    "cover_image": {
     "url": "https://www.brokenplate.ca/uploads/b/7d6ed2f0-91b2-11ef-8368-ed050567dadc/yMOt7ZRYQ2y4egXgyANT_DSC_1952.png",
     "credit_name": "Broken Plate Greek Restaurant YYC",
-    "credit_url": "http://www.brokenplate.ca/",
+    "credit_url": "https://www.brokenplate.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-03",
@@ -9112,7 +9229,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Inside3.jpg",
+     "credit_name": "All Seasons Grill Whistler",
+     "credit_url": "https://allseasonsgrillwhistler.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9157,10 +9281,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/all-seasons-grill-whistler.jpg",
-    "credit_name": "Frank Tsai",
-    "credit_url": "https://maps.google.com/maps/contrib/114432110383498781161",
-    "source": "google_places"
+    "url": "https://allseasonsgrillwhistler.ca/wp-content/uploads/2021/09/Patio2-1.jpg",
+    "credit_name": "All Seasons Grill Whistler",
+    "credit_url": "https://allseasonsgrillwhistler.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-03",
    "primary_type": null,
@@ -9281,7 +9405,50 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2025/11/DSCF8594.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img7.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img110.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/themes/tiss-theme/assets/img/inner-back.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/about-us/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2023/08/latorino-new-images-5-18-2026-4.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2023/08/latorino-new-images-5-18-2026-16.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://latorino.ca/wp-content/uploads/2025/08/specialties-img117.webp",
+     "credit_name": "La Torino Trattoria",
+     "credit_url": "https://latorino.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9335,9 +9502,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://latorino.ca/wp-content/uploads/2025/08/cropped-La-torino-wb.jpg",
+    "url": "https://latorino.ca/wp-content/uploads/2025/08/LA-TORINO5.webp",
     "credit_name": "La Torino Trattoria",
-    "credit_url": "https://www.latorino.ca/",
+    "credit_url": "https://latorino.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-03",
@@ -56461,9 +56628,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/6503f84e4355510ffeffec58/12e045f1-faac-4b13-b43c-dfe5377dc07a/robyn-bessenger-photography-2-1500x1001.jpg",
+    "url": "http://static1.squarespace.com/static/6503f84e4355510ffeffec58/t/654840cc1e7bb17aaa3c7bd1/1699234044660/ANABELXB%2BS-24.jpg?format=1500w",
     "credit_name": "Bow & Stern",
-    "credit_url": "https://www.bowandstern.ca/abbotsford",
+    "credit_url": "http://www.bowandstern.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
@@ -58373,10 +58540,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://garrison.districtbar.ca/wp-content/uploads/2024/05/728dc812d3abfc-IS415962629-1.webp",
+    "url": "photos/district-bar-restaurant-garrison.jpg",
     "credit_name": "District Bar Restaurant Garrison",
-    "credit_url": "https://garrison.districtbar.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/111933637553130900430",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-03",
    "primary_type": "restaurant",
@@ -58497,10 +58664,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png/v1/fill/w_430,h_543,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/50d097_095b7a81195b4bebb17d0684712e1117~mv2.png",
+    "url": "photos/the-backyard.jpg",
     "credit_name": "The Backyard",
-    "credit_url": "https://www.backyardsquamish.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/109708191865078055662",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-03",
    "primary_type": null,
@@ -59485,7 +59652,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/greek-islands-abbotsford-langdon/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/private-events/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-bar.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/dishes/salonika-prawns.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -59572,9 +59764,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://greekislandsrestaurants.com/wp-content/uploads/2026/02/Gi1-Menu-Appetizers-Salads-Entrees_page-0001-625x1030.jpg",
+    "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
     "credit_name": "Greek Islands Restaurant",
-    "credit_url": "https://greekislandsrestaurants.com/greek-islands-abbotsford-langdon/",
+    "credit_url": "https://greekislandsrestaurants.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
@@ -59764,9 +59956,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/08/CarambaRest-JR.webp",
+    "url": "https://www.carambarestaurant.com/wp-content/uploads/2026/01/Quattro-Full-Logo.jpg",
     "credit_name": "Caramba Restaurant",
-    "credit_url": "https://www.carambarestaurant.com/our-restaurant/",
+    "credit_url": "http://www.carambarestaurant.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
@@ -59800,7 +59992,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+     "credit_name": "The Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
+     "credit_name": "The Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/share/share-gi2.jpg",
+     "credit_name": "The Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/greek-islands-chilliwack/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/dishes/moussaka.webp",
+     "credit_name": "The Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -59899,10 +60116,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/the-greek-islands-restaurant.jpg",
-    "credit_name": "Van Views",
-    "credit_url": "https://maps.google.com/maps/contrib/101665225408769006158",
-    "source": "google_places"
+    "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+    "credit_name": "The Greek Islands Restaurant",
+    "credit_url": "https://greekislandsrestaurants.com/private-events/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
    "primary_type": null,
@@ -60318,7 +60535,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-santorini-mural.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi1/gi1-dining-room.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/private-events/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/locations/gi2/gi2-chilliwack-bar.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://greekislandsrestaurants.com/assets/img/dishes/moussaka.webp",
+     "credit_name": "Greek Islands Restaurant",
+     "credit_url": "https://greekislandsrestaurants.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -60391,10 +60633,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/greek-islands-restaurant-2.jpg",
+    "url": "https://greekislandsrestaurants.com/assets/img/locations/gi3/gi3-arch-dining-room.webp",
     "credit_name": "Greek Islands Restaurant",
-    "credit_url": "https://maps.google.com/maps/contrib/116124912075774554118",
-    "source": "google_places"
+    "credit_url": "https://greekislandsrestaurants.com/greek-islands-abbotsford-sfraserway/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
    "primary_type": null,
