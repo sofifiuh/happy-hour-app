@@ -25,6 +25,876 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "nick-s-steakhouse-pizza",
+    "name": "Nick's Steakhouse & Pizza",
+    "formatted_address": "2430 Crowchild Trail NW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0723827,
+        "lng": -114.1171253
+      }
+    },
+    "formatted_phone_number": "(403) 282-9278",
+    "website": "http://nickssteakandpizza.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://nickssteakandpizza.com/specials",
+      "deals": [
+        {
+          "name": "Draught",
+          "price": "$7",
+          "category": "drink",
+          "description": "Beer on tap"
+        },
+        {
+          "name": "Hi-balls",
+          "price": "$5",
+          "category": "drink",
+          "description": "Spirit and mixer cocktails"
+        },
+        {
+          "name": "Wine by the glass",
+          "price": "$2 off",
+          "category": "drink",
+          "description": "Discount on wine glasses"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "http://nickssteakandpizza.com/wp-content/uploads/2024/11/IMG_9626.jpg",
+      "credit_name": "Nick's Steakhouse & Pizza",
+      "credit_url": "http://nickssteakandpizza.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "blackbird-public-urban-bar",
+    "name": "Blackbird Public Urban Bar",
+    "formatted_address": "100 Auburn Meadows Dr SE #900, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.894472199999996,
+        "lng": -113.943821
+      }
+    },
+    "formatted_phone_number": "(587) 323-1845",
+    "website": "http://www.blackbirdpub.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.blackbirdpub.com/",
+      "deals": [
+        {
+          "name": "Wine",
+          "price": "50% off",
+          "category": "drink",
+          "description": "Half price wine"
+        },
+        {
+          "name": "Wings",
+          "price": "Not specified",
+          "category": "food",
+          "description": "Wings special"
+        },
+        {
+          "name": "Oysters",
+          "price": "$2",
+          "category": "food",
+          "description": "Two buck a shuck oysters"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/Crafted-2515-Lager-Logo-1.png",
+      "credit_name": "Blackbird Public Urban Bar",
+      "credit_url": "http://www.blackbirdpub.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "buchanan-s-chop-house",
+    "name": "Buchanan's Chop House",
+    "formatted_address": "738 3 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.050931899999995,
+        "lng": -114.07822639999999
+      }
+    },
+    "formatted_phone_number": "(403) 261-4646",
+    "website": "http://www.buchanans.ca/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.buchanans.ca/specials",
+      "deals": [
+        {
+          "name": "Ground Sirloin Burger",
+          "price": "$16",
+          "category": "food",
+          "description": "Famous burger"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "gaucho-brazilian-barbecue",
+    "name": "Gaucho Brazilian Barbecue",
+    "formatted_address": "9823 Macleod Trl SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.965512999999994,
+        "lng": -114.07331509999999
+      }
+    },
+    "formatted_phone_number": "(587) 327-8160",
+    "website": "http://www.brazilianbbq.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.brazilianbbq.ca/specials",
+      "deals": [
+        {
+          "name": "Caipirinha Lime",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Caipirinha Spicy",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Blue Beija-Flor",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Copacabana",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Pineapple Bomb",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Gaucho Lager",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Gaucho IPA",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Red Wine, House 6oz",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "White Wine, House 6oz",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "All Well Highballs",
+          "price": "$7",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Blueberry Breeze",
+          "price": "$7",
+          "category": "drink",
+          "description": "Spirit free"
+        },
+        {
+          "name": "Limonade",
+          "price": "$7",
+          "category": "drink",
+          "description": "Spirit free"
+        },
+        {
+          "name": "Dadinho de Tapioca",
+          "price": "$7",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Coxinha",
+          "price": "$10",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Caesar Salad",
+          "price": "$10",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Feijoada Completa",
+          "price": "$15",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Xis Veggie",
+          "price": "$15",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Xis Chicken",
+          "price": "$20",
+          "category": "food",
+          "description": ""
+        },
+        {
+          "name": "Barbecue Platter",
+          "price": "$46",
+          "category": "food",
+          "description": ""
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "fonda-fora",
+    "name": "Fonda Fora",
+    "formatted_address": "630 4 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0498069,
+        "lng": -114.0748892
+      }
+    },
+    "formatted_phone_number": "(403) 764-6260",
+    "website": "http://www.fondafora.com/?SEO_id=GMB--R-YYCDAUP",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.fondafora.com/happy-hour",
+      "deals": [
+        {
+          "name": "Hongos and Nopales Tacos",
+          "price": "$11",
+          "category": "food",
+          "description": "2 tacos, mushrooms and cactus, red macha, cilantro, onion"
+        },
+        {
+          "name": "Quesadillas",
+          "price": "$11",
+          "category": "food",
+          "description": "3 quesadillas, corn tortilla, cheese"
+        },
+        {
+          "name": "Camarones a la Diabla",
+          "price": "$11",
+          "category": "food",
+          "description": "2 pieces, grilled shrimp, chile"
+        },
+        {
+          "name": "Guac & Chips",
+          "price": "$13",
+          "category": "food",
+          "description": "house-made guacamole, pico de gallo, totopos"
+        },
+        {
+          "name": "Fries Choriqueso",
+          "price": "$13",
+          "category": "food",
+          "description": "chorizo, queso, mexican spices"
+        },
+        {
+          "name": "Margaritas",
+          "price": "$10",
+          "category": "drink",
+          "description": "5 varieties including Strawberry Feels, Pineapple Express Lane, Not Your Honey, Hot Take, Mint Condition"
+        },
+        {
+          "name": "House Wine",
+          "price": "$8",
+          "category": "drink",
+          "description": "6oz pour: white, sparkling, or red"
+        },
+        {
+          "name": "Beer",
+          "price": "$7",
+          "category": "drink",
+          "description": "Fonda Fora Corn Lager, Belgium Pale Ale, or Michelada Ojo Rojo"
+        },
+        {
+          "name": "Non-Alcoholic",
+          "price": "$5",
+          "category": "drink",
+          "description": "Corona Sun Chaser or Palomita (strawberry shrub, lime, grapefruit, soda)"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "http://static1.squarespace.com/static/60634990c564411c24723153/t/60c266436fe1a92b8ba3d09b/1627581658451/FFNavLogo.png?format=1500w",
+      "credit_name": "Fonda Fora",
+      "credit_url": "http://www.fondafora.com/?SEO_id=GMB--R-YYCDAUP",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "the-ranchmen-s-club",
+    "name": "The Ranchmen's Club",
+    "formatted_address": "710 13 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.041088099999996,
+        "lng": -114.0772399
+      }
+    },
+    "formatted_phone_number": "(403) 228-3885",
+    "website": "https://ranchmensclub.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:30",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://ranchmensclub.com/getmedia/6da5a18a-6a3f-42ec-96ec-946c51ac110a/Samson_Fooddrink_Sept_2026.aspx",
+      "deals": [
+        {
+          "name": "Food",
+          "price": "20% off",
+          "category": "food",
+          "description": "All food items"
+        },
+        {
+          "name": "Draft",
+          "price": "$5",
+          "category": "drink",
+          "description": "Draft beer, 20oz"
+        },
+        {
+          "name": "Wine",
+          "price": "$6",
+          "category": "drink",
+          "description": "Wine, 6oz"
+        },
+        {
+          "name": "Cocktails",
+          "price": "$8",
+          "category": "drink",
+          "description": "Cocktails, min 2oz"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://ranchmensclub.com/apple-touch-icon",
+      "credit_name": "The Ranchmen's Club",
+      "credit_url": "https://ranchmensclub.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "briggs-restaurant-bar",
+    "name": "Briggs Restaurant & Bar",
+    "formatted_address": "20 Longview Common SE Briggs 420, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.8651042,
+        "lng": -114.0291554
+      }
+    },
+    "formatted_phone_number": "(403) 818-7856",
+    "website": "https://briggsbar.ca/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "start": "20:00",
+          "end": "21:00",
+          "label": "Last hour"
+        },
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "label": "Last hour"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://briggsbar.ca/menu",
+      "deals": [
+        {
+          "name": "Crispy Potato Tictacs",
+          "price": "$11",
+          "category": "food",
+          "description": "Asiago, garlic aioli"
+        },
+        {
+          "name": "Humboldt Calamari",
+          "price": "$16",
+          "category": "food",
+          "description": "Panko crust, pickled fennel, spicy aioli"
+        },
+        {
+          "name": "Josper Wings",
+          "price": "$17",
+          "category": "food",
+          "description": "Chili ketchup, lime salt, Briggs blue cheese dip"
+        },
+        {
+          "name": "Briggseroni Flatbread",
+          "price": "$19",
+          "category": "food",
+          "description": "Pepperoni, hot honey, mozzarella, chili flakes"
+        },
+        {
+          "name": "Steak Frites",
+          "price": "$29",
+          "category": "food",
+          "description": "6 oz Flat Iron signature cut fire grilled, hand-cut fries, petite salad, peppercorn sauce"
+        },
+        {
+          "name": "Ahi Tuna Salad",
+          "price": "$22",
+          "category": "food",
+          "description": "Seared ahi tuna, creamy dressing, crunchy slaw, crispy chow mein"
+        },
+        {
+          "name": "Briggs Burger",
+          "price": "$20",
+          "category": "food",
+          "description": "2 smashed patties, American cheese, LTO, solid sauce"
+        },
+        {
+          "name": "Drafts & Wines",
+          "price": "$7",
+          "category": "drink",
+          "description": "5 oz wine pours"
+        },
+        {
+          "name": "Cocktails / Mocktails",
+          "price": "$5 OFF",
+          "category": "drink",
+          "description": "All cocktails and mocktails"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://briggsbar.ca/assets/img/photos/hero-table.webp",
+      "credit_name": "Briggs Restaurant & Bar",
+      "credit_url": "https://briggsbar.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "purple-panda-chithai-bistro",
+    "name": "Purple Panda ChiThai Bistro",
+    "formatted_address": "4573 Chateau Blvd Unit 2, Whistler, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.1170541,
+        "lng": -122.94681509999998
+      }
+    },
+    "formatted_phone_number": "(604) 947-4459",
+    "website": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "16:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://www.purplepandawhistler.com/menus/happy-hour",
+      "deals": [
+        {
+          "name": "BBQ Pork Bun",
+          "price": "$8",
+          "category": "food",
+          "description": "Soft bao bun with char-siu pork"
+        },
+        {
+          "name": "Shumai",
+          "price": "$7",
+          "category": "food",
+          "description": "4pcs steamed dumplings - classic pork, beef, or seafood"
+        },
+        {
+          "name": "Pan Fried Dumplings",
+          "price": "$9",
+          "category": "food",
+          "description": "5 pieces - shrimp cabbage, wagyu beef, or veggie"
+        },
+        {
+          "name": "Hargow",
+          "price": "$7",
+          "category": "food",
+          "description": "4pcs steamed Cantonese dumplings with shrimps"
+        },
+        {
+          "name": "Satay Chicken",
+          "price": "$8",
+          "category": "food",
+          "description": "Marinated chicken skewers with peanut sauce"
+        },
+        {
+          "name": "Roti with Curry Sauce",
+          "price": "$8",
+          "category": "food",
+          "description": "8 pcs with red, green, or massaman curry"
+        },
+        {
+          "name": "Tom Yum Shrimp",
+          "price": "$7",
+          "category": "food",
+          "description": "Thai spicy and sour soup with shrimps"
+        },
+        {
+          "name": "Tom Kha Chicken",
+          "price": "$6",
+          "category": "food",
+          "description": "Tangy coconut soup with lemongrass and galangal"
+        },
+        {
+          "name": "House Wine",
+          "price": "$1/oz",
+          "category": "drink",
+          "description": "Well brand house wine"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://popmenucloud.com/cdn-cgi/image/width=1200,height=630,format=auto,fit=cover/haiukyqw/8e5fba75-6dfa-4179-857f-6c643b0b7a1a.jpg",
+      "credit_name": "Purple Panda ChiThai Bistro",
+      "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-04"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "mongolie-grill-whistler",
     "name": "Mongolie Grill Whistler",
     "formatted_address": "4295 Blackcomb Wy #201, Whistler, BC",
@@ -22111,18 +22981,9 @@
         5,
         6
       ],
-      "start": "16:00",
+      "start": "15:00",
       "end": "18:00",
-      "extra_windows": [
-        {
-          "days": [
-            2
-          ],
-          "start": "19:00",
-          "end": null,
-          "label": "Trivia Tuesday Extended Happy Hour"
-        }
-      ],
+      "extra_windows": [],
       "verified": false,
       "verified_source": null,
       "source_url": "https://creekbread.com/",
@@ -22131,31 +22992,31 @@
           "name": "Sleeves",
           "price": "$6",
           "category": "drink",
-          "description": "Beer"
+          "description": "Beer sleeves during Après"
         },
         {
           "name": "Pitchers",
           "price": "$17",
           "category": "drink",
-          "description": "Beer"
+          "description": "Beer pitchers during Après"
         },
         {
           "name": "Wine",
           "price": "$9",
           "category": "drink",
-          "description": "Glass"
+          "description": "Glass of wine during Après"
         },
         {
           "name": "Margaritas",
           "price": "$10",
           "category": "drink",
-          "description": "Cocktail"
+          "description": "Margaritas during Après"
         },
         {
           "name": "Long Island Pitchers",
           "price": "$38",
           "category": "drink",
-          "description": "Long Island Iced Tea pitcher"
+          "description": "Long Island Iced Tea pitchers during Après"
         }
       ]
     },
@@ -22165,7 +23026,7 @@
       "credit_url": "https://creekbread.com/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-04"
+    "last_synced_at": "2026-12-04"
   },
   {
     "place_id": null,
@@ -59420,16 +60281,16 @@
       "source_url": "https://www.grizzlyflatbread.ca/special-offers",
       "deals": [
         {
-          "name": "Veggie Pizza",
+          "name": "Personal Veggie or Vegan Pizza",
           "price": "$10",
           "category": "food",
-          "description": "10\" Personal Veggie or Vegan Pizza"
+          "description": "10\" personal veggie or vegan pizza, everyday between 2pm and 5pm"
         },
         {
-          "name": "Meat Pizza",
+          "name": "Personal Meat Pizza",
           "price": "$12",
           "category": "food",
-          "description": "10\" Personal Meat Pizza"
+          "description": "10\" personal meat pizza, everyday between 2pm and 5pm"
         }
       ]
     },
@@ -59439,7 +60300,7 @@
       "credit_url": "https://www.grizzlyflatbread.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-10-25"
+    "last_synced_at": "2026-12-04"
   },
   {
     "place_id": null,

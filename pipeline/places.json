@@ -49833,5 +49833,141 @@
     },
     "matched_name": "La Torino Trattoria",
     "synced_at": "2026-12-03"
+  },
+  "nick-s-steakhouse-pizza": {
+    "place_id": "ChIJOabzc6FvcVMRHtwFl3imFfQ",
+    "rating": 4.4,
+    "user_ratings_total": 3058,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Nick's Steakhouse & Pizza",
+    "synced_at": "2026-12-04"
+  },
+  "blackbird-public-urban-bar": {
+    "place_id": "ChIJr2SmkeF3cVMRX5OlrzkZG-8",
+    "rating": 4.3,
+    "user_ratings_total": 1163,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Blackbird Public Urban Bar",
+    "synced_at": "2026-12-04"
+  },
+  "buchanan-s-chop-house": {
+    "place_id": "ChIJkYSEauVvcVMRPLfmYn_G0dU",
+    "rating": 4.5,
+    "user_ratings_total": 831,
+    "price_level": 3,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Buchanan's Chop House",
+    "synced_at": "2026-12-04"
+  },
+  "gaucho-brazilian-barbecue": {
+    "place_id": "ChIJVQoVWlZwcVMRoOCLXOjTZzM",
+    "rating": 4.6,
+    "user_ratings_total": 2764,
+    "price_level": 3,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Gaucho Brazilian Barbecue",
+    "synced_at": "2026-12-04"
+  },
+  "fonda-fora": {
+    "place_id": "ChIJk6n3CYRvcVMRSqF6aFf8CaU",
+    "rating": 4.3,
+    "user_ratings_total": 1074,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Fonda Fora",
+    "synced_at": "2026-12-04"
+  },
+  "the-ranchmen-s-club": {
+    "place_id": "ChIJPakHHB5wcVMR3-NW7gPiuDI",
+    "rating": 4.6,
+    "user_ratings_total": 380,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "The Ranchmen's Club",
+    "synced_at": "2026-12-04"
+  },
+  "briggs-restaurant-bar": {
+    "place_id": "ChIJ7SpiQQCdcVMRUPu3-PKyYU4",
+    "rating": 4.4,
+    "user_ratings_total": 205,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Briggs Restaurant & Bar",
+    "synced_at": "2026-12-04"
+  },
+  "purple-panda-chithai-bistro": {
+    "place_id": "ChIJvfzYmdQjh1QRKRx7uzx3zDA",
+    "rating": 4.2,
+    "user_ratings_total": 200,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Purple Panda ChiThai Bistro",
+    "synced_at": "2026-12-04"
   }
 }
