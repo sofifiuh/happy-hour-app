@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-04-8462a7b8",
+ "data_version": "2026-12-04-61809a9d",
  "venues": [
   {
    "id": "ancora",
@@ -8740,7 +8740,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://nickssteakandpizza.com/wp-content/uploads/2022/09/DSC07271-scaled.jpg",
+     "credit_name": "Nick's Steakhouse & Pizza",
+     "credit_url": "http://nickssteakandpizza.com/our-culture/",
+     "source": "official_website"
+    },
+    {
+     "url": "http://nickssteakandpizza.com/wp-content/uploads/2024/12/Nicks-Steakhouse-17-scaled.jpg",
+     "credit_name": "Nick's Steakhouse & Pizza",
+     "credit_url": "http://nickssteakandpizza.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://nickssteakandpizza.com/wp-content/uploads/2018/11/contact-bg.jpg",
+     "credit_name": "Nick's Steakhouse & Pizza",
+     "credit_url": "http://nickssteakandpizza.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "http://nickssteakandpizza.com/wp-content/uploads/2024/12/Nicks-Steakhouse-3-scaled.jpg",
+     "credit_name": "Nick's Steakhouse & Pizza",
+     "credit_url": "http://nickssteakandpizza.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://nickssteakandpizza.com/wp-content/uploads/2022/10/IMG_9042.jpg",
+     "credit_name": "Nick's Steakhouse & Pizza",
+     "credit_url": "http://nickssteakandpizza.com/our-culture/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8804,9 +8835,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://nickssteakandpizza.com/wp-content/uploads/2024/11/IMG_9626.jpg",
+    "url": "https://nickssteakandpizza.com/wp-content/uploads/2022/10/DSC02767-scaled.jpg",
     "credit_name": "Nick's Steakhouse & Pizza",
-    "credit_url": "http://nickssteakandpizza.com/",
+    "credit_url": "http://nickssteakandpizza.com/about-nicks/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
@@ -8840,7 +8871,38 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/THE-DOGWOOD-BAR-STEAK-BITES-9998-scaled.jpg",
+     "credit_name": "Blackbird Public Urban Bar",
+     "credit_url": "https://blackbirdpub.com/about/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/2515-Growler-scaled-1-2048x1549.jpg",
+     "credit_name": "Blackbird Public Urban Bar",
+     "credit_url": "https://blackbirdpub.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/IMG_-9-1.jpg",
+     "credit_name": "Blackbird Public Urban Bar",
+     "credit_url": "https://blackbirdpub.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/IMG_-37.jpg",
+     "credit_name": "Blackbird Public Urban Bar",
+     "credit_url": "https://blackbirdpub.com/about/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/IMG_-17.jpg",
+     "credit_name": "Blackbird Public Urban Bar",
+     "credit_url": "https://blackbirdpub.com/about/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8904,9 +8966,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/Crafted-2515-Lager-Logo-1.png",
+    "url": "https://blackbirdpub.com/wp-content/uploads/2020/12/IMG_-36zen.jpg",
     "credit_name": "Blackbird Public Urban Bar",
-    "credit_url": "http://www.blackbirdpub.com/",
+    "credit_url": "https://blackbirdpub.com/about/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
@@ -8940,7 +9002,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "http://buchanans.ca/wp-content/uploads/2014/12/Katy-Buchanans-vignette-0431-1200x900.jpg",
+     "credit_name": "Buchanan's Chop House",
+     "credit_url": "http://buchanans.ca/private-functions/",
+     "source": "official_website"
+    },
+    {
+     "url": "http://buchanans.ca/wp-content/uploads/2017/05/BUCHANANS-043.jpg",
+     "credit_name": "Buchanan's Chop House",
+     "credit_url": "http://buchanans.ca/about/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8991,10 +9066,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/buchanan-s-chop-house.jpg",
+    "url": "http://buchanans.ca/wp-content/uploads/2014/12/BR-0071-wide-1440x900.jpg",
     "credit_name": "Buchanan's Chop House",
-    "credit_url": "https://maps.google.com/maps/contrib/113848715726328975723",
-    "source": "google_places"
+    "credit_url": "http://buchanans.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
    "primary_type": null,
@@ -9027,7 +9102,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://www.brazilianbbq.ca/wp-content/uploads/2019/05/about.jpg",
+     "credit_name": "Gaucho Brazilian Barbecue",
+     "credit_url": "https://www.brazilianbbq.ca/about/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.brazilianbbq.ca/wp-content/uploads/2020/05/home-buckets4.jpg",
+     "credit_name": "Gaucho Brazilian Barbecue",
+     "credit_url": "https://www.brazilianbbq.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.brazilianbbq.ca/wp-content/uploads/2022/01/bucket-coffee-min.jpg",
+     "credit_name": "Gaucho Brazilian Barbecue",
+     "credit_url": "https://www.brazilianbbq.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.brazilianbbq.ca/wp-content/uploads/2024/08/about_images_5.jpg",
+     "credit_name": "Gaucho Brazilian Barbecue",
+     "credit_url": "https://www.brazilianbbq.ca/about/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9184,10 +9284,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/gaucho-brazilian-barbecue.jpg",
-    "credit_name": "Li Yu",
-    "credit_url": "https://maps.google.com/maps/contrib/116478971804689543131",
-    "source": "google_places"
+    "url": "https://www.brazilianbbq.ca/wp-content/uploads/2024/08/about_images_2.jpg",
+    "credit_name": "Gaucho Brazilian Barbecue",
+    "credit_url": "https://www.brazilianbbq.ca/about/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
    "primary_type": null,
@@ -9220,7 +9320,26 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/60634990c564411c24723153/fd59fed3-175e-490f-a1f9-beb507fe8ffa/Fonda+Fora+Room+Images+by+Eduardo+Abarca+Studio+%2815%29.jpg",
+     "credit_name": "Fonda Fora",
+     "credit_url": "https://www.fondafora.com/about",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/60634990c564411c24723153/c2ca08c5-a4d2-4c79-82e6-05f5288dd8ef/Fonda+Fora+Room+Images+by+Eduardo+Abarca+Studio+%2843%29.jpg",
+     "credit_name": "Fonda Fora",
+     "credit_url": "https://www.fondafora.com/about",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/60634990c564411c24723153/016821e3-9d71-4245-a0f1-ac34af1711fa/Fonda+Fora.jpg",
+     "credit_name": "Fonda Fora",
+     "credit_url": "https://www.fondafora.com/?SEO_id=GMB--R-YYCDAUP",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9320,9 +9439,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/60634990c564411c24723153/t/60c266436fe1a92b8ba3d09b/1627581658451/FFNavLogo.png?format=1500w",
+    "url": "https://video.squarespace-cdn.com/content/v1/60634990c564411c24723153/f180131d-64a8-49d9-8184-764f5fa69438/thumbnail",
     "credit_name": "Fonda Fora",
-    "credit_url": "http://www.fondafora.com/?SEO_id=GMB--R-YYCDAUP",
+    "credit_url": "https://www.fondafora.com/events-landing-page",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
@@ -9356,7 +9475,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://ranchmensclub.com/getmedia/6a800d8d-d56a-4dc3-aaef-1109b25c5488/75.aspx",
+     "credit_name": "The Ranchmen's Club",
+     "credit_url": "https://ranchmensclub.com/About_The_Club/Cigar_Lounge_-_Coming_Soon",
+     "source": "official_website"
+    },
+    {
+     "url": "https://ranchmensclub.com/getmedia/6dfab2f7-f00c-4a6f-b870-a20dfe0b28ca/About_the_club.aspx?width=2000&height=885&ext=.jpg",
+     "credit_name": "The Ranchmen's Club",
+     "credit_url": "https://ranchmensclub.com/About_The_Club",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9426,9 +9558,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://ranchmensclub.com/apple-touch-icon",
+    "url": "https://ranchmensclub.com/getmedia/475e6dfb-d874-47cc-a0be-91ef2f160aa2/73.aspx",
     "credit_name": "The Ranchmen's Club",
-    "credit_url": "https://ranchmensclub.com/",
+    "credit_url": "https://ranchmensclub.com/About_The_Club/Cigar_Lounge_-_Coming_Soon",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-04",
@@ -9462,7 +9594,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://briggsbar.ca/assets/img/photos/hero-table.webp",
+     "credit_name": "Briggs Restaurant & Bar",
+     "credit_url": "https://briggsbar.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://briggsbar.ca/assets/img/photos/dish-calamari.webp",
+     "credit_name": "Briggs Restaurant & Bar",
+     "credit_url": "https://briggsbar.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://briggsbar.ca/assets/img/photos/dessert-tart.webp",
+     "credit_name": "Briggs Restaurant & Bar",
+     "credit_url": "https://briggsbar.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://briggsbar.ca/assets/img/photos/room-private.webp",
+     "credit_name": "Briggs Restaurant & Bar",
+     "credit_url": "https://briggsbar.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9584,7 +9741,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://briggsbar.ca/assets/img/photos/hero-table.webp",
+    "url": "https://briggsbar.ca/assets/img/photos/room-dining.webp",
     "credit_name": "Briggs Restaurant & Bar",
     "credit_url": "https://briggsbar.ca/",
     "source": "official_website"
@@ -9620,7 +9777,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://popmenucloud.com/cdn-cgi/image/width%3D2304%2Cheight%3D2304%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/ojmurnhk/f5074c93-6c60-4286-955a-c53fd595acef.jpeg",
+     "credit_name": "Purple Panda ChiThai Bistro",
+     "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+     "source": "official_website"
+    },
+    {
+     "url": "https://popmenucloud.com/cdn-cgi/image/width%3D2304%2Cheight%3D2304%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/ojmurnhk/e5b2dc1f-5bf2-437e-9fb9-dec16c18255d.jpg",
+     "credit_name": "Purple Panda ChiThai Bistro",
+     "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+     "source": "official_website"
+    },
+    {
+     "url": "https://popmenucloud.com/cdn-cgi/image/width%3D2304%2Cheight%3D2304%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/ojmurnhk/142a56f3-2ee5-4566-9ae5-4cff51052a81.jpeg",
+     "credit_name": "Purple Panda ChiThai Bistro",
+     "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+     "source": "official_website"
+    },
+    {
+     "url": "https://popmenucloud.com/cdn-cgi/image/width%3D2304%2Cheight%3D2304%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/ojmurnhk/858e494e-e440-40c6-869a-d73b22bc9fa0.jpeg",
+     "credit_name": "Purple Panda ChiThai Bistro",
+     "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9720,7 +9902,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://popmenucloud.com/cdn-cgi/image/width=1200,height=630,format=auto,fit=cover/haiukyqw/8e5fba75-6dfa-4179-857f-6c643b0b7a1a.jpg",
+    "url": "https://popmenucloud.com/cdn-cgi/image/width%3D2304%2Cheight%3D2304%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/ojmurnhk/54eea063-d0fa-40cd-87e7-dbd349cd7c3f.jpeg",
     "credit_name": "Purple Panda ChiThai Bistro",
     "credit_url": "https://www.purplepandawhistler.com/?y_source=1_MTAxNzkzODE4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
     "source": "official_website"
@@ -43272,10 +43454,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/the-unicorn.jpg",
-    "credit_name": "Shawn Parker",
-    "credit_url": "https://maps.google.com/maps/contrib/102597814643225466386",
-    "source": "google_places"
+    "url": "https://superpub.ca/wp-content/uploads/2023/10/Untitled-1.png",
+    "credit_name": "The Unicorn",
+    "credit_url": "http://superpub.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "pub",
@@ -43416,7 +43598,13 @@
    },
    "photos": [
     {
-     "url": "https://thepalomino.ca/wp-content/uploads/2023/11/palomino-menu-banner-04-mob.jpg.webp",
+     "url": "https://thepalomino.ca/wp-content/uploads/sb-instagram-feed-images/884984528_18642476746037848_7313844267312452031_nfull.webp",
+     "credit_name": "Palomino Smokehouse",
+     "credit_url": "https://thepalomino.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://thepalomino.ca/wp-content/uploads/sb-instagram-feed-images/928646390_18650244703037848_3321023181429897880_nfull.webp",
      "credit_name": "Palomino Smokehouse",
      "credit_url": "https://thepalomino.ca/",
      "source": "official_website"
@@ -43498,9 +43686,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://thepalomino.ca/wp-content/uploads/sb-instagram-feed-images/884984528_18642476746037848_7313844267312452031_nfull.webp",
+    "url": "https://thepalomino.ca/wp-content/uploads/2023/11/Showroom-Upstairs-1-Mob.jpg.webp",
     "credit_name": "Palomino Smokehouse",
-    "credit_url": "https://thepalomino.ca/",
+    "credit_url": "https://thepalomino.ca/live-events/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -43960,10 +44148,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/last-best-brewing-distilling.jpg",
+    "url": "https://lastbestbrewing.com/wp-content/uploads/2025/04/circle-image-1-e1611073530331.webp",
     "credit_name": "Last Best Brewing & Distilling",
-    "credit_url": "https://maps.google.com/maps/contrib/102080637753424745417",
-    "source": "google_places"
+    "credit_url": "http://lastbestbrewing.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "brewpub",
@@ -45204,9 +45392,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Baja-fish.webp",
+    "url": "https://warehousegroup.ca/wp-content/uploads/2026/06/warehouse-late-night-food-group-table-150x150.jpg",
     "credit_name": "El Furniture Warehouse",
-    "credit_url": "https://warehousegroup.ca/",
+    "credit_url": "http://www.warehousegroup.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -46730,9 +46918,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/74b528c0-95fe-4ba1-864c-0c14bdbb7349/DSC06372.jpg",
+    "url": "http://static1.squarespace.com/static/5e6d446582e25e7288de993f/t/5f29ebe334753f72cbcef770/1596582885832/PB-Logo-1.png?format=1500w",
     "credit_name": "Penny Black Bar & Kitchen",
-    "credit_url": "https://www.pennyblackcalgary.com/pennyblackeventscalgary",
+    "credit_url": "https://www.pennyblackcalgary.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -46860,14 +47048,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://www.madrose.pub/wp-content/uploads/2019/11/Bar22a.jpg",
-     "credit_name": "Mad Rose Pub Royal Oak",
-     "credit_url": "https://www.madrose.pub/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -48544,14 +48725,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://static.wixstatic.com/media/11062b_428fbdd2c3244d55b77184c7847702b6f000.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_428fbdd2c3244d55b77184c7847702b6f000.jpg",
-     "credit_name": "The George Traditional House- Okotoks",
-     "credit_url": "https://www.thegeorgeokotoks.com/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -48609,9 +48783,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/a179f4f8aa3340329415f11be9d9f5cb.jpg/v1/fill/w_1338,h_1213,al_c,q_85,enc_avif,quality_auto/a179f4f8aa3340329415f11be9d9f5cb.jpg",
+    "url": "https://static.wixstatic.com/media/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png/v1/fit/w_2500,h_1330,al_c/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png",
     "credit_name": "The George Traditional House- Okotoks",
-    "credit_url": "https://www.thegeorgeokotoks.com/",
+    "credit_url": "http://www.thegeorgeokotoks.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -49076,10 +49250,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-6.jpg",
-    "credit_name": "Bearfoot Bistro",
-    "credit_url": "https://bearfootbistro.com/",
-    "source": "official_website"
+    "url": "photos/bearfoot-bistro.jpg",
+    "credit_name": "Jennifer Q",
+    "credit_url": "https://maps.google.com/maps/contrib/104581221601204771552",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "restaurant",
@@ -49206,14 +49380,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://kingeddy.ca/wp-content/uploads/PW2022_Finale_jedmund-03-1024x683.png",
-     "credit_name": "King Eddy",
-     "credit_url": "https://kingeddy.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -49333,7 +49500,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://kingeddy.ca/wp-content/uploads/KE-Fall-Happy-Hour_crop-1024x683.jpg",
+    "url": "https://kingeddy.ca/wp-content/uploads/PW2022_Finale_jedmund-03-1024x683.png",
     "credit_name": "King Eddy",
     "credit_url": "https://kingeddy.ca/",
     "source": "official_website"
@@ -50155,10 +50322,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://mardaloopbrewing.com/images/tiles/Events3.JPG",
-    "credit_name": "Marda Loop Brewing Company Inc.",
-    "credit_url": "https://mardaloopbrewing.com/",
-    "source": "official_website"
+    "url": "photos/marda-loop-brewing-company-inc.jpg",
+    "credit_name": "Sally Ragusa",
+    "credit_url": "https://maps.google.com/maps/contrib/102661746156876934209",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "brewpub",
@@ -50370,10 +50537,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/17.jpeg",
-    "credit_name": "Ducks On The Roof",
-    "credit_url": "https://ducksontheroof.ca/sports-events/",
-    "source": "official_website"
+    "url": "photos/ducks-on-the-roof.jpg",
+    "credit_name": "Steven Livingstone",
+    "credit_url": "https://maps.google.com/maps/contrib/111195939335152669828",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "bar_and_grill",
@@ -51959,7 +52126,19 @@
      "source": "official_website"
     },
     {
+     "url": "https://static.wixstatic.com/media/4585cd_fe971fe7665545858dcde5ffe6d19e47~mv2.jpg/v1/crop/x_0,y_841,w_3456,h_3502/fill/w_1346,h_1168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_8812_JPG.jpg",
+     "credit_name": "The Attic Bar & Stage",
+     "credit_url": "https://www.theatticyyc.ca/",
+     "source": "official_website"
+    },
+    {
      "url": "https://static.wixstatic.com/media/4585cd_8019a451822c418a9cd715a342f185c4~mv2.jpg/v1/crop/x_114,y_388,w_953,h_775/fill/w_804,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0N6A6821.jpg",
+     "credit_name": "The Attic Bar & Stage",
+     "credit_url": "https://www.theatticyyc.ca/privateevents",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/4585cd_e0587e65964741faa9df70a2c6cb4494~mv2.jpg/v1/fill/w_804,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_9252_JPG.jpg",
      "credit_name": "The Attic Bar & Stage",
      "credit_url": "https://www.theatticyyc.ca/privateevents",
      "source": "official_website"
@@ -52040,9 +52219,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/4585cd_3c6f347e2b424d39a68ebe971d85b0c7~mv2.jpg/v1/fill/w_812,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0N6A6804.jpg",
+    "url": "https://static.wixstatic.com/media/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png/v1/fit/w_2500,h_1330,al_c/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png",
     "credit_name": "The Attic Bar & Stage",
-    "credit_url": "https://www.theatticyyc.ca/privateevents",
+    "credit_url": "https://www.theatticyyc.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -52191,7 +52370,7 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/640936ebf8282b4923b9595d/t/64f9aa7de50c7925e8f09847/1694083709973/orange.png?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/640936ebf8282b4923b9595d/5122c627-c3a6-4325-b22a-e66ac2ef29eb/player.jpg",
     "credit_name": "Sweet Loretta Bar",
     "credit_url": "https://www.sweetlorettabar.ca/",
     "source": "official_website"
@@ -52829,9 +53008,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/a2c6dde6-ecf5-41ac-9a78-f5696311e7b6/DSC09275.jpg",
+    "url": "http://static1.squarespace.com/static/6442f538ee1a772cba8692a1/t/66ad3f364c13143448f415d9/1722629942878/20230426_195332830_iOS.jpg?format=1500w",
     "credit_name": "Bar Chouette",
-    "credit_url": "https://www.barchouette.ca/",
+    "credit_url": "http://www.barchouette.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -53070,10 +53249,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/b0aaccfe3184632bd90aa359559d38f110b3d3b99921c44398f4d2da/media/menus_side_image.7077f229.jpeg",
+    "url": "photos/magpie.jpg",
     "credit_name": "Magpie",
-    "credit_url": "https://www.magpieyyc.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/114314274111638046228",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "cocktail_bar",
@@ -53299,10 +53478,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/the-unicorn-on-4.jpg",
-    "credit_name": "David Reeves",
-    "credit_url": "https://maps.google.com/maps/contrib/105466133826833593612",
-    "source": "google_places"
+    "url": "https://theunicornonfour.ca/wp-content/uploads/2023/09/Untitled-2-1.png",
+    "credit_name": "The Unicorn on 4",
+    "credit_url": "http://www.theunicornonfour.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "bar",
@@ -53881,10 +54060,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/pigeonhole-downtown.jpg",
+    "url": "https://c-p.rmcdn.net/6758b83faa2f9d1429e550b8/5163028/Screenshot-15c7ba46-a03c-45f0-a91c-e1c074720639_readyscr_1024.jpg",
     "credit_name": "Pigeonhole Downtown",
-    "credit_url": "https://maps.google.com/maps/contrib/115690193498814532216",
-    "source": "google_places"
+    "credit_url": "https://www.pigeonholeyyc.ca/pigeonholedowntown/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "restaurant",
@@ -54773,10 +54952,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/una-pizza-wine-calgary-17th-ave.jpg",
-    "credit_name": "Singaram Mandayam",
-    "credit_url": "https://maps.google.com/maps/contrib/105956026935831990730",
-    "source": "google_places"
+    "url": "https://unapizzeria.com/wp-content/uploads/2024/11/events-scaled.jpg",
+    "credit_name": "UNA pizza + wine Calgary: 17th Ave",
+    "credit_url": "https://unapizzeria.com/events/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": null,
@@ -56497,6 +56676,24 @@
    },
    "photos": [
     {
+     "url": "https://fsmyyc.com/wp-content/uploads/2018/10/fsm_homepage_cocktail.jpg",
+     "credit_name": "First Street Market: Food Hall & Bar",
+     "credit_url": "https://fsmyyc.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://fsmyyc.com/wp-content/uploads/sb-instagram-feed-images/345771579_796072614951720_8566211912384197495_nfull.jpg",
+     "credit_name": "First Street Market: Food Hall & Bar",
+     "credit_url": "https://fsmyyc.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://fsmyyc.com/wp-content/uploads/sb-instagram-feed-images/345020899_815598169999951_4281057137625288102_nfull.jpg",
+     "credit_name": "First Street Market: Food Hall & Bar",
+     "credit_url": "https://fsmyyc.com/",
+     "source": "official_website"
+    },
+    {
      "url": "https://fsmyyc.com/wp-content/uploads/sb-instagram-feed-images/348301422_774339394291029_1167133929937788692_nfull.jpg",
      "credit_name": "First Street Market: Food Hall & Bar",
      "credit_url": "https://fsmyyc.com/",
@@ -56672,20 +56869,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://ibuyyc.com/wp-content/uploads/2026/03/IBU-Dumplings-scaled.webp",
-     "credit_name": "IBU Restaurant and Bar",
-     "credit_url": "https://ibuyyc.com/catering-by-ibu/",
-     "source": "official_website"
-    },
-    {
-     "url": "https://ibuyyc.com/wp-content/uploads/2026/09/Ibu-chefs-table-scaled.jpg",
-     "credit_name": "IBU Restaurant and Bar",
-     "credit_url": "https://ibuyyc.com/private-event-booking/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -56799,10 +56983,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://ibuyyc.com/wp-content/uploads/2026/09/Red-Door-Room-scaled.jpg",
+    "url": "photos/ibu-restaurant-and-bar.jpg",
     "credit_name": "IBU Restaurant and Bar",
-    "credit_url": "https://ibuyyc.com/private-event-booking/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/102316668790710527827",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "asian_fusion_restaurant",
@@ -57634,12 +57818,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "http://static1.squarespace.com/static/6503f84e4355510ffeffec58/t/654840cc1e7bb17aaa3c7bd1/1699234044660/ANABELXB%2BS-24.jpg?format=1500w",
-    "credit_name": "Bow & Stern",
-    "credit_url": "http://www.bowandstern.ca/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-03",
    "primary_type": "seafood_restaurant",
    "reservable": true,
@@ -60807,14 +60986,7 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [
-    {
-     "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/hero-section-caramba.webp",
-     "credit_name": "Caramba Restaurant",
-     "credit_url": "https://www.carambarestaurant.com/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -60963,9 +61135,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.carambarestaurant.com/wp-content/uploads/2026/01/Quattro-Full-Logo.jpg",
+    "url": "https://www.carambarestaurant.com/wp-content/uploads/2025/05/hero-section-caramba.webp",
     "credit_name": "Caramba Restaurant",
-    "credit_url": "http://www.carambarestaurant.com/",
+    "credit_url": "https://www.carambarestaurant.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-03",
