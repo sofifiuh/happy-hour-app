@@ -25,6 +25,206 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "masa-mama-taqueria",
+    "name": "Masa Mama Taqueria",
+    "formatted_address": "3429 22 St SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.023433999999995,
+        "lng": -114.1145392
+      }
+    },
+    "formatted_phone_number": "(403) 971-3940",
+    "website": "https://masamama.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "16:00",
+      "end": "17:00",
+      "extra_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "22:00",
+          "label": "Late night"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://masamama.com/pages/menu",
+      "deals": [
+        {
+          "name": "Margaritas",
+          "price": "$10",
+          "category": "drink",
+          "description": "Also available Mondays all day"
+        },
+        {
+          "name": "Tacos",
+          "price": "25% off",
+          "category": "food",
+          "description": "Also available Tuesdays all day"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "http://masamama.com/cdn/shop/files/Masa-Mama-Tacos-Best-in-Calgary.jpg?v=1734552425",
+      "credit_name": "Masa Mama Taqueria",
+      "credit_url": "https://masamama.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-05"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "spicy-amigos",
+    "name": "Spicy Amigos",
+    "formatted_address": "821 4 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.0496602,
+        "lng": -114.07994289999999
+      }
+    },
+    "formatted_phone_number": "(587) 353-1484",
+    "website": "http://spicyamigos.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://spicyamigos.com/menu/",
+      "deals": [
+        {
+          "name": "Quesadilla",
+          "price": "$10.49",
+          "category": "food",
+          "description": "Flour tortilla with cheese and meat choice, served with lettuce, pico de gallo, crema, and salsa"
+        },
+        {
+          "name": "Two Sopes",
+          "price": "$10.49",
+          "category": "food",
+          "description": "Two sopes topped with lettuce, refried beans, cheese, crema, meat choice, and salsa"
+        },
+        {
+          "name": "Queso Fundido",
+          "price": "$16.49",
+          "category": "food",
+          "description": "Melted cheese with chorizo, carnitas, or mushroom on cast iron skillet with tortillas and salsa verde"
+        },
+        {
+          "name": "Totopos",
+          "price": "$10.49",
+          "category": "food",
+          "description": "Crispy corn chips with pico de gallo or refried beans and homemade salsa"
+        },
+        {
+          "name": "Guacamole & Chips",
+          "price": "$10.49",
+          "category": "food",
+          "description": "Crispy corn tortilla chips with fresh homemade guacamole"
+        },
+        {
+          "name": "Cocktail Empanadas",
+          "price": "$7.49",
+          "category": "food",
+          "description": "Six corn empanadas with chicken, cheese, or beef filling served with salsa"
+        },
+        {
+          "name": "Margarita",
+          "price": "$7.49",
+          "category": "drink",
+          "description": "Silver tequila, cointreau, natural fruit pulp, lime juice, orange pulp, syrup (Lime, Guava, Passion Fruit, Mango, Blackberry, Jalapeño; +$1 for blended)"
+        },
+        {
+          "name": "Beer",
+          "price": "$5.99",
+          "category": "drink",
+          "description": "Corona, Negra Modelo, Modelo Especial, Tecate Tall Boy, or Pacífico"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-05"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "nick-s-steakhouse-pizza",
     "name": "Nick's Steakhouse & Pizza",
     "formatted_address": "2430 Crowchild Trail NW, Calgary, AB",
@@ -76965,7 +77165,7 @@
         6,
         0
       ],
-      "start": "13:00",
+      "start": "15:00",
       "end": "17:00",
       "verified": false,
       "verified_source": null,
@@ -76973,7 +77173,7 @@
       "deals": [],
       "extra_windows": []
     },
-    "last_synced_at": "2026-08-31",
+    "last_synced_at": "2026-12-05",
     "cover_image": {
       "url": "http://static1.squarespace.com/static/568aa769841abad823732cca/t/5b7de76488251b2ccdaf4ae1/1534977895868/Livia-Sweets--logo-2.jpg?format=1500w",
       "credit_name": "LIVIA Forno e Vino",

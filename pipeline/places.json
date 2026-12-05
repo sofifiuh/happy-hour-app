@@ -49969,5 +49969,39 @@
     },
     "matched_name": "Purple Panda ChiThai Bistro",
     "synced_at": "2026-12-04"
+  },
+  "masa-mama-taqueria": {
+    "place_id": "ChIJXasEIz5xcVMRnllAS6-OC_8",
+    "rating": 4.3,
+    "user_ratings_total": 246,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Masa Mama Taqueria",
+    "synced_at": "2026-12-05"
+  },
+  "spicy-amigos": {
+    "place_id": "ChIJo_a6pOVvcVMR3xN74QF1MfE",
+    "rating": 4.4,
+    "user_ratings_total": 1429,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Spicy Amigos",
+    "synced_at": "2026-12-05"
   }
 }

@@ -18663,7 +18663,7 @@
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "verdict": "hours_only",
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-05"
   },
   "ChIJdWULgytyhlQR9EUQyHopKL0": {
     "id": "davie-dosa-company",
@@ -31828,5 +31828,539 @@
     "name": "Bento Sushi",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-04"
+  },
+  "ChIJizMyijz4hlQR04kIIHWSV1g": {
+    "id": "mags99-fried-chicken-and-mexican-cantina",
+    "name": "Mags99 Fried Chicken and Mexican Cantina",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJRdhfVwBzhlQRWaPB8apSM4g": {
+    "id": "taqueria-jalisco-mexican-restaurant-2",
+    "name": "Taqueria Jalisco Mexican Restaurant",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJp3OSJZBGhFQR--7aD6n-Qrg": {
+    "id": "legends-bistro",
+    "name": "Legends Bistro",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJYULU21RvcVMRslOr-v6lXPM": {
+    "id": "sumaq",
+    "name": "SUMAQ",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJXasEIz5xcVMRnllAS6-OC_8": {
+    "id": "masa-mama-taqueria",
+    "name": "Masa Mama Taqueria",
+    "verdict": "published",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ8aPO97nVhVQR8WL-9WhYeKo": {
+    "id": "pitt-meadows-regional-airport-ypk",
+    "name": "Pitt Meadows Regional Airport (YPK)",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJLyiydABzhlQRa-PA89MDwI8": {
+    "id": "taqueria-jalisco-mexican-restaurant-3",
+    "name": "Taqueria Jalisco Mexican Restaurant",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJEzrsvSh7cVMRZ_FfMbjNTQI": {
+    "id": "tacos-mexico-memorial",
+    "name": "Tacos Mexico Memorial",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJO1SzNLI8h1QRERNeZCAzF1U": {
+    "id": "la-cantina-tacos",
+    "name": "La Cantina Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJo_a6pOVvcVMR3xN74QF1MfE": {
+    "id": "spicy-amigos",
+    "name": "Spicy Amigos",
+    "verdict": "published",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJvaDy53GFcUERWSlJ06WZRN0": {
+    "id": "tacos-mexico-macleod",
+    "name": "Tacos Mexico Macleod",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJrXywcmTUhVQRMHJF2eS0RcU": {
+    "id": "dona-donair-maple-ridge",
+    "name": "Dona Donair Maple Ridge",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJNXLHPVplcVMRd3dQSF-vuEk": {
+    "id": "taquer-a-el-charrito",
+    "name": "Taquería El Charrito",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJHyIB0-VvcVMR-u3lvnDQXPE": {
+    "id": "quesada-burritos-tacos",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJbXqkrHhlcVMRyUOEwAla9rg": {
+    "id": "casa-catrina",
+    "name": "Casa Catrina",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ7YQ1H4d2cVMRe6VWBR92qfw": {
+    "id": "fiesta-market-restaurant-mexican",
+    "name": "Fiesta Market & Restaurant | Mexican",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJKSPqeeBwcVMRMmzsoHe-w4U": {
+    "id": "tu-tierra-restaurant",
+    "name": "Tu Tierra Restaurant",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJZ722lNh7cVMRrRtyr9twSfc": {
+    "id": "golden-cactus-mexican-grill-restaurant-calgary",
+    "name": "Golden Cactus Mexican Grill | Restaurant calgary",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJK-MNr2p0hlQR_2ODdC13r6E": {
+    "id": "sushi-co",
+    "name": "Sushi & Co",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJM1NME1FocVMRQYgNrG0b8oU": {
+    "id": "costa-fresh-mexican-grill",
+    "name": "Costa Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ03Afz7nKhVQR3si-ZBCPoAM": {
+    "id": "tony-s-place",
+    "name": "Tony's Place",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJvwNMCqZAhFQRsJhjCBZ0uNE": {
+    "id": "taco-bell-2",
+    "name": "Taco Bell",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJZxpvRtrKhVQROEujMt1ASSg": {
+    "id": "mucho-burrito-fresh-mexican-grill-3",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJO6atmq4zhFQRNbOE7wIGsL0": {
+    "id": "corona-s-mexican-restaurant-inc",
+    "name": "Corona's Mexican Restaurant Inc",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ__8vIdxvcVMR2NlvIdCqvg4": {
+    "id": "la-casa-latina-restaurant",
+    "name": "La Casa Latina Restaurant",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJXTJUBEdKhFQRissHldQP6uE": {
+    "id": "taco-del-mar",
+    "name": "Taco Del Mar",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ6dgXFll2hlQRC_7WQ4bDclg": {
+    "id": "togo-sushi",
+    "name": "Togo Sushi",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ7VpGbq9lcVMRVTY9emjxbmE": {
+    "id": "don-taco",
+    "name": "Don Taco",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJncd4HOXVhVQR_daA8kWaQi0": {
+    "id": "streats-maple-ridge-kitchen",
+    "name": "Streats Maple Ridge Kitchen",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJe8CXenpxcVMRkwLkfk5O-b4": {
+    "id": "quesada-burritos-tacos-4",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJu22DMHA1hFQRxl_8AuVzOUI": {
+    "id": "mia-birria-foodie-eats",
+    "name": "Mia Birria Foodie Eats",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJk86xIGHZhVQRBNoRVtoIWOs": {
+    "id": "kami-strawberry-hill-japanese-restaurant",
+    "name": "Kami Strawberry Hill Japanese Restaurant",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJQTZR_xxxcVMRrdjXRJNb2Bg": {
+    "id": "fresh-adilla-fresh-tortilla-deerfoot-cafe",
+    "name": "Fresh-adilla, Fresh Tortilla/Deerfoot Cafe",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJo9qt3J57cVMRCwpvBsa4Y1A": {
+    "id": "taco-libre",
+    "name": "Taco Libre",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJz72lsax1hlQRU_SL3Gp1yXE": {
+    "id": "quesada-burritos-tacos-6",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJm4oiIABvcVMR__ep9o7Ri9w": {
+    "id": "mestizo-taqueria",
+    "name": "Mestizo Taqueria",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJkScKGLF3cVMR8Vt-6A2y_MM": {
+    "id": "mestizo-mexican-st-food",
+    "name": "Mestizo Mexican St Food",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJR1LFR6Q_hFQR5TblqxAFSL4": {
+    "id": "cultivate",
+    "name": "Cultivate",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJEQFq0h1xcVMRdVu9l8DkNNs": {
+    "id": "chile-n-mango",
+    "name": "Chile N Mango",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJwUWgDQBLhFQRugvr_pt33Ds": {
+    "id": "dos-bros",
+    "name": "DOS BROS",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJW9FZOAszhFQR9_cWaA60yYs": {
+    "id": "quesada-burritos-tacos-8",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJJXB01Fs_hFQRF5oqeHcqPLs": {
+    "id": "taco-del-mar-3",
+    "name": "Taco Del Mar",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ4-OoIYRdcVMR8JV-uqPItNk": {
+    "id": "quesada-burritos-tacos-9",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ58mPlqU8h1QRgSJE_-hxu-4": {
+    "id": "la-cantina-tacos-nesters-plaza",
+    "name": "La Cantina Tacos (Nesters Plaza)",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ_a-7fshxcVMR6Jj4OXEj5Og": {
+    "id": "birria-cantina",
+    "name": "Birria Cantina",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJlaNubs1xcVMR5QeqBXq__94": {
+    "id": "tres-marias-mexican-food-market",
+    "name": "Tres Marias Mexican Food Market",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJL9bEUi6YcVMR3APYxiiQ7rY": {
+    "id": "quesada-burritos-tacos-11",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJgUljLvd3hlQRxDzo85QxwNY": {
+    "id": "quesada-burritos-tacos-12",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ-XuCJwALhlQRFiqwv1YmDPs": {
+    "id": "sushi-lovers-park-road-richmond",
+    "name": "Sushi Lovers - Park Road Richmond",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ0xhXaLFvcVMRWHIYH1_cFu4": {
+    "id": "barburrito-3",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ882Dlx4zhFQRNPzFV2yja7Y": {
+    "id": "fat-bastard-burrito",
+    "name": "Fat Bastard Burrito",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJSyNvM72XcVMR0KAZRLMpdx8": {
+    "id": "barburrito-4",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJVbJunOJvcVMRFaMn2LXPQh4": {
+    "id": "quesada-burritos-tacos-15",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJOeTaHHpfcVMRudcwrabSs5w": {
+    "id": "chronic-tacos-2",
+    "name": "Chronic Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJTaSO2oeXcVMRhLH6Q3_BwR4": {
+    "id": "taco-bell-3",
+    "name": "Taco Bell",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJDdf3KT01hFQRhOO23-slXO4": {
+    "id": "barburrito-5",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ37CVwrg5hFQRAqpNPO2k5WI": {
+    "id": "quesada-burritos-tacos-16",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJbwgvmYJAcVMRzrMejr0Akck": {
+    "id": "mucho-burrito-fresh-mexican-grill-7",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ3X4s5L9fcVMRjAVD7eGCYnk": {
+    "id": "barburrito-7",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJByNjmFlHhFQRRWGd19dSwHw": {
+    "id": "good-taco",
+    "name": "Good Taco",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ_e7cFsd3hlQRYw13Kaz5AuE": {
+    "id": "sushi-q-tea-cafe",
+    "name": "Sushi Q Tea Cafe",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJn10ZFCVBhFQR0jwBs_-0PXQ": {
+    "id": "quesada-burritos-tacos-19",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJg2EiwJnThVQRGQfcWqyJg6g": {
+    "id": "quesada-burritos-tacos-22",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJvXmAwTTRhVQRrU-N_PvWgX4": {
+    "id": "fat-bastard-burrito-2",
+    "name": "Fat Bastard Burrito",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJbSN9Blj5hlQR3Tlui5nUw2s": {
+    "id": "barburrito-10",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJOWZDo3bLhVQRDgCu5TgAHL8": {
+    "id": "quesada-burritos-tacos-26",
+    "name": "Quesada Burritos & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ9Ze_y3hvcVMR_ROCdvMhFm0": {
+    "id": "salsita-the-real-mexican-food-inc",
+    "name": "Salsita & The Real Mexican Food Inc.",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJM0HL2LM_hFQR_-WgNiEXAYQ": {
+    "id": "mucho-burrito-fresh-mexican-grill-9",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJfXjlQeDThVQRlyT6j9AjmVA": {
+    "id": "mucho-burrito-fresh-mexican-grill-10",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJy9YTrI0zhFQRS8yZSgWFbWM": {
+    "id": "barburrito-12",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJZ4VypS13cVMRtUlNDKtOG44": {
+    "id": "mexquisite",
+    "name": "Mexquisite",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJfzGQoQdfcVMRxwcjwflxpr4": {
+    "id": "barburrito-14",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJByNNpHCZcVMRjC4RRQUVgJk": {
+    "id": "tacotime",
+    "name": "TacoTime",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJWQXKQ4BLhFQRt6peTAOFSwY": {
+    "id": "fat-bastard-burrito-3",
+    "name": "Fat Bastard Burrito",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJb1e8T6UzhFQRVNLlBEiUuLc": {
+    "id": "mucho-burrito-fresh-mexican-grill-11",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ4bWWxLZ7cVMRgIs0YJQT9xg": {
+    "id": "the-burrito-mexican-food-authentic-restaurant-catering",
+    "name": "The Burrito Mexican Food - Authentic Restaurant & Catering",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJWfZAo9RrhFQRumS7SgH8r5s": {
+    "id": "mucho-burrito-fresh-mexican-grill-12",
+    "name": "Mucho Burrito Fresh Mexican Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJJ5aGtX75hlQRmxM6ZOlu_sw": {
+    "id": "totomoxtle",
+    "name": "Totomoxtle",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ_3TUfmF7cVMR2CAamdbHstk": {
+    "id": "tequila-tacos",
+    "name": "Tequila & Tacos",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJh67GU6B6cVMRH70uxcNjTmk": {
+    "id": "molcajete",
+    "name": "Molcajete",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJxyS4eMPLhVQR6PIX8VkwwnM": {
+    "id": "barburrito-16",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ5aIA_b5LhFQRCyct9BGzw3E": {
+    "id": "barburrito-17",
+    "name": "barBURRITO",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJOQ6vSxBkcVMR2f-9QaTAkoU": {
+    "id": "codo-agave-social-house",
+    "name": "Codo Agave Social House",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJobunGKxvcVMRZCmFoSR64Bg": {
+    "id": "el-gringo-loco-downtown-yyc",
+    "name": "El Gringo Loco Downtown YYC",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJySoqmjVxcVMR5FLUKrZ6hNc": {
+    "id": "mestizo-taqueria-2",
+    "name": "Mestizo Taqueria",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJae2qM4WZcVMRUFxh7kJWU6M": {
+    "id": "real-mexican-food",
+    "name": "Real Mexican Food",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJ4XUlnrHZhVQRL_DhcZMYkSY": {
+    "id": "santo-taco-express",
+    "name": "SANTO TACO EXPRESS",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJQ1QXEwDThVQRXPHeaRX_A5k": {
+    "id": "los-guerreros-street-eats",
+    "name": "Los Guerreros Street Eats",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
+  },
+  "ChIJUemnojx3hlQReaMVb07Cn-k": {
+    "id": "sushi-on-metrotown",
+    "name": "Sushi On Metrotown",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-05"
   }
 }

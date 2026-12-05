@@ -59,3 +59,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-02 | 677 → 689 | 12 | 0 | Kildares Ale House, The Inn on Officers Garden, Walnut Grove Pub & Bistro, Bonterra Trattoria, Toscana Italian Grill, Quattro Restaurant, Toscana Italian Grill Mahogany, Toscana Italian Grill on 10th, Lorette Brasserie, Ministere of seafood, Lusi YYC Italian Kitchen & Pizzeria, Mille Restaurant & Cafe |
 | 2026-12-03 | 689 → 695 | 6 | 0 | Mongolie Grill Whistler, Rodney's Oyster House Calgary, Broken Plate Greek Restaurant YYC, All Seasons Grill Whistler, Pizza Garden UBC, La Torino Trattoria |
 | 2026-12-04 | 695 → 703 | 8 | 0 | Nick's Steakhouse & Pizza, Blackbird Public Urban Bar, Buchanan's Chop House, Gaucho Brazilian Barbecue, Fonda Fora, The Ranchmen's Club, Briggs Restaurant & Bar, Purple Panda ChiThai Bistro |
+| 2026-12-05 | 703 → 705 | 2 | 0 | Masa Mama Taqueria, Spicy Amigos |
