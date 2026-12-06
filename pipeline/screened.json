@@ -18663,7 +18663,7 @@
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "verdict": "hours_only",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-06"
   },
   "ChIJdWULgytyhlQR9EUQyHopKL0": {
     "id": "davie-dosa-company",
@@ -26817,7 +26817,7 @@
     "id": "nottinghams-pub",
     "name": "Nottinghams Pub",
     "verdict": "hours_only",
-    "checked_at": "2026-11-06"
+    "checked_at": "2026-12-06"
   },
   "ChIJQW29P9v5hlQRrtfEtPXhQQc": {
     "id": "cliffside-cider",
@@ -31839,13 +31839,13 @@
     "id": "taqueria-jalisco-mexican-restaurant-2",
     "name": "Taqueria Jalisco Mexican Restaurant",
     "verdict": "hours_only",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-06"
   },
   "ChIJp3OSJZBGhFQR--7aD6n-Qrg": {
     "id": "legends-bistro",
     "name": "Legends Bistro",
     "verdict": "hours_only",
-    "checked_at": "2026-12-05"
+    "checked_at": "2026-12-06"
   },
   "ChIJYULU21RvcVMRslOr-v6lXPM": {
     "id": "sumaq",
@@ -32362,5 +32362,95 @@
     "name": "Sushi On Metrotown",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-05"
+  },
+  "ChIJATXRKudvcVMRUd6nrVaK2W4": {
+    "id": "dickens",
+    "name": "Dickens",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJ_xG44OR2cVMRGx0KWPcrDFE": {
+    "id": "the-winkin-owl-pub-kitchen",
+    "name": "The Winkin' Owl Pub & Kitchen",
+    "verdict": "published",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJ7wd7nZrYhVQRwLnvPsrwVg8": {
+    "id": "boston-pizza-3",
+    "name": "Boston Pizza",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJM1NME1FocVMRlxIY6JQGNlM": {
+    "id": "ceili-s-royal-oak",
+    "name": "Ceili's Royal Oak",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJh2loCEx0cVMRoq0N147tumw": {
+    "id": "bull-finch",
+    "name": "Bull & Finch",
+    "verdict": "published",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJ-0lqjUs_hFQRXbw7-Vh6hpU": {
+    "id": "the-axe-house",
+    "name": "The Axe House",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJ1eEvdZ3EhVQRdS_Zp4liIwA": {
+    "id": "baseline-s-pub",
+    "name": "Baseline's Pub",
+    "verdict": "published",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJQ89_zO9xcVMRmttciMxkhF0": {
+    "id": "confluence-distilling",
+    "name": "Confluence Distilling",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJNdA3uedkcVMRu1PlshtQug4": {
+    "id": "henry-s-pub",
+    "name": "Henry's Pub",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJi8m-am5xcVMRjhWDcs7kJdk": {
+    "id": "charlie-s-watch-repair",
+    "name": "Charlie's Watch Repair",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJc3FyAPxxhlQR4tfjTZ2Gmy0": {
+    "id": "gibbons-irish-pub",
+    "name": "Gibbons Irish Pub",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJFe-vZDOYcVMRlrJIguhL8jY": {
+    "id": "almira-s-mediterranean-grill",
+    "name": "Almira's Mediterranean Grill",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJ846vFz5fcVMRyEeg0y5zFsc": {
+    "id": "bep-brew",
+    "name": "Bep & Brew",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJmVRgJfVvcVMRanTw15j0cLU": {
+    "id": "prologue-cafe-cocktails",
+    "name": "Prologue Cafe | Cocktails",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-06"
+  },
+  "ChIJTz8OC1p7hlQRsd3mOhuvEXY": {
+    "id": "public-table-at-northlands",
+    "name": "PUBLIC TABLE at Northlands",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-06"
   }
 }

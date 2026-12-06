@@ -50003,5 +50003,107 @@
     },
     "matched_name": "Spicy Amigos",
     "synced_at": "2026-12-05"
+  },
+  "taqueria-jalisco-mexican-restaurant-2": {
+    "place_id": "ChIJRdhfVwBzhlQRWaPB8apSM4g",
+    "rating": 4.8,
+    "user_ratings_total": 1880,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Taqueria Jalisco Mexican Restaurant",
+    "synced_at": "2026-12-05"
+  },
+  "bull-finch": {
+    "place_id": "ChIJh2loCEx0cVMRoq0N147tumw",
+    "rating": 4.1,
+    "user_ratings_total": 792,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Bull & Finch",
+    "synced_at": "2026-12-06"
+  },
+  "nottinghams-pub": {
+    "place_id": "ChIJe8ra6CRpcVMR1kqaZcCWuc0",
+    "rating": 4.1,
+    "user_ratings_total": 413,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Nottinghams Pub",
+    "synced_at": "2026-12-06"
+  },
+  "the-axe-house": {
+    "place_id": "ChIJ-0lqjUs_hFQRXbw7-Vh6hpU",
+    "rating": 4.9,
+    "user_ratings_total": 310,
+    "price_level": null,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "The Axe House",
+    "synced_at": "2026-12-06"
+  },
+  "baseline-s-pub": {
+    "place_id": "ChIJ1eEvdZ3EhVQRdS_Zp4liIwA",
+    "rating": 3.7,
+    "user_ratings_total": 285,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Baseline's Pub",
+    "synced_at": "2026-12-06"
+  },
+  "prologue-cafe-cocktails": {
+    "place_id": "ChIJmVRgJfVvcVMRanTw15j0cLU",
+    "rating": 4.2,
+    "user_ratings_total": 104,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Prologue Cafe | Cocktails",
+    "synced_at": "2026-12-06"
   }
 }

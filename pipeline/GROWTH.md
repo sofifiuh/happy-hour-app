@@ -60,3 +60,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-03 | 689 → 695 | 6 | 0 | Mongolie Grill Whistler, Rodney's Oyster House Calgary, Broken Plate Greek Restaurant YYC, All Seasons Grill Whistler, Pizza Garden UBC, La Torino Trattoria |
 | 2026-12-04 | 695 → 703 | 8 | 0 | Nick's Steakhouse & Pizza, Blackbird Public Urban Bar, Buchanan's Chop House, Gaucho Brazilian Barbecue, Fonda Fora, The Ranchmen's Club, Briggs Restaurant & Bar, Purple Panda ChiThai Bistro |
 | 2026-12-05 | 703 → 705 | 2 | 0 | Masa Mama Taqueria, Spicy Amigos |
+| 2026-12-06 | 705 → 711 | 6 | 0 | Taqueria Jalisco Mexican Restaurant, Bull & Finch, Nottinghams Pub, The Axe House, Baseline's Pub, Prologue Cafe / Cocktails |

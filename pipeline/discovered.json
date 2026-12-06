@@ -25,6 +25,488 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "taqueria-jalisco-mexican-restaurant-2",
+    "name": "Taqueria Jalisco Mexican Restaurant",
+    "formatted_address": "1178 Davie St, Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.281430199999996,
+        "lng": -123.13306709999999
+      }
+    },
+    "formatted_phone_number": "(604) 606-7580",
+    "website": "http://taqueriajalisco.eunjeongoh.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "11:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://taqueriajalisco.eunjeongoh.com/",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "bull-finch",
+    "name": "Bull & Finch",
+    "formatted_address": "2335 162 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 50.905801800000006,
+        "lng": -114.1108048
+      }
+    },
+    "formatted_phone_number": "(403) 873-8088",
+    "website": "https://www.bullandfinchbars.com/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            0
+          ],
+          "start": "11:00",
+          "end": "20:00",
+          "label": "Happy Hour"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://www.bullandfinchbars.com/menu.php",
+      "deals": [
+        {
+          "name": "Draft Pints",
+          "price": "$6.50",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "Draft Steins",
+          "price": "$11.99",
+          "category": "drink",
+          "description": "1L"
+        },
+        {
+          "name": "Draft Jugs",
+          "price": "$21.95",
+          "category": "drink",
+          "description": "2L"
+        },
+        {
+          "name": "Domestic Bottles",
+          "price": "$6",
+          "category": "drink",
+          "description": ""
+        },
+        {
+          "name": "House Wine Glass",
+          "price": "$7/$10",
+          "category": "drink",
+          "description": "6oz/9oz, red or white"
+        },
+        {
+          "name": "Well Spirits",
+          "price": "$6",
+          "category": "drink",
+          "description": "1oz"
+        },
+        {
+          "name": "Premium Spirits",
+          "price": "$7.80",
+          "category": "drink",
+          "description": "1oz"
+        },
+        {
+          "name": "Cocktails",
+          "price": "$7.25",
+          "category": "drink",
+          "description": "1oz"
+        },
+        {
+          "name": "Liqueurs",
+          "price": "$6",
+          "category": "drink",
+          "description": "1oz"
+        }
+      ]
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "nottinghams-pub",
+    "name": "Nottinghams Pub",
+    "formatted_address": "8060 Silver Springs Blvd NW #141, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.115942399999994,
+        "lng": -114.20490319999999
+      }
+    },
+    "formatted_phone_number": "(403) 288-0964",
+    "website": "http://nottinghamspub.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "16:00",
+      "end": "19:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://nottinghamspub.com/food--drink--specials.html",
+      "deals": []
+    },
+    "cover_image": {
+      "url": "http://www.nottinghamspub.com/uploads/3/4/6/3/34631662/published/screenshot-2024-08-20-at-10-49-42-pm.jpg?1755115344",
+      "credit_name": "Nottinghams Pub",
+      "credit_url": "http://nottinghamspub.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "the-axe-house",
+    "name": "The Axe House",
+    "formatted_address": "8950 Young Rd #101, Chilliwack, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.1646384,
+        "lng": -121.95229849999998
+      }
+    },
+    "formatted_phone_number": "(604) 391-2244",
+    "website": "http://www.theaxehouse.ca/",
+    "happy_hour": {
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "start": "17:00",
+      "end": "21:00",
+      "extra_windows": [
+        {
+          "days": [
+            5
+          ],
+          "start": "17:00",
+          "end": "22:00",
+          "label": "Friday"
+        },
+        {
+          "days": [
+            6
+          ],
+          "start": "15:00",
+          "end": "22:00",
+          "label": "Saturday"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://www.theaxehouse.ca/",
+      "deals": []
+    },
+    "cover_image": {
+      "url": "https://static.wixstatic.com/media/0d7152_06cdc1af8c73441aa07ce36e76f84df3%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/0d7152_06cdc1af8c73441aa07ce36e76f84df3%7Emv2.jpg",
+      "credit_name": "The Axe House",
+      "credit_url": "http://www.theaxehouse.ca/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "baseline-s-pub",
+    "name": "Baseline's Pub",
+    "formatted_address": "1938 152 St, Surrey, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.037281799999995,
+        "lng": -122.80083289999999
+      }
+    },
+    "formatted_phone_number": "(604) 535-2685",
+    "website": "https://baselinespubsouthsurrey.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://baselinespubsouthsurrey.com/happy-hour",
+      "deals": [
+        {
+          "name": "Pilsner",
+          "price": "$5.25",
+          "category": "drink",
+          "description": "12oz"
+        },
+        {
+          "name": "Canadian",
+          "price": "$5.25",
+          "category": "drink",
+          "description": "12oz"
+        },
+        {
+          "name": "Coors Light",
+          "price": "$5.25",
+          "category": "drink",
+          "description": "12oz"
+        },
+        {
+          "name": "House Wine",
+          "price": "$5.25",
+          "category": "drink",
+          "description": "5oz"
+        },
+        {
+          "name": "Well Highballs",
+          "price": "$5.25",
+          "category": "drink",
+          "description": "1oz"
+        }
+      ]
+    },
+    "cover_image": {
+      "url": "https://baselinespubsouthsurrey.com/images/wide_bar_shot.webp",
+      "credit_name": "Baseline's Pub",
+      "credit_url": "https://baselinespubsouthsurrey.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
+    "id": "prologue-cafe-cocktails",
+    "name": "Prologue Cafe | Cocktails",
+    "formatted_address": "525 5 Ave SW, Calgary, AB",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 51.048559999999995,
+        "lng": -114.07293999999999
+      }
+    },
+    "formatted_phone_number": "(403) 300-6631",
+    "website": "http://prologuedaybar.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "http://prologuedaybar.com/",
+      "deals": []
+    },
+    "cover_image": {
+      "url": "http://static1.squarespace.com/static/6734d34abb2b077a9ab62a9a/t/6734d43dba17e25c4e5360a9/1731515453755/Prologue+Logo+-+GREEN.jpg?format=1500w",
+      "credit_name": "Prologue Cafe | Cocktails",
+      "credit_url": "http://prologuedaybar.com/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-06"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "masa-mama-taqueria",
     "name": "Masa Mama Taqueria",
     "formatted_address": "3429 22 St SW, Calgary, AB",
@@ -10367,7 +10849,7 @@
         5
       ],
       "start": "14:30",
-      "end": "17:30",
+      "end": "17:00",
       "extra_windows": [
         {
           "days": [
@@ -10393,7 +10875,7 @@
       "credit_url": "http://www.modernsteak.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-07"
+    "last_synced_at": "2026-12-06"
   },
   {
     "place_id": null,
@@ -28083,43 +28565,49 @@
           "name": "Happy Hour Cocktail",
           "price": "$11",
           "category": "drink",
-          "description": "2oz cocktail from cocktail list. Premium cocktails not included."
+          "description": "2oz cocktail from the cocktail list. Premium cocktails not included."
         },
         {
           "name": "Happy Hour Panini",
-          "price": "$8.50",
+          "price": "$8.5",
           "category": "food",
-          "description": "Half panini toasted to perfection. Served with Salt & Vinegar Hardbite Chips."
+          "description": "Half panini toasted to perfection. Served with Smoky BBQ Hardbite Chips."
         },
         {
           "name": "Happy Hour Half Grilled Cheese",
           "price": "$8",
           "category": "food",
-          "description": "Aged Cheddar/Mozzarella and Bacon Jam grilled on locally baked Rye bread. Served with Natural Hardbite Chips."
+          "description": "Aged Cheddar/Mozzarella and Bacon Jam grilled on locally baked Rye bread, half portion. Served with Natural Hardbite Chips."
+        },
+        {
+          "name": "Happy Hour Pizza Duo",
+          "price": "$8",
+          "category": "food",
+          "description": "Mini pepperoni (with house hot honey) and a mini cheese pizza, 5\" each."
         },
         {
           "name": "Happy Hour Cider Glass",
           "price": "$8",
           "category": "drink",
-          "description": "Pomegranate Citrus or Peach Bellini cider, 13oz serving. Only these flavours qualify for HH pricing."
+          "description": "Cranberry Orange or Rhubarb on tap, 13oz. Only these flavours qualify for HH pricing."
         },
         {
           "name": "Happy Hour Samosa Duo",
-          "price": "$7.50",
+          "price": "$7.5",
           "category": "food",
-          "description": "Choose a duo of samosas (chicken and vegetarian available), served with delicious chutney."
+          "description": "Duo of samosas (chicken or vegetarian) served with chutney."
         },
         {
           "name": "Happy Hour Beer",
-          "price": "$7.50",
+          "price": "$7.5",
           "category": "drink",
-          "description": "Rotating taps. Ask your server for details."
+          "description": "Rotating taps; ask your server for details."
         },
         {
           "name": "Snack Flight",
           "price": "$4",
           "category": "food",
-          "description": "A flight paddle with 4 different salty snacks."
+          "description": "Flight paddle with 4 different salty snacks."
         }
       ]
     },
@@ -28129,7 +28617,7 @@
       "credit_url": "https://www.fraservalleycider.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-10-24"
+    "last_synced_at": "2026-12-06"
   },
   {
     "place_id": null,
@@ -31857,108 +32345,114 @@
     "website": "http://www.proudup.ca/",
     "happy_hour": {
       "days": [
-        0,
         2,
         3,
         4,
         5,
-        6
+        6,
+        0
       ],
       "start": "14:45",
       "end": "17:00",
       "extra_windows": [],
       "verified": false,
       "verified_source": null,
-      "source_url": "https://www.proudup.ca/menu?location=Proud+up+restaurant&menu=happy-hour",
+      "source_url": "https://www.proudup.ca/happy-hour-menu",
       "deals": [
         {
-          "name": "Steel & Oak",
-          "price": "$5",
-          "category": "drink",
-          "description": "on tap 16oz"
-        },
-        {
-          "name": "Classic caesar",
-          "price": "$7",
-          "category": "drink",
-          "description": "Vodka (1.5 oz), clamato juice, worcestershire, hot sauce, celery salt rim, beans pickle"
-        },
-        {
-          "name": "Mojito",
-          "price": "$7",
-          "category": "drink",
-          "description": "lime/Strawberry varieties; Rum (1.5 oz), mints, lime juice, syrup, soda"
-        },
-        {
-          "name": "Seabreeze",
-          "price": "$7",
-          "category": "drink",
-          "description": "Vodka (1.5 oz), lychee, cranberry, orange juice"
-        },
-        {
-          "name": "Peach tea",
-          "price": "$7",
-          "category": "drink",
-          "description": "Vodka (1 oz), Peach schnapps (0.5 oz), ice tea"
-        },
-        {
-          "name": "Sangria",
-          "price": "$7",
-          "category": "drink",
-          "description": "red/white varieties; House wine (3.5 oz), orange juice, pineapple juice, ginger ale, citrus"
-        },
-        {
-          "name": "Malibu Sunset",
-          "price": "$7",
-          "category": "drink",
-          "description": "Rum (1 oz), Malibu (0.5 oz), pineapple juice, grenadine"
-        },
-        {
-          "name": "Blue Whale",
-          "price": "$7",
-          "category": "drink",
-          "description": "Rum (1 oz), Blue bols (0.5 oz), pineapple juice"
-        },
-        {
-          "name": "Lychee Martini",
-          "price": "$7",
-          "category": "drink",
-          "description": "Vodka (1 oz), Soho (1 oz), lychee juice"
-        },
-        {
-          "name": "Classic Daiquiri",
-          "price": "$7",
-          "category": "drink",
-          "description": "Rum (2 oz), lime juice"
-        },
-        {
-          "name": "Chicken wings",
-          "price": "$11.99",
-          "category": "food",
-          "description": "1 lb; salt & pepper, buffalo, teriyaki & lime, smoky BBQ"
-        },
-        {
-          "name": "Burger",
+          "name": "Burgers",
           "price": "$2.50 off",
           "category": "food",
-          "description": "Bacon & Cheese, Pepperroom, Fried chicken, Grilled chicken, Grilled salmon, or Veggie burger"
+          "description": "Off all burgers (bacon & cheese, fried chicken, grilled salmon, pepperoom, grilled chicken, veggie). Listed prices on the page are regular menu prices."
         },
         {
-          "name": "Tacos",
+          "name": "Chicken wings 1lb",
+          "price": "$11.99",
+          "category": "food",
+          "description": "Salt & pepper, buffalo, teriyaki & lime, or smoky BBQ. Regular dinner price is $14.95."
+        },
+        {
+          "name": "Shrimp tacos",
           "price": "$9.99",
           "category": "food",
-          "description": "Pork belly or Shrimp tacos"
+          "description": "Happy hour price; regular dinner price is $11.99."
+        },
+        {
+          "name": "Pork belly tacos",
+          "price": "$9.99",
+          "category": "food",
+          "description": "Happy hour price; regular dinner price is $11.99."
         },
         {
           "name": "Chips and dip",
           "price": "$6",
           "category": "food",
-          "description": "spinach artichoke or Romesco dip (contains cashew nuts)"
+          "description": "Choice of spinach artichoke dip or Romesco dip (contains cashew nuts)."
+        },
+        {
+          "name": "Steel & Oak draft beer",
+          "price": "$5",
+          "category": "drink",
+          "description": "16 oz on tap."
+        },
+        {
+          "name": "Classic Caesar",
+          "price": "$7",
+          "category": "drink",
+          "description": "Vodka (1.5 oz), Clamato, Worcestershire, hot sauce, celery salt rim, pickled beans."
+        },
+        {
+          "name": "Mojito (Lime / Strawberry)",
+          "price": "$7",
+          "category": "drink",
+          "description": "Rum (1.5 oz), mint, lime juice, syrup and soda."
+        },
+        {
+          "name": "Seabreeze",
+          "price": "$7",
+          "category": "drink",
+          "description": "Vodka (1.5 oz), lychee, cranberry and orange juice."
+        },
+        {
+          "name": "Peach Tea",
+          "price": "$7",
+          "category": "drink",
+          "description": "Vodka (1 oz), peach schnapps (0.5 oz) and iced tea."
+        },
+        {
+          "name": "Sangria (Red / White)",
+          "price": "$7",
+          "category": "drink",
+          "description": "House wine (3.5 oz), orange juice, pineapple juice, ginger ale, mixed citrus."
+        },
+        {
+          "name": "Malibu Sunset",
+          "price": "$7",
+          "category": "drink",
+          "description": "Rum (1 oz), Malibu (0.5 oz), pineapple juice and grenadine."
+        },
+        {
+          "name": "Blue Whale",
+          "price": "$7",
+          "category": "drink",
+          "description": "Rum (1 oz), Blue Bols (0.5 oz) and pineapple juice."
+        },
+        {
+          "name": "Lychee Martini",
+          "price": "$7",
+          "category": "drink",
+          "description": "Vodka (1 oz), Soho (1 oz) and lychee juice."
+        },
+        {
+          "name": "Classic Daiquiri",
+          "price": "$7",
+          "category": "drink",
+          "description": "Rum (2 oz) and lime juice."
         }
       ]
     },
     "cover_image": null,
-    "last_synced_at": "2026-09-03"
+    "last_synced_at": "2026-12-06"
   },
   {
     "place_id": null,
