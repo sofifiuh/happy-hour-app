@@ -2287,12 +2287,6 @@
     "cover": null,
     "gallery": [
       {
-        "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/93ea990d-b26d-4a2c-84f3-72274fd349e9/05-07+Bar+Shoot+%2831%29.jpg",
-        "page": "https://www.barchouette.ca/",
-        "w": 2095,
-        "h": 1676
-      },
-      {
         "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/6f830e25-e7e0-490c-92bc-085fedaea541/05-07+Bar+Shoot+%286%29.jpg",
         "page": "https://www.barchouette.ca/",
         "w": 1489,
@@ -2300,20 +2294,12 @@
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "9b41a22ff502",
+      "at": "2026-12-06",
+      "key": "5b49e4349b87",
       "rejected": [
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/a2c6dde6-ecf5-41ac-9a78-f5696311e7b6/DSC09275.jpg",
-          "why": "duplicate of photo1"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/e28b42fd-f0e8-43a0-bdc7-52359f44252c/Screenshot+2025-08-15+at+3.33.40%E2%80%AFPM.png",
-          "why": "menu, mostly text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/45741b5b-534f-499e-9312-af4cc8cdd1b7/Screenshot+2025-08-15+at+3.33.13%E2%80%AFPM.png",
-          "why": "promotional text overlay"
+          "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/93ea990d-b26d-4a2c-84f3-72274fd349e9/05-07+Bar+Shoot+%2831%29.jpg",
+          "why": "extreme close-up product shot, no venue context"
         }
       ]
     }
@@ -2487,6 +2473,60 @@
         {
           "url": "http://static1.squarespace.com/static/5d62eac6567e6b00010d19dd/t/68e74597dba01c1c30bced3e/1759987095874/barts+text+logo.png?format=1500w",
           "why": "logo/wordmark"
+        }
+      ]
+    }
+  },
+  "baseline-s-pub": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://baselinespubsouthsurrey.com/",
+      "https://baselinespubsouthsurrey.com/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://baselinespubsouthsurrey.com/images/wide_bar_shot.webp",
+      "page": "https://baselinespubsouthsurrey.com/",
+      "w": 2000,
+      "h": 1333
+    },
+    "gallery": [
+      {
+        "url": "https://baselinespubsouthsurrey.com/images/Guest_bartaps1.webp",
+        "page": "https://baselinespubsouthsurrey.com/",
+        "w": 1400,
+        "h": 934
+      },
+      {
+        "url": "https://baselinespubsouthsurrey.com/images/Dart_board.webp",
+        "page": "https://baselinespubsouthsurrey.com/",
+        "w": 900,
+        "h": 600
+      },
+      {
+        "url": "https://baselinespubsouthsurrey.com/images/beer_glass.webp",
+        "page": "https://baselinespubsouthsurrey.com/",
+        "w": 900,
+        "h": 600
+      },
+      {
+        "url": "https://baselinespubsouthsurrey.com/images/Pooltables1.webp",
+        "page": "https://baselinespubsouthsurrey.com/",
+        "w": 1100,
+        "h": 733
+      }
+    ],
+    "review": {
+      "at": "2026-12-06",
+      "key": "8d1d11a6c050",
+      "rejected": [
+        {
+          "url": "https://baselinespubsouthsurrey.com/images/top_seating_area.webp",
+          "why": "near-duplicate of photo6, inferior angle"
+        },
+        {
+          "url": "https://baselinespubsouthsurrey.com/images/Keno_pulltabs.webp",
+          "why": "lottery/arcade machines with promotional text display"
         }
       ]
     }
@@ -2668,15 +2708,14 @@
       "https://bearfootbistro.com/",
       "https://bearfootbistro.com/the-experience/"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-2.jpg",
+      "page": "https://bearfootbistro.com/",
+      "w": 1280,
+      "h": 700
+    },
     "gallery": [
-      {
-        "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-2.jpg",
-        "page": "https://bearfootbistro.com/",
-        "w": 1280,
-        "h": 700
-      },
       {
         "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-1.jpg",
         "page": "https://bearfootbistro.com/",
@@ -2685,38 +2724,9 @@
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "ef23b7f86f3a",
-      "rejected": [
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BlackHillsWM-JR-231110-104.jpeg",
-          "why": "chef as main subject"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-5.jpg",
-          "why": "group event photo with people"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-4.jpg",
-          "why": "group photo with signage"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-3.jpg",
-          "why": "group photo, people as subject"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-6.jpg",
-          "why": "duplicate of photo1"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2026/07/bearfoot-bistro-grey-goose-ice-room-tasting-1.jpg",
-          "why": "people posing"
-        },
-        {
-          "url": "https://bearfootbistro.com/wp-content/uploads/2023/12/VodkaIceRoom-JR-211027-105gg_thimb-web.jpg",
-          "why": "people posing at bar"
-        }
-      ]
+      "at": "2026-12-06",
+      "key": "06bebfb3e252",
+      "rejected": []
     }
   },
   "beckham-s-pub-eatery": {
@@ -4690,6 +4700,18 @@
         }
       ]
     }
+  },
+  "bull-finch": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://www.bullandfinchbars.com/",
+      "https://www.bullandfinchbars.com/about.php",
+      "https://www.bullandfinchbars.com/bridlewood.php",
+      "https://www.bullandfinchbars.com/southland.php"
+    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": []
   },
   "burgoo": {
     "checked_at": "2026-11-24",
@@ -7428,38 +7450,49 @@
     }
   },
   "district48-kitchen-bar": {
-    "checked_at": "2026-11-05",
+    "checked_at": "2026-12-06",
     "pages": [
       "https://www.district48kitchenbar.com/",
       "https://www.district48kitchenbar.com/about",
       "https://www.district48kitchenbar.com/private-dining"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://static.wixstatic.com/media/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png/v1/fill/w_1221,h_806,q_90,enc_avif,quality_auto/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png",
-      "page": "https://www.district48kitchenbar.com/",
-      "w": 1221,
-      "h": 806
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [
       {
         "url": "https://static.wixstatic.com/media/f3ddaa_f7a8629c41e944fb8030c46895dbc341~mv2.jpg/v1/fill/w_1360,h_780,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f3ddaa_f7a8629c41e944fb8030c46895dbc341~mv2.jpg",
         "page": "https://www.district48kitchenbar.com/",
         "w": 1360,
         "h": 780
+      },
+      {
+        "url": "https://static.wixstatic.com/media/f3ddaa_fdd71ce5d5564b5291adcf3318933caa~mv2.jpg/v1/fit/w_1120,h_735,q_90,enc_avif,quality_auto/f3ddaa_fdd71ce5d5564b5291adcf3318933caa~mv2.jpg",
+        "page": "https://www.district48kitchenbar.com/",
+        "w": 1120,
+        "h": 734
+      },
+      {
+        "url": "https://static.wixstatic.com/media/f3ddaa_02fde9aef5f94cebb467b0c93199a5e3~mv2.jpg/v1/fill/w_1215,h_490,al_c,q_85,enc_avif,quality_auto/cy-yycap-private-dining-rm-2-27546-54727_Classic-Hor_jfif.jpg",
+        "page": "https://www.district48kitchenbar.com/private-dining",
+        "w": 1215,
+        "h": 490
       }
     ],
     "review": {
-      "at": "2026-11-05",
-      "key": "6289f44edafa",
+      "at": "2026-12-06",
+      "key": "dc42c60fd5f5",
       "rejected": [
         {
-          "url": "https://static.wixstatic.com/media/f3ddaa_d485a27dde5f470b8bccc8ddd56cd3f6~mv2.jpg/v1/fill/w_1999,h_1334,q_90,enc_avif,quality_auto/f3ddaa_d485a27dde5f470b8bccc8ddd56cd3f6~mv2.jpg",
-          "why": "people as subject, posed couple"
+          "url": "https://static.wixstatic.com/media/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png/v1/fill/w_1221,h_806,q_90,enc_avif,quality_auto/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png",
+          "why": "near-duplicate of photo1"
         },
         {
-          "url": "https://static.wixstatic.com/media/f3ddaa_02fde9aef5f94cebb467b0c93199a5e3~mv2.jpg/v1/fill/w_1215,h_490,al_c,q_85,enc_avif,quality_auto/cy-yycap-private-dining-rm-2-27546-54727_Classic-Hor_jfif.jpg",
-          "why": "corporate meeting room, not happy hour venue"
+          "url": "https://static.wixstatic.com/media/f3ddaa_ad5b84c09bfe4ee59e90d89c47a34337~mv2.jpg/v1/fit/w_2400,h_2995,q_90,enc_avif,quality_auto/f3ddaa_ad5b84c09bfe4ee59e90d89c47a34337~mv2.jpg",
+          "why": "person as primary subject, not drinks"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/f3ddaa_aaadcc97a6e7459c836eb9ac36a0dedf~mv2.png/v1/crop/x_832,y_0,w_1472,h_1728/fill/w_818,h_960,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/D48%20Turkey%20ToGo%20image.png",
+          "why": "logo D48 is prominent element"
         }
       ]
     }
@@ -7916,33 +7949,18 @@
       "https://ducksontheroof.ca/sports-events/",
       "https://ducksontheroof.ca/gallery/"
     ],
-    "cover_problem": null,
-    "cover": null,
-    "gallery": [
-      {
-        "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/WhatsApp-Image-2024-12-10-at-11.23.35-PM-1.jpeg",
-        "page": "https://ducksontheroof.ca/gallery/",
-        "w": 1024,
-        "h": 683
-      }
-    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/WhatsApp-Image-2024-12-10-at-11.23.35-PM-1.jpeg",
+      "page": "https://ducksontheroof.ca/gallery/",
+      "w": 1024,
+      "h": 683
+    },
+    "gallery": [],
     "review": {
-      "at": "2026-12-04",
-      "key": "0f4060ef3cfb",
-      "rejected": [
-        {
-          "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/Dart-Boards.jpg",
-          "why": "dartboard close-up, doesn't show the venue"
-        },
-        {
-          "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/Sports.jpg",
-          "why": "person as subject on couch, appears to be generic home setting"
-        },
-        {
-          "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/17.jpeg",
-          "why": "duplicate of photo1"
-        }
-      ]
+      "at": "2026-12-06",
+      "key": "279854813887",
+      "rejected": []
     }
   },
   "duffey-s-sports-grill-at-northview-golf-and-country-club": {
@@ -8258,15 +8276,14 @@
       "https://warehousegroup.ca/happy-hour-guide/",
       "https://warehousegroup.ca/sour-key-cocktail-keyrona-warehouse/"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: group photo with people as main subject",
+    "cover": {
+      "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Southwest-tortilla.webp",
+      "page": "https://warehousegroup.ca/",
+      "w": 2048,
+      "h": 1365
+    },
     "gallery": [
-      {
-        "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Southwest-tortilla.webp",
-        "page": "https://warehousegroup.ca/",
-        "w": 2048,
-        "h": 1365
-      },
       {
         "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Mini-donuts.webp",
         "page": "https://warehousegroup.ca/",
@@ -8275,32 +8292,12 @@
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "fbc86fbe66c0",
+      "at": "2026-12-06",
+      "key": "596138493da8",
       "rejected": [
         {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2026/06/warehouse-group-friends-drinks-nightlife.png",
-          "why": "group posing event photo"
-        },
-        {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2026/11/warehouse-beer-buckets-group-drinks-576x600.webp",
-          "why": "people as subject"
-        },
-        {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2026/11/warehouse-friends-sharing-fried-appetizer-576x600.jpg",
-          "why": "people as subject"
-        },
-        {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2026/11/warehouse-friends-beer-fries-table-576x600.jpg",
-          "why": "people as subject"
-        },
-        {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2026/06/warehouse-bartender-serving-drinks.jpg",
-          "why": "people as subject"
-        },
-        {
-          "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Baja-fish.webp",
-          "why": "duplicate of photo1"
+          "url": "https://warehousegroup.ca/wp-content/uploads/2026/06/warehouse-late-night-food-group-table-150x150.jpg",
+          "why": "group photo with people as main subject"
         }
       ]
     }
@@ -14572,9 +14569,19 @@
     "pages": [
       "https://lastbestbrewing.com/"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: black-and-white botanical illustration",
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://lastbestbrewing.com/wp-content/uploads/2025/04/circle-image-1-e1611073530331.webp",
+          "why": "black-and-white botanical illustration"
+        }
+      ]
+    }
   },
   "lavantine-restaurant-skybar": {
     "checked_at": "2026-10-24",
@@ -16659,15 +16666,14 @@
       "https://mardaloopbrewing.com/our-team",
       "https://mardaloopbrewing.com/events"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://mardaloopbrewing.com/files/billboards/1/RS-2-70.jpg",
+      "page": "https://mardaloopbrewing.com/",
+      "w": 1600,
+      "h": 900
+    },
     "gallery": [
-      {
-        "url": "https://mardaloopbrewing.com/files/billboards/1/RS-2-70.jpg",
-        "page": "https://mardaloopbrewing.com/",
-        "w": 1600,
-        "h": 900
-      },
       {
         "url": "https://mardaloopbrewing.com/images/tiles/Screenshot_2025-04-30_at_11.33.07%E2%80%AFAM.png",
         "page": "https://mardaloopbrewing.com/",
@@ -16676,38 +16682,9 @@
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "eb10e75946db",
-      "rejected": [
-        {
-          "url": "https://mardaloopbrewing.com/files/images/IMG_4877.jpg",
-          "why": "staff portrait"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/files/images/mike.jpg",
-          "why": "staff working portrait"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/files/images/KylaProfile.png",
-          "why": "staff portrait"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/images/tiles/Events3.JPG",
-          "why": "near-duplicate of photo1"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/files/images/lolly.jpg",
-          "why": "person speaking with microphone, event photo"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/images/tiles/IMG_5686.jpg",
-          "why": "dogs and snacks, not venue"
-        },
-        {
-          "url": "https://mardaloopbrewing.com/files/images/about.jpg",
-          "why": "logo sign"
-        }
-      ]
+      "at": "2026-12-06",
+      "key": "16ebb972e07e",
+      "rejected": []
     }
   },
   "mario-s-kitchen": {
@@ -16771,6 +16748,34 @@
         {
           "url": "https://imagedelivery.net/aPDHOWLzkdlEAMvg3YLQug/production-6zwk1exf2nluywlnzdzofm4bds29/large",
           "why": "duplicate of photo1"
+        }
+      ]
+    }
+  },
+  "masa-mama-taqueria": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://masamama.com/",
+      "https://masamama.com/pages/about",
+      "https://masamama.com/pages/events"
+    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": [
+      {
+        "url": "https://masamama.com/cdn/shop/files/Tacos_in_Calgary_-_Taqueria.png?v=1725888123&width=2000",
+        "page": "https://masamama.com/pages/events",
+        "w": 1530,
+        "h": 1020
+      }
+    ],
+    "review": {
+      "at": "2026-12-06",
+      "key": "c7cc8d9e6df4",
+      "rejected": [
+        {
+          "url": "http://masamama.com/cdn/shop/files/Masa-Mama-Tacos-Best-in-Calgary.jpg?v=1734552425",
+          "why": "near-duplicate of photo1"
         }
       ]
     }
@@ -19154,6 +19159,34 @@
       ]
     }
   },
+  "nottinghams-pub": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "http://nottinghamspub.com/index.html"
+    ],
+    "cover_problem": "review: logo sign graphic",
+    "cover": {
+      "url": "http://nottinghamspub.com/uploads/3/4/6/3/34631662/published/1243763.png?1755115445",
+      "page": "http://nottinghamspub.com/index.html",
+      "w": 884,
+      "h": 448
+    },
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "79bbb9179dcb",
+      "rejected": [
+        {
+          "url": "http://www.nottinghamspub.com/uploads/3/4/6/3/34631662/published/screenshot-2024-08-20-at-10-49-42-pm.jpg?1755115344",
+          "why": "logo sign graphic"
+        },
+        {
+          "url": "http://www.nottinghamspub.com/uploads/3/4/6/3/34631662/published/screenshot-2024-08-20-at-10-49-42-pm.jpg?1755115344",
+          "why": "duplicate logo sign graphic"
+        }
+      ]
+    }
+  },
   "nova-kitchen-bar": {
     "checked_at": "2026-11-24",
     "pages": [
@@ -20264,25 +20297,14 @@
     }
   },
   "pat-and-betty": {
-    "checked_at": "2026-11-05",
+    "checked_at": "2026-12-06",
     "pages": [
       "https://patandbetty.com/",
       "https://patandbetty.com/about"
     ],
-    "cover_problem": "tiny file",
-    "cover": {
-      "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/f32f5969-1509-4180-a37e-242fb0c12c68/IMG_3488.jpg",
-      "page": "https://patandbetty.com/about",
-      "w": 1080,
-      "h": 1350
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [
-      {
-        "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/897ca448-9c98-48b1-bd70-3c4f74f84b83/209A2759.jpg",
-        "page": "https://patandbetty.com/",
-        "w": 2500,
-        "h": 1977
-      },
       {
         "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/34b20aa4-a770-4053-ae6c-8e68d4ffe544/209A0008-3.jpg",
         "page": "https://patandbetty.com/",
@@ -20291,12 +20313,16 @@
       }
     ],
     "review": {
-      "at": "2026-11-05",
-      "key": "ce4fb82027c3",
+      "at": "2026-12-06",
+      "key": "7286960fbeb7",
       "rejected": [
         {
           "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/1634760865332-JY39X6QQA2EVSUZYLGWZ/Artboard-1-copy.jpg",
-          "why": "family portrait collage, black-and-white and historic photos, people as subject"
+          "why": "family portrait collage - people as subject"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/f32f5969-1509-4180-a37e-242fb0c12c68/IMG_3488.jpg",
+          "why": "near-duplicate of photo1"
         }
       ]
     }
@@ -20492,41 +20518,28 @@
       "https://www.pennyblackcalgary.com/",
       "https://www.pennyblackcalgary.com/pennyblackeventscalgary"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: blank/empty image",
+    "cover": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/e737af0c-a0c7-48fd-a053-9096dd41e1a8/DSC06321.jpg",
+      "page": "https://www.pennyblackcalgary.com/",
+      "w": 2500,
+      "h": 3125
+    },
     "gallery": [
       {
         "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/1604615063009-V0YQ5CQ70DSFFAUSQYBX/DSC06387.jpg",
         "page": "https://www.pennyblackcalgary.com/pennyblackeventscalgary",
         "w": 2500,
         "h": 1667
-      },
-      {
-        "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/e737af0c-a0c7-48fd-a053-9096dd41e1a8/DSC06321.jpg",
-        "page": "https://www.pennyblackcalgary.com/",
-        "w": 2500,
-        "h": 3125
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "ef4ced47fc04",
+      "at": "2026-12-06",
+      "key": "ce16eca7e453",
       "rejected": [
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/1724870003487-VXURHQ49O8M1OYMXPY5I/unsplash-image-m5pz9D6MfUk.jpg",
-          "why": "football player at stadium, not this venue"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/74b528c0-95fe-4ba1-864c-0c14bdbb7349/DSC06372.jpg",
-          "why": "near-duplicate of photo1, same angle and room"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/1724869565514-L67C9IYTPYAKSP401837/unsplash-image-B4XZxcZcTsI.jpg",
-          "why": "football on grass, not this venue"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/1724870117501-GL68MBRKVBHNYZ0HAWTH/unsplash-image-GhBNlUpLNJA.jpg",
-          "why": "stadium crowd watching game, not this venue"
+          "url": "http://static1.squarespace.com/static/5e6d446582e25e7288de993f/t/5f29ebe334753f72cbcef770/1596582885832/PB-Logo-1.png?format=1500w",
+          "why": "blank/empty image"
         }
       ]
     }
@@ -20796,16 +20809,16 @@
       "https://www.pigeonholeyyc.ca/pigeonholedowntown-book-an-event/",
       "https://pigeonholeyyc.ca/"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo and website screenshot",
     "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-12-04",
+      "at": "2026-12-06",
       "key": "da39a3ee5e6b",
       "rejected": [
         {
-          "url": "https://c-p.rmcdn.net/6758b83faa2f9d1429e550b8/5163028/Screenshot-61db0b6e-0aad-4282-b566-260538abb77f_readyscr_1024.jpg",
-          "why": "promotional image with text overlay, not venue interior or food"
+          "url": "https://c-p.rmcdn.net/6758b83faa2f9d1429e550b8/5163028/Screenshot-15c7ba46-a03c-45f0-a91c-e1c074720639_readyscr_1024.jpg",
+          "why": "logo and website screenshot"
         }
       ]
     }
@@ -21404,6 +21417,61 @@
         {
           "url": "https://images.squarespace-cdn.com/content/v1/619e9c5fc9b09079b878c60d/b643d7ce-de2c-4a03-8382-945df2b50573/Prestons_dinner-setup2.jpg",
           "why": "near-duplicate of photo1, same dining space"
+        }
+      ]
+    }
+  },
+  "prologue-cafe-cocktails": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://www.prologuedaybar.com/",
+      "https://www.prologuedaybar.com/about-us",
+      "https://www.prologuedaybar.com/gallery"
+    ],
+    "cover_problem": "graphic",
+    "cover": {
+      "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/61afa0b2-1f2d-4d83-a3ed-699be5884df4/IMG_1240.jpg",
+      "page": "https://www.prologuedaybar.com/",
+      "w": 2500,
+      "h": 1666
+    },
+    "gallery": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/dccece9b-97b3-420e-845c-a42ebfe5bb2d/Dorian+Hotel+21.JPG",
+        "page": "https://www.prologuedaybar.com/about-us",
+        "w": 2400,
+        "h": 1600
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/e1407076-0514-4cdc-ba1e-08b747ab17f4/IMG_1487+%282%29.jpg",
+        "page": "https://www.prologuedaybar.com/",
+        "w": 2500,
+        "h": 1666
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/61fee6dd-9688-4307-b701-39da3ce638b2/A5F92039-823F-4B18-8D36-86937CE517FC_1_105_c.jpeg",
+        "page": "https://www.prologuedaybar.com/",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/0821ea0d-eabf-44c0-a70e-ab0f1e5f7310/F768BB25-F4DB-48FD-9A97-E0E0C459F726_1_105_c.jpeg",
+        "page": "https://www.prologuedaybar.com/",
+        "w": 768,
+        "h": 1024
+      }
+    ],
+    "review": {
+      "at": "2026-12-06",
+      "key": "fed453e60a79",
+      "rejected": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/75d7c752-6df2-4f5a-a2f6-bcbea2cb8e4f/F22+-+223935+%2B+211361P+%2B+223935+%2B+211361P+%281%29.jpg",
+          "why": "people as subjects - two guests socializing"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/4d651ef5-1ea6-4a00-8a8f-e737acabb8c8/F27C2331-1413-44F3-968E-1C47A86AFA62_1_105_c.jpeg",
+          "why": "people as subject - guests at table with menu"
         }
       ]
     }
@@ -22551,11 +22619,11 @@
     }
   },
   "revelwoods-tavern-terrace": {
-    "checked_at": "2026-11-05",
+    "checked_at": "2026-12-06",
     "pages": [
       "https://revelwoods.ca/"
     ],
-    "cover_problem": "review: sign/wordmark",
+    "cover_problem": "review: a better photo",
     "cover": {
       "url": "https://revelwoods.ca/cdn/shop/files/Revelwoods-MiniCampaign-45.jpg?v=1790032349&width=1920",
       "page": "https://revelwoods.ca/",
@@ -22571,16 +22639,12 @@
       }
     ],
     "review": {
-      "at": "2026-11-05",
+      "at": "2026-12-06",
       "key": "ce1cf003600f",
       "rejected": [
         {
           "url": "http://revelwoods.ca/cdn/shop/files/unnamed_38260d57-13f4-4be1-8072-ee2e303538ca.png?v=1784095150",
-          "why": "sign/wordmark"
-        },
-        {
-          "url": "http://revelwoods.ca/cdn/shop/files/unnamed_38260d57-13f4-4be1-8072-ee2e303538ca.png?v=1784095150",
-          "why": "near-duplicate of photo1, sign/wordmark"
+          "why": "logo and signage are the primary subject"
         }
       ]
     }
@@ -24907,6 +24971,33 @@
       ]
     }
   },
+  "spicy-amigos": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://spicyamigos.com/",
+      "https://spicyamigos.com/our-values/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://spicyamigos.com/wp-content/uploads/2025/10/Explore-810x590px.jpg",
+      "page": "https://spicyamigos.com/",
+      "w": 810,
+      "h": 590
+    },
+    "gallery": [
+      {
+        "url": "https://spicyamigos.com/wp-content/uploads/2025/09/Molcajete2-810x590px.jpg",
+        "page": "https://spicyamigos.com/",
+        "w": 810,
+        "h": 590
+      }
+    ],
+    "review": {
+      "at": "2026-12-06",
+      "key": "d331b90ec43b",
+      "rejected": []
+    }
+  },
   "spot-on-kitchen-bar": {
     "checked_at": "2026-11-07",
     "pages": [
@@ -26102,6 +26193,31 @@
       ]
     }
   },
+  "taqueria-jalisco-mexican-restaurant-2": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "http://taqueriajalisco.eunjeongoh.com/",
+      "http://taqueriajalisco.eunjeongoh.com/index.html"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "http://taqueriajalisco.eunjeongoh.com/assets/editorial-feast.jpg",
+      "page": "http://taqueriajalisco.eunjeongoh.com/",
+      "w": 1600,
+      "h": 961
+    },
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "e986c7ca9fff",
+      "rejected": [
+        {
+          "url": "http://taqueriajalisco.eunjeongoh.com/assets/wings-diablo-combo.webp",
+          "why": "promotional image with text overlay and pricing, mostly text"
+        }
+      ]
+    }
+  },
   "tavern-at-deerfoot-meadows": {
     "checked_at": "2026-11-07",
     "pages": [
@@ -26505,15 +26621,14 @@
       "https://www.theatticyyc.ca/events",
       "https://www.theatticyyc.ca/privateevents"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: logo/wordmark with illustration",
+    "cover": {
+      "url": "https://static.wixstatic.com/media/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg/v1/fit/w_3870,h_2580,q_90,enc_avif,quality_auto/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg",
+      "page": "https://www.theatticyyc.ca/",
+      "w": 3870,
+      "h": 2580
+    },
     "gallery": [
-      {
-        "url": "https://static.wixstatic.com/media/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg/v1/fit/w_3870,h_2580,q_90,enc_avif,quality_auto/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg",
-        "page": "https://www.theatticyyc.ca/",
-        "w": 3870,
-        "h": 2580
-      },
       {
         "url": "https://static.wixstatic.com/media/4585cd_fe971fe7665545858dcde5ffe6d19e47~mv2.jpg/v1/crop/x_0,y_841,w_3456,h_3502/fill/w_1346,h_1168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_8812_JPG.jpg",
         "page": "https://www.theatticyyc.ca/",
@@ -26534,28 +26649,45 @@
       }
     ],
     "review": {
-      "at": "2026-12-04",
-      "key": "48deb8a96862",
+      "at": "2026-12-06",
+      "key": "b3adb6f51f50",
       "rejected": [
         {
-          "url": "https://static.wixstatic.com/media/4585cd_b064753577df47aba4a97439c17165f3~mv2.jpg/v1/fill/w_1440,h_1279,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4585cd_b064753577df47aba4a97439c17165f3~mv2.jpg",
-          "why": "crowd event photo"
+          "url": "https://static.wixstatic.com/media/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png/v1/fit/w_2500,h_1330,al_c/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png",
+          "why": "logo/wordmark with illustration"
+        }
+      ]
+    }
+  },
+  "the-axe-house": {
+    "checked_at": "2026-12-06",
+    "pages": [
+      "https://www.theaxehouse.ca/",
+      "https://www.theaxehouse.ca/about",
+      "https://www.theaxehouse.ca/copy-of-menu"
+    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "6a0cde17865c",
+      "rejected": [
+        {
+          "url": "https://static.wixstatic.com/media/0d7152_06cdc1af8c73441aa07ce36e76f84df3%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/0d7152_06cdc1af8c73441aa07ce36e76f84df3%7Emv2.jpg",
+          "why": "logo sign painted on exterior"
         },
         {
-          "url": "https://static.wixstatic.com/media/4585cd_3c6f347e2b424d39a68ebe971d85b0c7~mv2.jpg/v1/fill/w_812,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0N6A6804.jpg",
-          "why": "near-duplicate of photo1"
+          "url": "https://static.wixstatic.com/media/0d7152_0c184123e39e46279bad56dc5dd56138~mv2.png/v1/fill/w_639,h_466,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0d7152_0c184123e39e46279bad56dc5dd56138~mv2.png",
+          "why": "staff portrait headshot"
         },
         {
-          "url": "https://static.wixstatic.com/media/4585cd_9385d9557290465087ae495a29a015a9~mv2.jpg/v1/fill/w_804,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7N2A4603.jpg",
-          "why": "architectural detail, not venue space"
+          "url": "https://static.wixstatic.com/media/0d7152_ef6ca11124b94317b978cde91abc8ec8~mv2.jpg/v1/fill/w_639,h_454,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/0d7152_ef6ca11124b94317b978cde91abc8ec8~mv2.jpg",
+          "why": "person as subject"
         },
         {
-          "url": "https://static.wixstatic.com/media/4585cd_14424b8c7e744f82bc370555808579c9~mv2.jpeg/v1/crop/x_0,y_322,w_1440,h_1170/fill/w_804,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/C60FD9E1-D40A-42CF-BDC1-F5D532BBFDC1.jpeg",
-          "why": "event/wedding photo with people"
-        },
-        {
-          "url": "https://static.wixstatic.com/media/4585cd_22a6d16dcf8745289161f252f2cdb12a~mv2.jpg/v1/crop/x_0,y_205,w_1068,h_866/fill/w_804,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0N6A6823.jpg",
-          "why": "bathroom, not main venue space"
+          "url": "https://static.wixstatic.com/media/0d7152_53d8c63d93df4228b737d42111ea2ae2~mv2.jpg/v1/fill/w_864,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0d7152_53d8c63d93df4228b737d42111ea2ae2~mv2.jpg",
+          "why": "person posing in room"
         }
       ]
     }
@@ -26746,24 +26878,24 @@
     }
   },
   "the-boot-sports-bar-and-restaurant": {
-    "checked_at": "2026-11-05",
+    "checked_at": "2026-12-06",
     "pages": [
       "https://bootwhistler.com/",
       "https://bootwhistler.com/gallery",
       "https://bootwhistler.com/about-us"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://bootwhistler.com/images/slide-bg1.jpg",
-      "page": "https://bootwhistler.com/",
-      "w": 1920,
-      "h": 980
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-05",
+      "at": "2026-12-06",
       "key": "50fb64d415dc",
-      "rejected": []
+      "rejected": [
+        {
+          "url": "https://bootwhistler.com/images/slide-bg1.jpg",
+          "why": "close-up of table decoration and coffee; doesn't show the room, bar, or venue co"
+        }
+      ]
     }
   },
   "the-boxcar": {
@@ -27724,13 +27856,18 @@
     "pages": [
       "https://www.thegeorgeokotoks.com/lander"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo/wordmark",
     "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-12-04",
-      "key": "ac9ed6c50b78",
-      "rejected": []
+      "at": "2026-12-06",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://static.wixstatic.com/media/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png/v1/fit/w_2500,h_1330,al_c/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png",
+          "why": "logo/wordmark"
+        }
+      ]
     }
   },
   "the-great-bear-pub": {
@@ -29891,27 +30028,26 @@
     }
   },
   "the-salted-vine-kitchen-bar": {
-    "checked_at": "2026-11-05",
+    "checked_at": "2026-12-06",
     "pages": [
       "https://saltedvine.ca/",
       "https://saltedvine.ca/about/",
       "https://saltedvine.ca/events/"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://saltedvine.ca/wp-content/uploads/2019/06/SaltedVine_Web.jpg",
-      "page": "https://saltedvine.ca/",
-      "w": 1000,
-      "h": 667
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-05",
+      "at": "2026-12-06",
       "key": "cef00ba45e73",
       "rejected": [
         {
           "url": "https://saltedvine.ca/wp-content/uploads/2016/07/salted-vine-og_red.jpg",
-          "why": "logo and wordmark, primarily text graphic"
+          "why": "logo and wordmark (rejected)"
+        },
+        {
+          "url": "https://saltedvine.ca/wp-content/uploads/2019/06/SaltedVine_Web.jpg",
+          "why": "near-duplicate of photo1"
         }
       ]
     }
@@ -30470,18 +30606,38 @@
     "pages": [
       "https://superpub.ca/"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo",
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://superpub.ca/wp-content/uploads/2023/10/Untitled-1.png",
+          "why": "logo"
+        }
+      ]
+    }
   },
   "the-unicorn-on-4": {
     "checked_at": "2026-12-04",
     "pages": [
       "https://theunicornonfour.ca/"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo/wordmark only",
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "review": {
+      "at": "2026-12-06",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://theunicornonfour.ca/wp-content/uploads/2023/09/Untitled-2-1.png",
+          "why": "logo/wordmark only"
+        }
+      ]
+    }
   },
   "the-vancouver-fish-company": {
     "checked_at": "2026-10-24",

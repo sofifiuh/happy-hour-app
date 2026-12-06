@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-06-8ad7e3e2",
+ "data_version": "2026-12-06-435f12eb",
  "venues": [
   {
    "id": "ancora",
@@ -8785,10 +8785,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/taqueria-jalisco-mexican-restaurant-2.jpg",
+    "url": "http://taqueriajalisco.eunjeongoh.com/assets/editorial-feast.jpg",
     "credit_name": "Taqueria Jalisco Mexican Restaurant",
-    "credit_url": "https://maps.google.com/maps/contrib/109669076813226697808",
-    "source": "google_places"
+    "credit_url": "http://taqueriajalisco.eunjeongoh.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-06",
    "primary_type": null,
@@ -9010,9 +9010,9 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://www.nottinghamspub.com/uploads/3/4/6/3/34631662/published/screenshot-2024-08-20-at-10-49-42-pm.jpg?1755115344",
+    "url": "http://nottinghamspub.com/uploads/3/4/6/3/34631662/published/1243763.png?1755115445",
     "credit_name": "Nottinghams Pub",
-    "credit_url": "http://nottinghamspub.com/",
+    "credit_url": "http://nottinghamspub.com/index.html",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-06",
@@ -9141,7 +9141,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://baselinespubsouthsurrey.com/images/Guest_bartaps1.webp",
+     "credit_name": "Baseline's Pub",
+     "credit_url": "https://baselinespubsouthsurrey.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://baselinespubsouthsurrey.com/images/Dart_board.webp",
+     "credit_name": "Baseline's Pub",
+     "credit_url": "https://baselinespubsouthsurrey.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://baselinespubsouthsurrey.com/images/beer_glass.webp",
+     "credit_name": "Baseline's Pub",
+     "credit_url": "https://baselinespubsouthsurrey.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://baselinespubsouthsurrey.com/images/Pooltables1.webp",
+     "credit_name": "Baseline's Pub",
+     "credit_url": "https://baselinespubsouthsurrey.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9253,7 +9278,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/dccece9b-97b3-420e-845c-a42ebfe5bb2d/Dorian+Hotel+21.JPG",
+     "credit_name": "Prologue Cafe | Cocktails",
+     "credit_url": "https://www.prologuedaybar.com/about-us",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/e1407076-0514-4cdc-ba1e-08b747ab17f4/IMG_1487+%282%29.jpg",
+     "credit_name": "Prologue Cafe | Cocktails",
+     "credit_url": "https://www.prologuedaybar.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/61fee6dd-9688-4307-b701-39da3ce638b2/A5F92039-823F-4B18-8D36-86937CE517FC_1_105_c.jpeg",
+     "credit_name": "Prologue Cafe | Cocktails",
+     "credit_url": "https://www.prologuedaybar.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/0821ea0d-eabf-44c0-a70e-ab0f1e5f7310/F768BB25-F4DB-48FD-9A97-E0E0C459F726_1_105_c.jpeg",
+     "credit_name": "Prologue Cafe | Cocktails",
+     "credit_url": "https://www.prologuedaybar.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9298,9 +9348,9 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/6734d34abb2b077a9ab62a9a/t/6734d43dba17e25c4e5360a9/1731515453755/Prologue+Logo+-+GREEN.jpg?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/6734d34abb2b077a9ab62a9a/61afa0b2-1f2d-4d83-a3ed-699be5884df4/IMG_1240.jpg",
     "credit_name": "Prologue Cafe | Cocktails",
-    "credit_url": "http://prologuedaybar.com/",
+    "credit_url": "https://www.prologuedaybar.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-12-06",
@@ -9334,7 +9384,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://masamama.com/cdn/shop/files/Tacos_in_Calgary_-_Taqueria.png?v=1725888123&width=2000",
+     "credit_name": "Masa Mama Taqueria",
+     "credit_url": "https://masamama.com/pages/events",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9443,7 +9500,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://spicyamigos.com/wp-content/uploads/2025/09/Molcajete2-810x590px.jpg",
+     "credit_name": "Spicy Amigos",
+     "credit_url": "https://spicyamigos.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -9537,10 +9601,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/spicy-amigos.jpg",
+    "url": "https://spicyamigos.com/wp-content/uploads/2025/10/Explore-810x590px.jpg",
     "credit_name": "Spicy Amigos",
-    "credit_url": "https://maps.google.com/maps/contrib/108016463292862327070",
-    "source": "google_places"
+    "credit_url": "https://spicyamigos.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-05",
    "primary_type": null,
@@ -40068,12 +40132,6 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/897ca448-9c98-48b1-bd70-3c4f74f84b83/209A2759.jpg",
-     "credit_name": "Pat and Betty",
-     "credit_url": "https://patandbetty.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/34b20aa4-a770-4053-ae6c-8e68d4ffe544/209A0008-3.jpg",
      "credit_name": "Pat and Betty",
      "credit_url": "https://patandbetty.com/",
@@ -40133,9 +40191,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/615f20ac182dfc44574613d9/f32f5969-1509-4180-a37e-242fb0c12c68/IMG_3488.jpg",
+    "url": "http://static1.squarespace.com/static/615f20ac182dfc44574613d9/t/617044319d86567e48b4394e/1634747441933/Artboard+1.png?format=1500w",
     "credit_name": "Pat and Betty",
-    "credit_url": "https://patandbetty.com/about",
+    "credit_url": "http://www.patandbetty.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-05",
@@ -41334,10 +41392,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://bootwhistler.com/images/slide-bg1.jpg",
-    "credit_name": "The Boot Sports Bar and Restaurant",
-    "credit_url": "https://bootwhistler.com/",
-    "source": "official_website"
+    "url": "photos/the-boot-sports-bar-and-restaurant.jpg",
+    "credit_name": "John H",
+    "credit_url": "https://maps.google.com/maps/contrib/108203406614767902057",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-05",
    "primary_type": "restaurant",
@@ -41576,9 +41634,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://saltedvine.ca/wp-content/uploads/2019/06/SaltedVine_Web.jpg",
+    "url": "https://saltedvine.ca/wp-content/uploads/2016/07/salted-vine-og_red.jpg",
     "credit_name": "The Salted Vine Kitchen + Bar",
-    "credit_url": "https://saltedvine.ca/",
+    "credit_url": "http://www.saltedvine.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-05",
@@ -42833,6 +42891,18 @@
      "credit_name": "DISTRICT48 Kitchen + Bar",
      "credit_url": "https://www.district48kitchenbar.com/",
      "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/f3ddaa_fdd71ce5d5564b5291adcf3318933caa~mv2.jpg/v1/fit/w_1120,h_735,q_90,enc_avif,quality_auto/f3ddaa_fdd71ce5d5564b5291adcf3318933caa~mv2.jpg",
+     "credit_name": "DISTRICT48 Kitchen + Bar",
+     "credit_url": "https://www.district48kitchenbar.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/f3ddaa_02fde9aef5f94cebb467b0c93199a5e3~mv2.jpg/v1/fill/w_1215,h_490,al_c,q_85,enc_avif,quality_auto/cy-yycap-private-dining-rm-2-27546-54727_Classic-Hor_jfif.jpg",
+     "credit_name": "DISTRICT48 Kitchen + Bar",
+     "credit_url": "https://www.district48kitchenbar.com/private-dining",
+     "source": "official_website"
     }
    ],
    "amenities": {
@@ -42954,10 +43024,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png/v1/fill/w_1221,h_806,q_90,enc_avif,quality_auto/f3ddaa_bbb967e9d96e416998d9cbde57c1db8d~mv2.png",
+    "url": "photos/district48-kitchen-bar.jpg",
     "credit_name": "DISTRICT48 Kitchen + Bar",
-    "credit_url": "https://www.district48kitchenbar.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/116370066053292395511",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-05",
    "primary_type": "american_restaurant",
@@ -44287,10 +44357,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://superpub.ca/wp-content/uploads/2023/10/Untitled-1.png",
-    "credit_name": "The Unicorn",
-    "credit_url": "http://superpub.ca/",
-    "source": "official_website"
+    "url": "photos/the-unicorn.jpg",
+    "credit_name": "Shawn Parker",
+    "credit_url": "https://maps.google.com/maps/contrib/102597814643225466386",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "pub",
@@ -44981,10 +45051,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://lastbestbrewing.com/wp-content/uploads/2025/04/circle-image-1-e1611073530331.webp",
+    "url": "photos/last-best-brewing-distilling.jpg",
     "credit_name": "Last Best Brewing & Distilling",
-    "credit_url": "http://lastbestbrewing.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/102080637753424745417",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "brewpub",
@@ -46113,12 +46183,6 @@
    },
    "photos": [
     {
-     "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Southwest-tortilla.webp",
-     "credit_name": "El Furniture Warehouse",
-     "credit_url": "https://warehousegroup.ca/",
-     "source": "official_website"
-    },
-    {
      "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Mini-donuts.webp",
      "credit_name": "El Furniture Warehouse",
      "credit_url": "https://warehousegroup.ca/",
@@ -46225,9 +46289,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://warehousegroup.ca/wp-content/uploads/2026/06/warehouse-late-night-food-group-table-150x150.jpg",
+    "url": "https://warehousegroup.ca/wp-content/uploads/2025/10/Southwest-tortilla.webp",
     "credit_name": "El Furniture Warehouse",
-    "credit_url": "http://www.warehousegroup.ca/",
+    "credit_url": "https://warehousegroup.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
@@ -47615,12 +47679,6 @@
      "credit_name": "Penny Black Bar & Kitchen",
      "credit_url": "https://www.pennyblackcalgary.com/pennyblackeventscalgary",
      "source": "official_website"
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/e737af0c-a0c7-48fd-a053-9096dd41e1a8/DSC06321.jpg",
-     "credit_name": "Penny Black Bar & Kitchen",
-     "credit_url": "https://www.pennyblackcalgary.com/",
-     "source": "official_website"
     }
    ],
    "amenities": {
@@ -47751,7 +47809,7 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/5e6d446582e25e7288de993f/t/5f29ebe334753f72cbcef770/1596582885832/PB-Logo-1.png?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/5e6d446582e25e7288de993f/e737af0c-a0c7-48fd-a053-9096dd41e1a8/DSC06321.jpg",
     "credit_name": "Penny Black Bar & Kitchen",
     "credit_url": "https://www.pennyblackcalgary.com/",
     "source": "official_website"
@@ -49615,12 +49673,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "https://static.wixstatic.com/media/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png/v1/fit/w_2500,h_1330,al_c/1a8b34_ed8e6bf305584d5abd4e273b8243fce5%7Emv2.png",
-    "credit_name": "The George Traditional House- Okotoks",
-    "credit_url": "http://www.thegeorgeokotoks.com/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-04",
    "primary_type": "pub",
    "reservable": true,
@@ -50003,12 +50056,6 @@
    },
    "photos": [
     {
-     "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-2.jpg",
-     "credit_name": "Bearfoot Bistro",
-     "credit_url": "https://bearfootbistro.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-1.jpg",
      "credit_name": "Bearfoot Bistro",
      "credit_url": "https://bearfootbistro.com/",
@@ -50083,10 +50130,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/bearfoot-bistro.jpg",
-    "credit_name": "Jennifer Q",
-    "credit_url": "https://maps.google.com/maps/contrib/104581221601204771552",
-    "source": "google_places"
+    "url": "https://bearfootbistro.com/wp-content/uploads/2024/01/BB-gallery-home-2.jpg",
+    "credit_name": "Bearfoot Bistro",
+    "credit_url": "https://bearfootbistro.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "restaurant",
@@ -51050,12 +51097,6 @@
    },
    "photos": [
     {
-     "url": "https://mardaloopbrewing.com/files/billboards/1/RS-2-70.jpg",
-     "credit_name": "Marda Loop Brewing Company Inc.",
-     "credit_url": "https://mardaloopbrewing.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://mardaloopbrewing.com/images/tiles/Screenshot_2025-04-30_at_11.33.07%E2%80%AFAM.png",
      "credit_name": "Marda Loop Brewing Company Inc.",
      "credit_url": "https://mardaloopbrewing.com/",
@@ -51155,10 +51196,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/marda-loop-brewing-company-inc.jpg",
-    "credit_name": "Sally Ragusa",
-    "credit_url": "https://maps.google.com/maps/contrib/102661746156876934209",
-    "source": "google_places"
+    "url": "https://mardaloopbrewing.com/files/billboards/1/RS-2-70.jpg",
+    "credit_name": "Marda Loop Brewing Company Inc.",
+    "credit_url": "https://mardaloopbrewing.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "brewpub",
@@ -51285,14 +51326,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/WhatsApp-Image-2024-12-10-at-11.23.35-PM-1.jpeg",
-     "credit_name": "Ducks On The Roof",
-     "credit_url": "https://ducksontheroof.ca/gallery/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": false,
     "gluten_free_options": null,
@@ -51370,10 +51404,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/ducks-on-the-roof.jpg",
-    "credit_name": "Steven Livingstone",
-    "credit_url": "https://maps.google.com/maps/contrib/111195939335152669828",
-    "source": "google_places"
+    "url": "http://ducksontheroof.ca/wp-content/uploads/2025/06/WhatsApp-Image-2024-12-10-at-11.23.35-PM-1.jpeg",
+    "credit_name": "Ducks On The Roof",
+    "credit_url": "https://ducksontheroof.ca/gallery/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "bar_and_grill",
@@ -52953,12 +52987,6 @@
    },
    "photos": [
     {
-     "url": "https://static.wixstatic.com/media/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg/v1/fit/w_3870,h_2580,q_90,enc_avif,quality_auto/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg",
-     "credit_name": "The Attic Bar & Stage",
-     "credit_url": "https://www.theatticyyc.ca/",
-     "source": "official_website"
-    },
-    {
      "url": "https://static.wixstatic.com/media/4585cd_fe971fe7665545858dcde5ffe6d19e47~mv2.jpg/v1/crop/x_0,y_841,w_3456,h_3502/fill/w_1346,h_1168,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_8812_JPG.jpg",
      "credit_name": "The Attic Bar & Stage",
      "credit_url": "https://www.theatticyyc.ca/",
@@ -53052,7 +53080,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png/v1/fit/w_2500,h_1330,al_c/4585cd_6e86d3f2b06b4e01a577c72efa57c82c%7Emv2.png",
+    "url": "https://static.wixstatic.com/media/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg/v1/fit/w_3870,h_2580,q_90,enc_avif,quality_auto/4585cd_ae58126695144442b53e19c0e95b9d81~mv2.jpg",
     "credit_name": "The Attic Bar & Stage",
     "credit_url": "https://www.theatticyyc.ca/",
     "source": "official_website"
@@ -53774,12 +53802,6 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/93ea990d-b26d-4a2c-84f3-72274fd349e9/05-07+Bar+Shoot+%2831%29.jpg",
-     "credit_name": "Bar Chouette",
-     "credit_url": "https://www.barchouette.ca/",
-     "source": "official_website"
-    },
-    {
      "url": "https://images.squarespace-cdn.com/content/v1/6442f538ee1a772cba8692a1/6f830e25-e7e0-490c-92bc-085fedaea541/05-07+Bar+Shoot+%286%29.jpg",
      "credit_name": "Bar Chouette",
      "credit_url": "https://www.barchouette.ca/",
@@ -54311,10 +54333,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://theunicornonfour.ca/wp-content/uploads/2023/09/Untitled-2-1.png",
-    "credit_name": "The Unicorn on 4",
-    "credit_url": "http://www.theunicornonfour.ca/",
-    "source": "official_website"
+    "url": "photos/the-unicorn-on-4.jpg",
+    "credit_name": "David Reeves",
+    "credit_url": "https://maps.google.com/maps/contrib/105466133826833593612",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "bar",
@@ -54893,10 +54915,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://c-p.rmcdn.net/6758b83faa2f9d1429e550b8/5163028/Screenshot-15c7ba46-a03c-45f0-a91c-e1c074720639_readyscr_1024.jpg",
+    "url": "photos/pigeonhole-downtown.jpg",
     "credit_name": "Pigeonhole Downtown",
-    "credit_url": "https://www.pigeonholeyyc.ca/pigeonholedowntown/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/115690193498814532216",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-04",
    "primary_type": "restaurant",
