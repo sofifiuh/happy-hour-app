@@ -18663,7 +18663,7 @@
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "verdict": "hours_only",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-07"
   },
   "ChIJdWULgytyhlQR9EUQyHopKL0": {
     "id": "davie-dosa-company",
@@ -31845,7 +31845,7 @@
     "id": "legends-bistro",
     "name": "Legends Bistro",
     "verdict": "hours_only",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-07"
   },
   "ChIJYULU21RvcVMRslOr-v6lXPM": {
     "id": "sumaq",
@@ -32373,7 +32373,7 @@
     "id": "the-winkin-owl-pub-kitchen",
     "name": "The Winkin' Owl Pub & Kitchen",
     "verdict": "published",
-    "checked_at": "2026-12-06"
+    "checked_at": "2026-12-07"
   },
   "ChIJ7wd7nZrYhVQRwLnvPsrwVg8": {
     "id": "boston-pizza-3",
@@ -32452,5 +32452,41 @@
     "name": "PUBLIC TABLE at Northlands",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-06"
+  },
+  "ChIJSYBRUXk1hFQRvoCmKJkBn3c": {
+    "id": "maan-farms-market-and-estate-winery",
+    "name": "Maan Farms Market and Estate Winery",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
+  },
+  "ChIJoyYzg3JxcVMRTAb1R0bCLs8": {
+    "id": "sage-co",
+    "name": "Sage & Co.",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
+  },
+  "ChIJmzkKOZ5vcVMRlg3k0BuMU3g": {
+    "id": "cavernus-inc",
+    "name": "CavernUs Inc",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
+  },
+  "ChIJw16mvjwRhFQR_8x2zxsZhGY": {
+    "id": "courtyard-cafe-and-restaurant",
+    "name": "COURTYARD CAFE AND RESTAURANT",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
+  },
+  "ChIJLcvv8fc5hFQRqH5Aps3pKTo": {
+    "id": "the-wack-kitchen-commissary",
+    "name": "The Wack - Kitchen & Commissary",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
+  },
+  "ChIJvzt6ZgB5hlQRGCdLhL2ax8k": {
+    "id": "k-space",
+    "name": "K-Space",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-07"
   }
 }

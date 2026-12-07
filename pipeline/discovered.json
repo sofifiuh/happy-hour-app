@@ -25,6 +25,70 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "legends-bistro",
+    "name": "Legends Bistro",
+    "formatted_address": "4000 Columbia Valley Hwy, Cultus Lake, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.074091599999996,
+        "lng": -121.96648060000001
+      }
+    },
+    "formatted_phone_number": "(604) 858-9902",
+    "website": "https://golfcultus.com/bistro/legends-bistro/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://golfcultus.com/bistro/special-menus/",
+      "deals": []
+    },
+    "cover_image": {
+      "url": "https://golfcultus.com/wp-content/uploads/2026/11/Beige-Neutral-Traditional-Christmas-Opening-Hours-Instagram-Post.png",
+      "credit_name": "Legends Bistro",
+      "credit_url": "https://golfcultus.com/bistro/legends-bistro/",
+      "source": "official_website"
+    },
+    "last_synced_at": "2026-12-07"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "taqueria-jalisco-mexican-restaurant-2",
     "name": "Taqueria Jalisco Mexican Restaurant",
     "formatted_address": "1178 Davie St, Vancouver, BC",
@@ -27294,19 +27358,12 @@
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
-      "start": "17:00",
-      "end": "18:00",
+      "start": "15:00",
+      "end": "16:30",
       "extra_windows": [
-        {
-          "days": [
-            6
-          ],
-          "start": "15:00",
-          "end": "16:30",
-          "label": "Saturday"
-        },
         {
           "days": [
             0,
@@ -27324,73 +27381,73 @@
       ],
       "verified": false,
       "verified_source": null,
-      "source_url": "http://www.balamwhistler.ca/happy-hour",
+      "source_url": "https://balamwhistler.ca/happy-hour-menu/",
       "deals": [
         {
           "name": "Ibérico Pork Taco",
           "price": "$7",
           "category": "food",
-          "description": "Corn Tortilla • Ibérico Pork Rib • Green Chili Sauce • Aji Panca Cream"
+          "description": "1pc. Corn tortilla, Ibérico pork rib, green tomatillo sauce, aji panca cream"
         },
         {
           "name": "Plantain Croquette",
           "price": "$7",
           "category": "food",
-          "description": "Crispy Banana • Oaxacan Cheese • Salsa Roja"
+          "description": "1pc. Crispy banana, Oaxacan cheese, salsa roja"
         },
         {
           "name": "Black Tiger Prawn Causa",
           "price": "$8",
           "category": "food",
-          "description": "Prawn Tempura • Salmon Tartare • Purple Potato • Creamy Aji Amarillo Sauce"
+          "description": "1pc. Prawn tempura, salmon tartare, purple potato, creamy aji amarillo sauce"
         },
         {
           "name": "Guacamole Peruano",
           "price": "$19",
           "category": "food",
-          "description": "Fresh Avocado • Lime • Chalaca • Aji Limon • Taro Chips"
+          "description": "Fresh avocado, lime, chalaca, aji limon, taro chips. Add chorizo +7"
         },
         {
           "name": "Pisco Sour",
-          "price": "$10",
+          "price": "$12",
           "category": "drink",
-          "description": "Tacama Pisco Blend • Lime Leaf • Citrus • Sugar • Peychaud's Bitters"
+          "description": "2oz. Tacama pisco blend, lime leaf, citrus, sugar, Peychaud's bitters, egg white"
         },
         {
           "name": "Mezcal Margarita",
           "price": "$12",
           "category": "drink",
-          "description": "Solmano Espadín • Triple Sec • Lime • Agave Syrup"
+          "description": "2oz. Solmano Espadín, triple sec, lime, agave syrup"
         },
         {
           "name": "Casa Margarita",
           "price": "$8",
           "category": "drink",
-          "description": "Gran Centenario Plata • Cointreau • Lime • Agave Syrup"
+          "description": "2oz. Gran Centenario Plata, Cointreau, lime, agave syrup. Spicy +1, Coconut +4, Raspberry +4"
         },
         {
           "name": "Crystal Margarita",
           "price": "$14",
           "category": "drink",
-          "description": "Maestro Dobel • Cointreau • Lime • Agave Syrup"
+          "description": "2oz. Maestro Dobel, Cointreau, lime, agave syrup"
         },
         {
           "name": "House Wine",
-          "price": "$7",
+          "price": "$7 glass / $35 bottle",
           "category": "drink",
-          "description": "Red or White, glass"
+          "description": "Red or white"
         },
         {
           "name": "Corona",
-          "price": "$5",
+          "price": "$6",
           "category": "drink",
           "description": "330ml"
         },
         {
           "name": "Corona Cero",
-          "price": "$5",
+          "price": "$6",
           "category": "drink",
-          "description": "Non-alcoholic, 330ml"
+          "description": "330ml, non-alcoholic"
         }
       ]
     },
@@ -27400,7 +27457,7 @@
       "credit_url": "http://www.balamwhistler.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-03"
+    "last_synced_at": "2026-12-07"
   },
   {
     "place_id": null,

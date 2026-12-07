@@ -50105,5 +50105,22 @@
     },
     "matched_name": "Prologue Cafe | Cocktails",
     "synced_at": "2026-12-06"
+  },
+  "legends-bistro": {
+    "place_id": "ChIJp3OSJZBGhFQR--7aD6n-Qrg",
+    "rating": 4.3,
+    "user_ratings_total": 511,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Legends Bistro",
+    "synced_at": "2026-12-05"
   }
 }
