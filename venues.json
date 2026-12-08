@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-08-739c29e9",
+ "data_version": "2026-12-08-a1a1e451",
  "venues": [
   {
    "id": "ancora",
@@ -8740,7 +8740,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://thegardenstrathcona.com/cdn/shop/files/IMG_0134.jpg?v=1778278446&width=3840",
+     "credit_name": "The Garden Strathcona",
+     "credit_url": "https://thegardenstrathcona.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://thegardenstrathcona.com/cdn/shop/files/IMG_4263.jpg?v=1778278456&width=3840",
+     "credit_name": "The Garden Strathcona",
+     "credit_url": "https://thegardenstrathcona.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8785,10 +8798,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/the-garden-strathcona.jpg",
+    "url": "https://thegardenstrathcona.com/cdn/shop/files/Melanie_Orr_Photography_-_Half_Dozen_Dinner_Series_Vol6-4281.jpeg?v=1614414600&width=3840",
     "credit_name": "The Garden Strathcona",
-    "credit_url": "https://maps.google.com/maps/contrib/113071753244132199457",
-    "source": "google_places"
+    "credit_url": "https://thegardenstrathcona.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-08",
    "primary_type": null,
@@ -21280,12 +21293,6 @@
      "credit_name": "Gyu-Kaku Japanese BBQ",
      "credit_url": "https://www.gyu-kaku.com/calgary/",
      "source": "official_website"
-    },
-    {
-     "url": "https://www.gyu-kaku.com/wp-content/uploads/2017/10/calgary-interior-v1.jpg",
-     "credit_name": "Gyu-Kaku Japanese BBQ",
-     "credit_url": "https://www.gyu-kaku.com/calgary/",
-     "source": "official_website"
     }
    ],
    "amenities": {
@@ -21391,9 +21398,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.gyu-kaku.com/wp-content/uploads/2016/05/calgary-banner.jpg",
+    "url": "https://www.gyu-kaku.com/wp-content/uploads/2017/10/calgary-interior-v1.jpg",
     "credit_name": "Gyu-Kaku Japanese BBQ",
-    "credit_url": "http://www.gyu-kaku.com/calgary",
+    "credit_url": "https://www.gyu-kaku.com/calgary/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-08",
@@ -21535,19 +21542,7 @@
      "source": "official_website"
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/62055dbd88310106b662f9a5/1695940036922-EMWBBF2YCOFTIOUNFKPH/The+Park+Kitchen+%2B+Bar+Autumn.PNG",
-     "credit_name": "The Park Kitchen & Bar",
-     "credit_url": "https://www.parkkitchen.ca/new-index-1",
-     "source": "official_website"
-    },
-    {
      "url": "https://images.squarespace-cdn.com/content/v1/62055dbd88310106b662f9a5/1650389348847-PB2G4J5AS3021PQTYB3I/newcover.png",
-     "credit_name": "The Park Kitchen & Bar",
-     "credit_url": "https://www.parkkitchen.ca/",
-     "source": "official_website"
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/62055dbd88310106b662f9a5/1683921235170-583GFNBXOEXPYC2Q3H57/image-asset.jpeg",
      "credit_name": "The Park Kitchen & Bar",
      "credit_url": "https://www.parkkitchen.ca/",
      "source": "official_website"
@@ -21747,9 +21742,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/62055dbd88310106b662f9a5/t/625efcdc3614087e6cdc63a7/1650392284768/parklogo.png?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/62055dbd88310106b662f9a5/1695940036922-EMWBBF2YCOFTIOUNFKPH/The+Park+Kitchen+%2B+Bar+Autumn.PNG",
     "credit_name": "The Park Kitchen & Bar",
-    "credit_url": "https://www.parkkitchen.ca/",
+    "credit_url": "https://www.parkkitchen.ca/new-index-1",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-08",
@@ -25042,14 +25037,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://www.restaurant62.ca/wp-content/uploads/2016/07/Restaurant-62_SharaleePrang-165-1.jpg",
-     "credit_name": "Restaurant 62",
-     "credit_url": "https://www.restaurant62.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -25155,10 +25143,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/restaurant-62.jpg",
+    "url": "https://www.restaurant62.ca/wp-content/uploads/2016/07/Restaurant-62_SharaleePrang-165-1.jpg",
     "credit_name": "Restaurant 62",
-    "credit_url": "https://maps.google.com/maps/contrib/103599704823214681286",
-    "source": "google_places"
+    "credit_url": "https://www.restaurant62.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-08",
    "primary_type": "restaurant",
@@ -26202,19 +26190,7 @@
      "source": "official_website"
     },
     {
-     "url": "https://cdn.prod.website-files.com/615b58bf1b77938f41837d36/6a3ee5f8f68debaf54715e16_Webpage%20design.png",
-     "credit_name": "Atlas Pizza & Sports Bar",
-     "credit_url": "https://atlaspizzasportsbar.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://cdn.prod.website-files.com/615b58bf1b77938f41837d36/66ee020defa7bc7bf4da8f37_LK.png",
-     "credit_name": "Atlas Pizza & Sports Bar",
-     "credit_url": "https://atlaspizzasportsbar.com/",
-     "source": "official_website"
-    },
-    {
-     "url": "https://cdn.prod.website-files.com/615b58bf1b7793cb29837d4a/65a0411baf0efcb138a0e10d_ppppp.jpg",
      "credit_name": "Atlas Pizza & Sports Bar",
      "credit_url": "https://atlaspizzasportsbar.com/",
      "source": "official_website"
@@ -26273,9 +26249,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://cdn.prod.website-files.com/615b58bf1b77938f41837d36/61677de3e8cbde1d06f84160_Logo.png",
+    "url": "https://cdn.prod.website-files.com/615b58bf1b77938f41837d36/6a3ee5f8f68debaf54715e16_Webpage%20design.png",
     "credit_name": "Atlas Pizza & Sports Bar",
-    "credit_url": "http://atlaspizzasportsbar.com/",
+    "credit_url": "https://atlaspizzasportsbar.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-07",
@@ -26599,14 +26575,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/667c7d4e464f5d417fb259a8/3ca25284-64d9-4ff6-9da1-d5bb0a71c425/Citizen+Brewing+Company+Exterior+Phoot.jpg",
-     "credit_name": "Citizen Brewing Company",
-     "credit_url": "https://www.citizenbrewingcompany.com/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -26720,9 +26689,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/667c7d4e464f5d417fb259a8/t/667cb0a6500ede6e93d9eddd/1719447718281/Citizen+Logo+2+-+Black+.png?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/667c7d4e464f5d417fb259a8/3ca25284-64d9-4ff6-9da1-d5bb0a71c425/Citizen+Brewing+Company+Exterior+Phoot.jpg",
     "credit_name": "Citizen Brewing Company",
-    "credit_url": "http://citizenbrewingcompany.com/",
+    "credit_url": "https://www.citizenbrewingcompany.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-07",
@@ -28321,14 +28290,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://static.wixstatic.com/media/13f8f6_caad5146ad2a4d8ea6be4ddc90953b09~mv2.jpg/v1/crop/x_203,y_0,w_5834,h_4160/fill/w_1122,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/53152222_11282021.jpg",
-     "credit_name": "Atlas Brewing Airdrie",
-     "credit_url": "https://www.atlasbrewing.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -28377,12 +28339,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "https://static.wixstatic.com/media/13f8f6_58f35b743b1044f8b18a6b94c41f4504%7Emv2.png/v1/fit/w_2500,h_1330,al_c/13f8f6_58f35b743b1044f8b18a6b94c41f4504%7Emv2.png",
-    "credit_name": "Atlas Brewing Airdrie",
-    "credit_url": "http://www.atlasbrewing.ca/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-07",
    "primary_type": "brewery",
    "reservable": true,
@@ -28959,12 +28916,6 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/65298e5c82d0557c8e0573c2/27f2f8aa-d553-4926-9b41-dc2586347761/Bridgette+Bar.jpg",
-     "credit_name": "Bridgette Bar",
-     "credit_url": "https://www.bridgettebar.com/gallery-calgary",
-     "source": "official_website"
-    },
-    {
      "url": "https://images.squarespace-cdn.com/content/v1/65298e5c82d0557c8e0573c2/17089c40-1e37-4990-8ebc-18a6762fe854/bridgette-interior3.jpg",
      "credit_name": "Bridgette Bar",
      "credit_url": "https://www.bridgettebar.com/gallery-calgary",
@@ -29039,9 +28990,9 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/65298e5c82d0557c8e0573c2/t/6529c90eb5efcb43a57651bf/1697237263014/BB_IG-profile.png?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/65298e5c82d0557c8e0573c2/27f2f8aa-d553-4926-9b41-dc2586347761/Bridgette+Bar.jpg",
     "credit_name": "Bridgette Bar",
-    "credit_url": "https://www.bridgettebar.com/calgary",
+    "credit_url": "https://www.bridgettebar.com/gallery-calgary",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-07",
@@ -33310,12 +33261,6 @@
    },
    "photos": [
     {
-     "url": "http://1861local.ca/assets/fish-chips-DqYkAtm7.jpg",
-     "credit_name": "1861 Local Bar & Grill",
-     "credit_url": "http://1861local.ca/",
-     "source": "official_website"
-    },
-    {
      "url": "http://1861local.ca/assets/wings-Bv8FDYKn.jpg",
      "credit_name": "1861 Local Bar & Grill",
      "credit_url": "http://1861local.ca/",
@@ -33389,7 +33334,7 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://www.1861local.ca/assets/images/eventsa600x450-600x450.jpg",
+    "url": "http://1861local.ca/assets/fish-chips-DqYkAtm7.jpg",
     "credit_name": "1861 Local Bar & Grill",
     "credit_url": "http://1861local.ca/",
     "source": "official_website"
@@ -34271,10 +34216,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/658362227b1b5851c4cf3f0c/t/6583622d7b1b5851c4cf4180/1694115876070/LL-PrimaryLogo-G.png?format=1500w",
+    "url": "photos/lulu-bar.jpg",
     "credit_name": "Lulu Bar",
-    "credit_url": "https://www.lulubar.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/117042785639239640122",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-07",
    "primary_type": "asian_fusion_restaurant",
@@ -34830,21 +34775,9 @@
    },
    "photos": [
     {
-     "url": "https://www.maditalianpizza.ca/shot4.jpg",
-     "credit_name": "The Mad Italian Pizza & Pints",
-     "credit_url": "https://www.maditalianpizza.ca/about",
-     "source": "official_website"
-    },
-    {
      "url": "https://www.maditalianpizza.ca/aboutpage22.jpg",
      "credit_name": "The Mad Italian Pizza & Pints",
      "credit_url": "https://www.maditalianpizza.ca/about",
-     "source": "official_website"
-    },
-    {
-     "url": "https://www.maditalianpizza.ca/homefooter.jpg",
-     "credit_name": "The Mad Italian Pizza & Pints",
-     "credit_url": "https://www.maditalianpizza.ca/",
      "source": "official_website"
     }
    ],
@@ -34909,7 +34842,7 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://maditalianpizza.ca/shot1.jpg",
+    "url": "https://www.maditalianpizza.ca/homefooter.jpg",
     "credit_name": "The Mad Italian Pizza & Pints",
     "credit_url": "https://www.maditalianpizza.ca/",
     "source": "official_website"
@@ -35348,10 +35281,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9tZWFkb3dnYXJkZW5zZ29sZi5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjRcLzEwXC9NR0dDLUhpLVJlcy1Mb2dvNi53ZWJwP2ZpdD0yNTk5JTJDMjIxNyZzc2w9MSIsInR4dCI6Ik1lYWRvdyBHYXJkZW5zIEdvbGYgQ2x1YiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxNzAxOTM1MDN9._7sYeS1571vXn7_yoRl41jJEV5jqLWtfS9KU-rGoLd0MQ",
+    "url": "photos/meadow-gardens-golf-club.jpg",
     "credit_name": "Meadow Gardens Golf Club",
-    "credit_url": "http://www.meadowgardens.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/105257276536224582315",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-07",
    "primary_type": "golf_course",
@@ -36802,10 +36735,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://stjamescorner.ca/images/og_image.jpg",
+    "url": "photos/st-james-corner-restaurant-irish-pub.jpg",
     "credit_name": "St. James Corner Restaurant & Irish Pub",
-    "credit_url": "https://stjamescorner.ca/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/108943679720357881463",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-06",
    "primary_type": "irish_pub",
@@ -37533,10 +37466,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.thekingshead.ca/web/img_favicons/og-icon-310x310.png",
+    "url": "photos/the-king-s-head-eatery-music-room.jpg",
     "credit_name": "The King's Head Eatery & Music Room",
-    "credit_url": "http://thekingshead.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/101392867708632682497",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-06",
    "primary_type": "pub",
@@ -38673,21 +38606,9 @@
    },
    "photos": [
     {
-     "url": "https://cdn.spotapps.co/spothopper/image/fetch/f_auto,q_auto:best,c_fit,h_1200/http://static.spotapps.co/spots/f9/dbaab0b4a04ec59b2287c730e4d10e/:original",
-     "credit_name": "Tool Shed Beer & BBQ",
-     "credit_url": "https://toolshedbrewing.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://static.spotapps.co/website_images/ab_websites/370594_website_v1/about3.jpg",
      "credit_name": "Tool Shed Beer & BBQ",
      "credit_url": "https://toolshedbrewing.com/calgary-tool-shed-brewing-company-about",
-     "source": "official_website"
-    },
-    {
-     "url": "https://static.spotapps.co/spots/0a/85546e04844c55909efde991acf1da/w926",
-     "credit_name": "Tool Shed Beer & BBQ",
-     "credit_url": "https://toolshedbrewing.com/",
      "source": "official_website"
     },
     {
@@ -39955,12 +39876,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "http://static1.squarespace.com/static/6835dab365a8a4398b81c40b/t/6840905ce6418654ca0d6b14/1749061724952/L%27OLIVO_Solid_Colour.png?format=1500w",
-    "credit_name": "L'Olivo Cicchetti & Lounge",
-    "credit_url": "https://www.lolivo.ca/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-06",
    "primary_type": "italian_restaurant",
    "reservable": true,
