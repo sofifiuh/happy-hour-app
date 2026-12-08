@@ -50122,5 +50122,22 @@
     },
     "matched_name": "Legends Bistro",
     "synced_at": "2026-12-05"
+  },
+  "the-garden-strathcona": {
+    "place_id": "ChIJ4ZPxEHdxhlQRsG1cOu4nH8s",
+    "rating": 4.7,
+    "user_ratings_total": 509,
+    "price_level": 1,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "The Garden Strathcona",
+    "synced_at": "2026-12-08"
   }
 }

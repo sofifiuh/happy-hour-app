@@ -18663,7 +18663,7 @@
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "verdict": "hours_only",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-08"
   },
   "ChIJdWULgytyhlQR9EUQyHopKL0": {
     "id": "davie-dosa-company",
@@ -32373,7 +32373,7 @@
     "id": "the-winkin-owl-pub-kitchen",
     "name": "The Winkin' Owl Pub & Kitchen",
     "verdict": "published",
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-08"
   },
   "ChIJ7wd7nZrYhVQRwLnvPsrwVg8": {
     "id": "boston-pizza-3",
@@ -32488,5 +32488,35 @@
     "name": "K-Space",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-07"
+  },
+  "ChIJ4ZPxEHdxhlQRsG1cOu4nH8s": {
+    "id": "the-garden-strathcona",
+    "name": "The Garden Strathcona",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-08"
+  },
+  "ChIJgdfM96RxhlQR34bOr7vNyG8": {
+    "id": "open-outcry",
+    "name": "Open Outcry",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-08"
+  },
+  "ChIJy_vkDFZyhlQRgXlrw87G8Nw": {
+    "id": "okanagan-estate-wine-cellars",
+    "name": "Okanagan Estate Wine Cellars",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-08"
+  },
+  "ChIJny_LsNhzhlQRXGj9g6u4iHE": {
+    "id": "okanagan-wine-cellars",
+    "name": "Okanagan Wine Cellars",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-08"
+  },
+  "ChIJgRYRnF9vhlQROavooHWD2I4": {
+    "id": "navvy-house",
+    "name": "Navvy House",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-08"
   }
 }
