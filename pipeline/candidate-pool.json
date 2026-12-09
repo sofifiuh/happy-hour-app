@@ -39635,114 +39635,6 @@
     "found_via": "wine bar Downtown Vancouver",
     "found_at": "2026-12-07"
   },
-  "ChIJny_LsNhzhlQRXGj9g6u4iHE": {
-    "id": "okanagan-wine-cellars",
-    "name": "Okanagan Wine Cellars",
-    "website": "https://okanagancellars.com/",
-    "formatted_address": "3669 W 4th Ave, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.2687447,
-        "lng": -123.1849944
-      }
-    },
-    "formatted_phone_number": "(604) 730-1341",
-    "places": {
-      "place_id": "ChIJny_LsNhzhlQRXGj9g6u4iHE",
-      "rating": 4.8,
-      "user_ratings_total": 15,
-      "price_level": null,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Okanagan Wine Cellars",
-      "synced_at": "2026-12-08"
-    },
-    "place_id": "ChIJny_LsNhzhlQRXGj9g6u4iHE",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "wine bar Kitsilano Vancouver",
-    "found_at": "2026-12-08"
-  },
-  "ChIJy_vkDFZyhlQRgXlrw87G8Nw": {
-    "id": "okanagan-estate-wine-cellars",
-    "name": "Okanagan Estate Wine Cellars",
-    "website": "https://okanagancellars.com/",
-    "formatted_address": "1811 W 1st Ave, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.27078540000001,
-        "lng": -123.1468768
-      }
-    },
-    "formatted_phone_number": "(604) 565-9463",
-    "places": {
-      "place_id": "ChIJy_vkDFZyhlQRgXlrw87G8Nw",
-      "rating": 4.6,
-      "user_ratings_total": 67,
-      "price_level": null,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Okanagan Estate Wine Cellars",
-      "synced_at": "2026-12-08"
-    },
-    "place_id": "ChIJy_vkDFZyhlQRgXlrw87G8Nw",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "wine bar Kitsilano Vancouver",
-    "found_at": "2026-12-08"
-  },
-  "ChIJgdfM96RxhlQR34bOr7vNyG8": {
-    "id": "open-outcry",
-    "name": "Open Outcry",
-    "website": "https://www.openoutcry.cc/",
-    "formatted_address": "811 W Pender St, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.2855394,
-        "lng": -123.1159863
-      }
-    },
-    "formatted_phone_number": "(604) 620-6800",
-    "places": {
-      "place_id": "ChIJgdfM96RxhlQR34bOr7vNyG8",
-      "rating": 4.4,
-      "user_ratings_total": 147,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Open Outcry",
-      "synced_at": "2026-12-08"
-    },
-    "place_id": "ChIJgdfM96RxhlQR34bOr7vNyG8",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "wine bar West End Vancouver",
-    "found_at": "2026-12-08"
-  },
   "ChIJ4QAKzHxzhlQRM1qhO2rSPjA": {
     "id": "catalyst-cafe-and-wine-bar",
     "name": "Catalyst Cafe and Wine bar",
@@ -39923,42 +39815,6 @@
     "found_via": "wine bar Coal Harbour Vancouver",
     "found_at": "2026-12-08"
   },
-  "ChIJ4ZPxEHdxhlQRsG1cOu4nH8s": {
-    "id": "the-garden-strathcona",
-    "name": "The Garden Strathcona",
-    "website": "https://thegardenstrathcona.com/",
-    "formatted_address": "868 E Hastings St, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.280944,
-        "lng": -123.0856286
-      }
-    },
-    "formatted_phone_number": "(604) 255-2299",
-    "places": {
-      "place_id": "ChIJ4ZPxEHdxhlQRsG1cOu4nH8s",
-      "rating": 4.7,
-      "user_ratings_total": 509,
-      "price_level": 1,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "The Garden Strathcona",
-      "synced_at": "2026-12-08"
-    },
-    "place_id": "ChIJ4ZPxEHdxhlQRsG1cOu4nH8s",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "wine bar Hastings-Sunrise Vancouver",
-    "found_at": "2026-12-08"
-  },
   "ChIJY_YQjL1xhlQRJ1iF2EeKou8": {
     "id": "white-rabbit-caf",
     "name": "White Rabbit Café",
@@ -40101,42 +39957,6 @@
     "city": "North Vancouver",
     "is_bar": false,
     "found_via": "wine bar Lynn Valley North Vancouver",
-    "found_at": "2026-12-08"
-  },
-  "ChIJgRYRnF9vhlQROavooHWD2I4": {
-    "id": "navvy-house",
-    "name": "Navvy House",
-    "website": "http://www.navvyhouse.com/",
-    "formatted_address": "1768 Argyle Ave, West Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.327137699999994,
-        "lng": -123.1615667
-      }
-    },
-    "formatted_phone_number": "(778) 279-1150",
-    "places": {
-      "place_id": "ChIJgRYRnF9vhlQROavooHWD2I4",
-      "rating": 4.6,
-      "user_ratings_total": 31,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Navvy House",
-      "synced_at": "2026-12-08"
-    },
-    "place_id": "ChIJgRYRnF9vhlQROavooHWD2I4",
-    "city": "West Vancouver",
-    "is_bar": false,
-    "found_via": "wine bar Ambleside West Vancouver",
     "found_at": "2026-12-08"
   },
   "ChIJ4cAJXMlvhlQRxri77XGAMwA": {
@@ -40426,5 +40246,257 @@
     "is_bar": true,
     "found_via": "wine bar Port Coquitlam BC",
     "found_at": "2026-12-08"
+  },
+  "ChIJve54SjnbhVQRXG1H1UIWt3E": {
+    "id": "99-south-vineyards",
+    "name": "99 South Vineyards",
+    "website": "http://99southvineyards.com/",
+    "formatted_address": "4218 King George Blvd, Surrey, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.0777004,
+        "lng": -122.8208064
+      }
+    },
+    "formatted_phone_number": "(604) 307-8171",
+    "places": {
+      "place_id": "ChIJve54SjnbhVQRXG1H1UIWt3E",
+      "rating": 4.9,
+      "user_ratings_total": 31,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "99 South Vineyards",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJve54SjnbhVQRXG1H1UIWt3E",
+    "city": "Surrey",
+    "is_bar": true,
+    "found_via": "wine bar South Surrey BC",
+    "found_at": "2026-12-09"
+  },
+  "ChIJUazK9l_bhVQR2_p8qlfVBq4": {
+    "id": "panorama-indian-lounge",
+    "name": "Panorama Indian Lounge",
+    "website": "https://order.toasttab.com/online/panorama-indian-lounge-15153-56-ave",
+    "formatted_address": "15153 56 Ave Unit - F106, Surrey, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.104785899999996,
+        "lng": -122.80333700000001
+      }
+    },
+    "formatted_phone_number": "(604) 574-1090",
+    "places": {
+      "place_id": "ChIJUazK9l_bhVQR2_p8qlfVBq4",
+      "rating": 4.7,
+      "user_ratings_total": 2822,
+      "price_level": 2,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Panorama Indian Lounge",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJUazK9l_bhVQR2_p8qlfVBq4",
+    "city": "Surrey",
+    "is_bar": true,
+    "found_via": "wine bar Newton Surrey",
+    "found_at": "2026-12-09"
+  },
+  "ChIJaZnWUoDRhVQR90DgbDir7Ww": {
+    "id": "estate-1909",
+    "name": "Estate 1909",
+    "website": "http://estate1909.ca/",
+    "formatted_address": "6681 Glover Rd, Langley, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.124193399999996,
+        "lng": -122.63076960000001
+      }
+    },
+    "formatted_phone_number": "(604) 677-7311",
+    "places": {
+      "place_id": "ChIJaZnWUoDRhVQR90DgbDir7Ww",
+      "rating": 4.7,
+      "user_ratings_total": 71,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Estate 1909",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJaZnWUoDRhVQR90DgbDir7Ww",
+    "city": "Langley",
+    "is_bar": true,
+    "found_via": "wine bar Langley BC",
+    "found_at": "2026-12-09"
+  },
+  "ChIJbdOmv0bRhVQRGSFHIn2KbUM": {
+    "id": "camp-beer-co",
+    "name": "Camp Beer Co",
+    "website": "https://www.campbeer.ca/",
+    "formatted_address": "19664 64 Ave #110, Langley, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.1186916,
+        "lng": -122.6781109
+      }
+    },
+    "formatted_phone_number": "(604) 427-4287",
+    "places": {
+      "place_id": "ChIJbdOmv0bRhVQRGSFHIn2KbUM",
+      "rating": 4.6,
+      "user_ratings_total": 870,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Camp Beer Co",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJbdOmv0bRhVQRGSFHIn2KbUM",
+    "city": "Langley",
+    "is_bar": true,
+    "found_via": "brewery taproom Walnut Grove Langley BC",
+    "found_at": "2026-12-09"
+  },
+  "ChIJId6EDE3RhVQR2sYjIi95coc": {
+    "id": "five-roads-brewing-co",
+    "name": "Five Roads Brewing Co.",
+    "website": "http://www.fiveroadsbrewing.com/",
+    "formatted_address": "6263 202 St #1, Langley, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.1162822,
+        "lng": -122.66342359999999
+      }
+    },
+    "formatted_phone_number": "(604) 539-6754",
+    "places": {
+      "place_id": "ChIJId6EDE3RhVQR2sYjIi95coc",
+      "rating": 4.6,
+      "user_ratings_total": 289,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Five Roads Brewing Co.",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJId6EDE3RhVQR2sYjIi95coc",
+    "city": "Langley",
+    "is_bar": true,
+    "found_via": "brewery taproom Walnut Grove Langley BC",
+    "found_at": "2026-12-09"
+  },
+  "ChIJiYUUSkTPhVQRDfLgVd0Y-l8": {
+    "id": "brookswood-brewing-company",
+    "name": "Brookswood Brewing Company",
+    "website": "http://brookswoodbrewing.com/",
+    "formatted_address": "4061 200 St #102, Langley Twp, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.0763665,
+        "lng": -122.6706418
+      }
+    },
+    "formatted_phone_number": "(604) 510-0511",
+    "places": {
+      "place_id": "ChIJiYUUSkTPhVQRDfLgVd0Y-l8",
+      "rating": 4.8,
+      "user_ratings_total": 93,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Brookswood Brewing Company",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJiYUUSkTPhVQRDfLgVd0Y-l8",
+    "city": "Langley Twp",
+    "is_bar": true,
+    "found_via": "brewery taproom Walnut Grove Langley BC",
+    "found_at": "2026-12-09"
+  },
+  "ChIJr5_4FLbNhVQRm5DMnm7goRQ": {
+    "id": "locality-brewing",
+    "name": "Locality Brewing",
+    "website": "https://localitybrewing.ca/",
+    "formatted_address": "7111 252 St, Langley Twp, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.1316436,
+        "lng": -122.5269921
+      }
+    },
+    "formatted_phone_number": "(604) 371-1380",
+    "places": {
+      "place_id": "ChIJr5_4FLbNhVQRm5DMnm7goRQ",
+      "rating": 4.8,
+      "user_ratings_total": 378,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Locality Brewing",
+      "synced_at": "2026-12-09"
+    },
+    "place_id": "ChIJr5_4FLbNhVQRm5DMnm7goRQ",
+    "city": "Langley Twp",
+    "is_bar": true,
+    "found_via": "brewery taproom Walnut Grove Langley BC",
+    "found_at": "2026-12-09"
   }
 }

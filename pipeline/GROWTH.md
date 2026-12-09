@@ -63,3 +63,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-06 | 705 → 711 | 6 | 0 | Taqueria Jalisco Mexican Restaurant, Bull & Finch, Nottinghams Pub, The Axe House, Baseline's Pub, Prologue Cafe / Cocktails |
 | 2026-12-07 | 711 → 712 | 1 | 0 | Legends Bistro |
 | 2026-12-08 | 712 → 713 | 1 | 0 | The Garden Strathcona |
+| 2026-12-09 | 713 → 713 | 0 | 0 | — |
