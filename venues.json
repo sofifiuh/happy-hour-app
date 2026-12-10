@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-10-67870927",
+ "data_version": "2026-12-10-3a65d7f2",
  "venues": [
   {
    "id": "ancora",
@@ -17168,10 +17168,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/tipsy-pig-kitchen-bar.jpg",
+    "url": "https://tipsypigkb.com/wp-content/uploads/2021/12/Outdoor_Patio_Calgary.jpg",
     "credit_name": "Tipsy Pig Kitchen + Bar",
-    "credit_url": "https://maps.google.com/maps/contrib/100732677084360967918",
-    "source": "google_places"
+    "credit_url": "https://tipsypigkb.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-10",
    "primary_type": "restaurant",
@@ -17698,13 +17698,13 @@
    },
    "photos": [
     {
-     "url": "https://static.wixstatic.com/media/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg/v1/fill/w_1600,h_1184,al_c/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg",
+     "url": "https://static.wixstatic.com/media/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp/v1/fill/w_1440,h_684,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp",
      "credit_name": "Lil Chef Bistro",
      "credit_url": "https://www.lilchefbistro.ca/",
      "source": "official_website"
     },
     {
-     "url": "https://static.wixstatic.com/media/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp/v1/fill/w_1440,h_684,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp",
+     "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
      "credit_name": "Lil Chef Bistro",
      "credit_url": "https://www.lilchefbistro.ca/",
      "source": "official_website"
@@ -17753,7 +17753,7 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/f24bc5_c57b6f246dd544a6a675af66ba43edd6~mv2.jpg/v1/fill/w_486,h_608,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Happy-hour-1.jpg",
+    "url": "https://static.wixstatic.com/media/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg/v1/fill/w_1600,h_1184,al_c/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg",
     "credit_name": "Lil Chef Bistro",
     "credit_url": "https://www.lilchefbistro.ca/",
     "source": "official_website"
@@ -18110,13 +18110,25 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/53b80aaa-b19e-41c2-9aa7-9d457fa7350c/449FC01D-E0F4-4EC6-B0F3-AAE16FE248BA_1_201_a.jpeg",
+     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/92f40326-d14b-4c76-a4c5-849dbd06961c/DSC02641.jpeg",
      "credit_name": "Petalo",
-     "credit_url": "https://www.petaloyyc.com/reservations",
+     "credit_url": "https://www.petaloyyc.com/our-story",
      "source": "official_website"
     },
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/1fddcb34-9bf9-4490-b634-8e08f14c6ffe/DSC08992.JPG",
+     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/c7ad80fd-f15b-45c1-9e02-4bd095273680/IMG_1061.jpg",
+     "credit_name": "Petalo",
+     "credit_url": "https://www.petaloyyc.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/6d2c4c48-41cf-4de1-845a-e6973786145a/IMG_1074.jpg",
+     "credit_name": "Petalo",
+     "credit_url": "https://www.petaloyyc.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/9769ce67-e8bb-4e35-b498-92a00190f064/IMG_1083.jpg",
      "credit_name": "Petalo",
      "credit_url": "https://www.petaloyyc.com/",
      "source": "official_website"
@@ -18683,10 +18695,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4647-scaled.jpg",
-    "credit_name": "Eve Lounge",
-    "credit_url": "https://eveloungeyyc.com/about-us/",
-    "source": "official_website"
+    "url": "photos/eve-lounge.jpg",
+    "credit_name": "Prem Saini",
+    "credit_url": "https://maps.google.com/maps/contrib/116791383541699044697",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-09",
    "primary_type": "hookah_bar",
@@ -18902,10 +18914,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.texaslounge.ca/Portals/6/ThemePluginPro/uploads/2024/4/3/TexasLoungeBottles.png",
-    "credit_name": "Texas Lounge",
-    "credit_url": "https://www.texaslounge.ca/",
-    "source": "official_website"
+    "url": "photos/texas-lounge.jpg",
+    "credit_name": "J B",
+    "credit_url": "https://maps.google.com/maps/contrib/107623675691815466951",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-09",
    "primary_type": "bar",
@@ -19032,14 +19044,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-refuel-5611-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
-     "credit_name": "WXYZ Bar & Lounge",
-     "credit_url": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -19086,7 +19091,7 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-wxyz-lobby-2748-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+    "url": "https://cache.marriott.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
     "credit_name": "WXYZ Bar & Lounge",
     "credit_url": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
     "source": "official_website"
@@ -19847,14 +19852,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://zephyrcafe.ca/wp-content/uploads/2026/05/BAG_Winter_FB026-scaled-e1778176558654.jpg",
-     "credit_name": "Zephyr Café at The BAG",
-     "credit_url": "https://zephyrcafe.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -19899,7 +19897,7 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://zephyrcafe.ca/wp-content/uploads/2021/10/Photo-2023-05-17-1-31-38-PM.jpg",
+    "url": "https://zephyrcafe.ca/wp-content/uploads/2025/01/bag-sign-zephyr-sign-2025-1024x576.jpg",
     "credit_name": "Zephyr Café at The BAG",
     "credit_url": "https://zephyrcafe.ca/",
     "source": "official_website"
@@ -20557,7 +20555,14 @@
      }
     ]
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://rendesvouz.ca/wp-content/uploads/2021/03/15-1.jpg",
+     "credit_name": "Rendesvouz - Cosmopolitan Cuisine & Ultra Lounge",
+     "credit_url": "https://rendesvouz.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": false,
     "gluten_free_options": null,
@@ -21157,10 +21162,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/l-a-vietnamese-kitchen-bar.jpg",
-    "credit_name": "Insu Kim",
-    "credit_url": "https://maps.google.com/maps/contrib/109241921541607761230",
-    "source": "google_places"
+    "url": "https://luavkb.com/assets/favicon/og-image.png",
+    "credit_name": "LÚA Vietnamese Kitchen + Bar",
+    "credit_url": "https://luavkb.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-17",
    "primary_type": "vietnamese_restaurant",
@@ -34590,12 +34595,6 @@
    },
    "photos": [
     {
-     "url": "https://southsidediner.ca/wp-content/uploads/2021/04/service.jpg",
-     "credit_name": "Southside Diner",
-     "credit_url": "https://southsidediner.ca/",
-     "source": "official_website"
-    },
-    {
      "url": "https://southsidediner.ca/wp-content/uploads/2023/11/wings2.jpg",
      "credit_name": "Southside Diner",
      "credit_url": "https://southsidediner.ca/",
@@ -34648,10 +34647,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/southside-diner.jpg",
+    "url": "https://southsidediner.ca/wp-content/uploads/2021/04/service.jpg",
     "credit_name": "Southside Diner",
-    "credit_url": "https://maps.google.com/maps/contrib/107954318007985321797",
-    "source": "google_places"
+    "credit_url": "https://southsidediner.ca/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-07",
    "primary_type": "restaurant",

@@ -8306,19 +8306,14 @@
     }
   },
   "eve-lounge": {
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://eveloungeyyc.com/reservation/",
       "https://eveloungeyyc.com/about-us/",
       "https://eveloungeyyc.com/gallery/"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4647-scaled.jpg",
-      "page": "https://eveloungeyyc.com/about-us/",
-      "w": 1600,
-      "h": 1200
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [
       {
         "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4651-scaled.jpg",
@@ -8328,36 +8323,40 @@
       }
     ],
     "review": {
-      "at": "2026-11-09",
+      "at": "2026-12-10",
       "key": "93fd7765ed4f",
       "rejected": [
         {
+          "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4647-scaled.jpg",
+          "why": "near-duplicate of photo1"
+        },
+        {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/12/IMG_7949-2048x1496.jpg",
-          "why": "group photo, people as primary subject"
+          "why": "group photo posing"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104218-2048x1365.jpeg",
-          "why": "group photo posing, people as primary subject"
+          "why": "group photo posing"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104215-2048x1365.jpeg",
-          "why": "people as primary subject"
+          "why": "people posing"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104214-2048x1365.jpeg",
-          "why": "close-up portrait of people"
+          "why": "people posing"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104217-2048x1365.jpeg",
-          "why": "event photo of crowd posing"
+          "why": "crowd event photo"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104220-2048x1365.jpg",
-          "why": "two people, event/portrait photo"
+          "why": "couple posing"
         },
         {
           "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_202407131510420-2048x1365.jpg",
-          "why": "people as primary subject at bar"
+          "why": "crowd event photo"
         }
       ]
     }
@@ -13968,24 +13967,14 @@
     }
   },
   "l-a-vietnamese-kitchen-bar": {
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://luavkb.com/",
       "https://luavkb.com/visit"
     ],
-    "cover_problem": "review: logo/wordmark",
+    "cover_problem": null,
     "cover": null,
-    "gallery": [],
-    "review": {
-      "at": "2026-11-09",
-      "key": "da39a3ee5e6b",
-      "rejected": [
-        {
-          "url": "https://luavkb.com/assets/favicon/og-image.png",
-          "why": "logo/wordmark"
-        }
-      ]
-    }
+    "gallery": []
   },
   "l-abattoir": {
     "checked_at": "2026-11-24",
@@ -14766,17 +14755,12 @@
     }
   },
   "lil-chef-bistro": {
-    "checked_at": "2026-11-10",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://www.lilchefbistro.ca/"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://static.wixstatic.com/media/f24bc5_c57b6f246dd544a6a675af66ba43edd6~mv2.jpg/v1/fill/w_486,h_608,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Happy-hour-1.jpg",
-      "page": "https://www.lilchefbistro.ca/",
-      "w": 486,
-      "h": 608
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [
       {
         "url": "https://static.wixstatic.com/media/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg/v1/fill/w_1600,h_1184,al_c/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg",
@@ -14789,23 +14773,29 @@
         "page": "https://www.lilchefbistro.ca/",
         "w": 1440,
         "h": 684
+      },
+      {
+        "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
+        "page": "https://www.lilchefbistro.ca/",
+        "w": 486,
+        "h": 608
       }
     ],
     "review": {
-      "at": "2026-11-10",
-      "key": "483df2288510",
+      "at": "2026-12-10",
+      "key": "bce275c89d59",
       "rejected": [
         {
           "url": "https://static.wixstatic.com/media/f24bc5_5b63cc1a959d4877b6d4ef5dc86e9044~mv2.jpg/v1/fill/w_571,h_422,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_3325.jpg",
-          "why": "product display with price labels and text"
+          "why": "coffee bags with price labels, mostly text"
         },
         {
           "url": "https://static.wixstatic.com/media/f24bc5_7d4d900a998940c7a7efdf096dd526ea~mv2.webp/v1/fill/w_486,h_608,fp_0.59_0.18,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-72.webp",
-          "why": "person (chef) as main subject"
+          "why": "person as subject, staff cooking demonstration"
         },
         {
-          "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
-          "why": "near-duplicate of photo1, same dish"
+          "url": "https://static.wixstatic.com/media/f24bc5_c57b6f246dd544a6a675af66ba43edd6~mv2.jpg/v1/fill/w_486,h_608,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Happy-hour-1.jpg",
+          "why": "near-duplicate of photo1"
         }
       ]
     }
@@ -20459,13 +20449,13 @@
     }
   },
   "petalo": {
-    "checked_at": "2026-11-10",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://www.petaloyyc.com/",
       "https://www.petaloyyc.com/our-story",
       "https://www.petaloyyc.com/reservations"
     ],
-    "cover_problem": "graphic",
+    "cover_problem": "review: a better photo",
     "cover": {
       "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/508a5e3b-c107-4af7-abe2-94e5f7b9b380/DSC09019.JPG",
       "page": "https://www.petaloyyc.com/",
@@ -20474,27 +20464,34 @@
     },
     "gallery": [
       {
-        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/53b80aaa-b19e-41c2-9aa7-9d457fa7350c/449FC01D-E0F4-4EC6-B0F3-AAE16FE248BA_1_201_a.jpeg",
-        "page": "https://www.petaloyyc.com/reservations",
+        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/92f40326-d14b-4c76-a4c5-849dbd06961c/DSC02641.jpeg",
+        "page": "https://www.petaloyyc.com/our-story",
         "w": 2500,
-        "h": 1670
+        "h": 1407
       },
       {
-        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/1fddcb34-9bf9-4490-b634-8e08f14c6ffe/DSC08992.JPG",
+        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/c7ad80fd-f15b-45c1-9e02-4bd095273680/IMG_1061.jpg",
         "page": "https://www.petaloyyc.com/",
         "w": 2500,
-        "h": 1670
+        "h": 3333
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/6d2c4c48-41cf-4de1-845a-e6973786145a/IMG_1074.jpg",
+        "page": "https://www.petaloyyc.com/",
+        "w": 2500,
+        "h": 3333
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/9769ce67-e8bb-4e35-b498-92a00190f064/IMG_1083.jpg",
+        "page": "https://www.petaloyyc.com/",
+        "w": 2500,
+        "h": 3333
       }
     ],
     "review": {
-      "at": "2026-11-10",
-      "key": "16b956ae6d16",
-      "rejected": [
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/6a3189fcba31557f9767f8e3/27c3e229-d1e7-4f32-94eb-835554eb96a1/7711779B-7D50-427E-B5B7-18033C22743B_1_201_a.jpeg",
-          "why": "near-duplicate of photo1's dish, tighter crop"
-        }
-      ]
+      "at": "2026-12-10",
+      "key": "93100bb81dbc",
+      "rejected": []
     }
   },
   "pho-mr-q-vietnamese-restaurant": {
@@ -22401,7 +22398,7 @@
     }
   },
   "rendesvouz-cosmopolitan-cuisine-ultra-lounge": {
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://rendesvouz.ca/",
       "https://rendesvouz.ca/events/",
@@ -22415,42 +22412,45 @@
       "w": 1921,
       "h": 1282
     },
-    "gallery": [],
+    "gallery": [
+      {
+        "url": "https://rendesvouz.ca/wp-content/uploads/2021/03/15-1.jpg",
+        "page": "https://rendesvouz.ca/",
+        "w": 1597,
+        "h": 1282
+      }
+    ],
     "review": {
-      "at": "2026-11-09",
-      "key": "98eeaaba557e",
+      "at": "2026-12-10",
+      "key": "aeb946b7dcc8",
       "rejected": [
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/KKPhotography_Rendesvouz-203.jpg",
-          "why": "sign-focused entrance"
-        },
-        {
-          "url": "https://rendesvouz.ca/wp-content/uploads/2021/03/15-1.jpg",
-          "why": "duplicate of photo1"
+          "why": "logo/wordmark signage"
         },
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/KKPhotography_Rendesvouz-22-1.jpg",
-          "why": "crowd posing/event photo"
+          "why": "people as subject"
+        },
+        {
+          "url": "https://rendesvouz.ca/wp-content/uploads/2023/04/4d2c2fe4-a18a-41b9-a34b-8c9c198857ad_Rendesvouz-POP-UP-NYE-scaled.jpg",
+          "why": "promotional poster"
         },
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/Courtyard-Calgary.jpg",
-          "why": "different venue (Courtyard Hotel)"
+          "why": "different venue"
         },
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/Chairmans-Steakhouse.jpg",
-          "why": "different venue (Chairman's Steakhouse)"
+          "why": "different venue"
         },
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/Alvins-Jazz-Club.jpg",
-          "why": "sign/logo only (Atelier)"
+          "why": "different venue"
         },
         {
           "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/Image-About-section.jpg",
-          "why": "logo/signage only"
-        },
-        {
-          "url": "https://rendesvouz.ca/wp-content/uploads/2022/11/Residence-Inn.jpg",
-          "why": "different venue (Residence Inn)"
+          "why": "logo/sign close-up"
         }
       ]
     }
@@ -24679,15 +24679,14 @@
       "https://southsidediner.ca/",
       "https://southsidediner.ca/about/"
     ],
-    "cover_problem": null,
-    "cover": null,
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://southsidediner.ca/wp-content/uploads/2021/04/service.jpg",
+      "page": "https://southsidediner.ca/",
+      "w": 800,
+      "h": 535
+    },
     "gallery": [
-      {
-        "url": "https://southsidediner.ca/wp-content/uploads/2021/04/service.jpg",
-        "page": "https://southsidediner.ca/",
-        "w": 800,
-        "h": 535
-      },
       {
         "url": "https://southsidediner.ca/wp-content/uploads/2023/11/wings2.jpg",
         "page": "https://southsidediner.ca/",
@@ -24696,18 +24695,9 @@
       }
     ],
     "review": {
-      "at": "2026-12-08",
-      "key": "6dc59d3279b3",
-      "rejected": [
-        {
-          "url": "https://southsidediner.ca/wp-content/uploads/2021/04/staff-chalk.jpg",
-          "why": "staff roster chalkboard, mostly text"
-        },
-        {
-          "url": "https://southsidediner.ca/wp-content/uploads/2021/04/diner-bar.jpg",
-          "why": "near-duplicate of photo1"
-        }
-      ]
+      "at": "2026-12-10",
+      "key": "9cae7a02ddf0",
+      "rejected": []
     }
   },
   "speed-s-neighborhood-pub": {
@@ -26253,28 +26243,27 @@
     }
   },
   "texas-lounge": {
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://www.texaslounge.ca/",
       "https://www.texaslounge.ca/Events",
       "https://www.texaslounge.ca/Gallery",
       "https://www.texaslounge.ca/events"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://www.texaslounge.ca/Portals/6/ThemePluginPro/uploads/2024/4/3/TexasLoungeBottles.png",
-      "page": "https://www.texaslounge.ca/",
-      "w": 1440,
-      "h": 1080
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-11-09",
+      "at": "2026-12-10",
       "key": "903994046174",
       "rejected": [
         {
           "url": "https://www.texaslounge.ca/Portals/6/ThemePluginPro/uploads/2024/4/3/TexasLoungeEntrance.png",
-          "why": "painted logo is primary subject"
+          "why": "exterior logo/signage on building"
+        },
+        {
+          "url": "https://www.texaslounge.ca/Portals/6/ThemePluginPro/uploads/2024/4/3/TexasLoungeBottles.png",
+          "why": "near-duplicate of photo1 (identical bar scene)"
         },
         {
           "url": "https://www.texaslounge.ca/Portals/6/adam/Gallery7/1d6olU84SUSH1Hel569uuw/Images/318537327_6014373498594395_1074976080645454204_n.jpg?w=466&quality=75&mode=max",
@@ -26282,11 +26271,11 @@
         },
         {
           "url": "https://www.texaslounge.ca/Portals/6/adam/Gallery7/1d6olU84SUSH1Hel569uuw/Images/318973390_6014372335261178_6707143265330056532_n.jpg?w=466&quality=75&mode=max",
-          "why": "close-up of people as subject"
+          "why": "people portrait/selfie"
         },
         {
           "url": "https://www.texaslounge.ca/Portals/6/adam/Gallery7/1d6olU84SUSH1Hel569uuw/Images/318897905_6014373235261088_8309483430879877166_n.jpg?w=466&quality=75&mode=max",
-          "why": "crowd event photo"
+          "why": "crowd photo with people as subject"
         }
       ]
     }
@@ -30913,11 +30902,28 @@
     "gallery": []
   },
   "tipsy-pig-kitchen-bar": {
-    "checked_at": "2026-11-10",
-    "error": "page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"http://tipsypigkb.com/\", waiting until \"domcontentloaded\"\n",
-    "pages": [],
-    "cover": null,
-    "gallery": []
+    "checked_at": "2026-12-10",
+    "pages": [
+      "https://tipsypigkb.com/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://tipsypigkb.com/wp-content/uploads/2021/12/Outdoor_Patio_Calgary.jpg",
+      "page": "https://tipsypigkb.com/",
+      "w": 800,
+      "h": 533
+    },
+    "gallery": [],
+    "review": {
+      "at": "2026-12-10",
+      "key": "42752d748388",
+      "rejected": [
+        {
+          "url": "https://tipsypigkb.com/wp-content/uploads/2021/12/Things_To_Do_In_Calgary.jpg",
+          "why": "people as subject - group photo"
+        }
+      ]
+    }
   },
   "tobiko-1-sushi": {
     "checked_at": "2026-10-24",
@@ -32642,63 +32648,55 @@
     }
   },
   "wxyz-bar-lounge": {
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-10",
     "pages": [
       "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
       "https://www.marriott.com/meeting-event-hotels/meeting-planning.mi",
       "https://www.marriott.com/loyalty.mi",
       "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/rooms/"
     ],
-    "cover_problem": "review: prominent logo graphic on architectural element",
-    "cover": {
-      "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-wxyz-lobby-2748-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
-      "page": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
-      "w": 1336,
-      "h": 751
-    },
-    "gallery": [
-      {
-        "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-refuel-5611-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
-        "page": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
-        "w": 1336,
-        "h": 751
-      }
-    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": [],
     "review": {
-      "at": "2026-11-09",
-      "key": "9b8858dc7f3b",
+      "at": "2026-12-10",
+      "key": "11f24dd2ea40",
       "rejected": [
         {
-          "url": "https://cache.marriott.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
-          "why": "prominent logo graphic on architectural element"
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ngodt-working-30421:Wide-Hor?wid=1340&fit=constrain",
+          "why": "person as subject (woman on call)"
         },
         {
-          "url": "https://cache.marriott.com/is/image/marriotts7prod/mc-ngodt-working-30421:Wide-Hor?wid=1340&fit=constrain",
-          "why": "person portrait/headshot"
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
+          "why": "prominent logo sign (54), appears to be hotel pool area not bar"
         },
         {
-          "url": "https://cache.marriott.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
-          "why": "near-duplicate of photo1, same pool area and logo"
+          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-refuel-5611-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+          "why": "not this venue - appears to be a coffee shop or casual restaurant"
+        },
+        {
+          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-wxyz-lobby-2748-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
+          "why": "near-duplicate of photo1 (same bar interior scene)"
         },
         {
           "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-queens-5606-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "hotel room, not restaurant/bar space"
+          "why": "hotel bedroom, not bar or dining area"
         },
         {
           "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-standard-room-2746-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "hotel room, not restaurant/bar space"
+          "why": "hotel bedroom, not bar or dining area"
         },
         {
-          "url": "https://cache.marriott.com/is/image/marriotts7prod/pdt-GettyImages-522935821-756816936548092:Wide-Hor?wid=2880&hei=1152",
-          "why": "coastal scenic photo, not this venue"
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/pdt-GettyImages-522935821-756816936548092:Wide-Hor?wid=2880&hei=1152",
+          "why": "tropical beach scene, not related to venue"
         },
         {
           "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-bathroom-5605-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "bathroom interior, not dining/bar space"
+          "why": "hotel bathroom, not venue"
         },
         {
-          "url": "https://www.marriott.com/content/dam/marriott-renditions/dm-static-renditions/digital-merchandising/global/en_us/hero/assets/pdt-uber-waiting4pu2-030-291313843451036-square.jpg.transform/mcom-hp-transform-738x738/image.jpg",
-          "why": "people as subjects at exterior entrance"
+          "url": "https://marriott.scene7.com/is/image/marriotts7prod/mi-photo-coming-soon:Wide-Hor?wid=1140&fit=constrain",
+          "why": "bedding close-up, not venue"
         }
       ]
     }
@@ -32976,39 +32974,11 @@
     }
   },
   "zephyr-caf-at-the-bag": {
-    "checked_at": "2026-11-09",
-    "pages": [
-      "https://zephyrcafe.ca/"
-    ],
-    "cover_problem": "review: logo sign is the primary visual element",
-    "cover": {
-      "url": "https://zephyrcafe.ca/wp-content/uploads/2021/10/Photo-2023-05-17-1-31-38-PM.jpg",
-      "page": "https://zephyrcafe.ca/",
-      "w": 1616,
-      "h": 1080
-    },
-    "gallery": [
-      {
-        "url": "https://zephyrcafe.ca/wp-content/uploads/2026/05/BAG_Winter_FB026-scaled-e1778176558654.jpg",
-        "page": "https://zephyrcafe.ca/",
-        "w": 1702,
-        "h": 1796
-      }
-    ],
-    "review": {
-      "at": "2026-11-09",
-      "key": "7870f2aef496",
-      "rejected": [
-        {
-          "url": "https://zephyrcafe.ca/wp-content/uploads/2025/01/bag-sign-zephyr-sign-2025-1024x576.jpg",
-          "why": "logo sign is the primary visual element"
-        },
-        {
-          "url": "https://zephyrcafe.ca/wp-content/uploads/2025/01/bag-sign-zephyr-sign-2025-edited-1-scaled.jpg",
-          "why": "near-duplicate of photo1, logo sign prominently featured"
-        }
-      ]
-    }
+    "checked_at": "2026-12-10",
+    "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://zephyrcafe.ca/\nCall log:\n  - navigating to \"https://zephyrcafe.ca/\", waiting until \"domcontentloaded\"\n",
+    "pages": [],
+    "cover": null,
+    "gallery": []
   },
   "zoomak-korean-tavern": {
     "checked_at": "2026-11-24",
