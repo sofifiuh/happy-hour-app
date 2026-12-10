@@ -36791,42 +36791,6 @@
     "found_via": "rooftop patio Edgemont North Vancouver",
     "found_at": "2026-12-05"
   },
-  "ChIJ_xG44OR2cVMRGx0KWPcrDFE": {
-    "id": "the-winkin-owl-pub-kitchen",
-    "name": "The Winkin' Owl Pub & Kitchen",
-    "website": "http://www.thewinkinowl.com/",
-    "formatted_address": "13750 Bow Bottom Trail SE, Calgary, AB",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 50.928805800000006,
-        "lng": -114.03043679999999
-      }
-    },
-    "formatted_phone_number": "(403) 764-4668",
-    "places": {
-      "place_id": "ChIJ_xG44OR2cVMRGx0KWPcrDFE",
-      "rating": 4,
-      "user_ratings_total": 1222,
-      "price_level": 1,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "The Winkin' Owl Pub & Kitchen",
-      "synced_at": "2026-12-06"
-    },
-    "place_id": "ChIJ_xG44OR2cVMRGx0KWPcrDFE",
-    "city": "Calgary",
-    "is_bar": true,
-    "found_via": "pub South Calgary AB",
-    "found_at": "2026-12-06"
-  },
   "ChIJqUKQs9VzhlQRpGgBKk3IxhA": {
     "id": "donnellan-s-irish-pub",
     "name": "Donnellan's Irish Pub",
@@ -40498,5 +40462,185 @@
     "is_bar": true,
     "found_via": "brewery taproom Walnut Grove Langley BC",
     "found_at": "2026-12-09"
+  },
+  "ChIJZVTJmVFxhlQRXen3iMjGHt4": {
+    "id": "beva-brewing-blending",
+    "name": "Beva Brewing & Blending",
+    "website": "http://bevabrewing.ca/",
+    "formatted_address": "1405 Pemberton Ave, North Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.321296,
+        "lng": -123.1080399
+      }
+    },
+    "formatted_phone_number": null,
+    "places": {
+      "place_id": "ChIJZVTJmVFxhlQRXen3iMjGHt4",
+      "rating": 4.8,
+      "user_ratings_total": 185,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Beva Brewing & Blending",
+      "synced_at": "2026-12-10"
+    },
+    "place_id": "ChIJZVTJmVFxhlQRXen3iMjGHt4",
+    "city": "North Vancouver",
+    "is_bar": true,
+    "found_via": "brewery taproom Edgemont North Vancouver",
+    "found_at": "2026-12-10"
+  },
+  "ChIJ73lUQ1JwhlQRklBeXyfwvv4": {
+    "id": "beere-brewing-company",
+    "name": "Beere Brewing Company",
+    "website": "https://www.beerebrewing.com/",
+    "formatted_address": "312 Esplanade E, North Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.3083825,
+        "lng": -123.0726913
+      }
+    },
+    "formatted_phone_number": "(604) 983-2163",
+    "places": {
+      "place_id": "ChIJ73lUQ1JwhlQRklBeXyfwvv4",
+      "rating": 4.7,
+      "user_ratings_total": 472,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Beere Brewing Company",
+      "synced_at": "2026-12-10"
+    },
+    "place_id": "ChIJ73lUQ1JwhlQRklBeXyfwvv4",
+    "city": "North Vancouver",
+    "is_bar": true,
+    "found_via": "brewery taproom Edgemont North Vancouver",
+    "found_at": "2026-12-10"
+  },
+  "ChIJq0UFMiJxhlQRLTtN0CDi0rc": {
+    "id": "bridge-brewing-counterflow-pizza-pemberton-ave",
+    "name": "Bridge Brewing & Counterflow Pizza- Pemberton Ave",
+    "website": "https://www.bridgebrewing.com/",
+    "formatted_address": "1123 15th St W, North Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.3218335,
+        "lng": -123.10557569999999
+      }
+    },
+    "formatted_phone_number": "(604) 973-0606",
+    "places": {
+      "place_id": "ChIJq0UFMiJxhlQRLTtN0CDi0rc",
+      "rating": 4.8,
+      "user_ratings_total": 70,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Bridge Brewing & Counterflow Pizza- Pemberton Ave",
+      "synced_at": "2026-12-10"
+    },
+    "place_id": "ChIJq0UFMiJxhlQRLTtN0CDi0rc",
+    "city": "North Vancouver",
+    "is_bar": true,
+    "found_via": "brewery taproom Edgemont North Vancouver",
+    "found_at": "2026-12-10"
+  },
+  "ChIJcw_PCjBxhlQRTr6AjkzvAOA": {
+    "id": "shaketown-brewing",
+    "name": "Shaketown Brewing",
+    "website": "https://shaketownbrewing.com/",
+    "formatted_address": "288 Esplanade E #105, North Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.3087425,
+        "lng": -123.0735321
+      }
+    },
+    "formatted_phone_number": "(604) 969-1933",
+    "places": {
+      "place_id": "ChIJcw_PCjBxhlQRTr6AjkzvAOA",
+      "rating": 4.7,
+      "user_ratings_total": 167,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Shaketown Brewing",
+      "synced_at": "2026-12-10"
+    },
+    "place_id": "ChIJcw_PCjBxhlQRTr6AjkzvAOA",
+    "city": "North Vancouver",
+    "is_bar": true,
+    "found_via": "brewery taproom Edgemont North Vancouver",
+    "found_at": "2026-12-10"
+  },
+  "ChIJ67olRJtwhlQR_VR0S96yej4": {
+    "id": "bridge-brewing-company-charlotte",
+    "name": "Bridge Brewing Company- Charlotte",
+    "website": "http://www.bridgebrewing.com/",
+    "formatted_address": "1448 Charlotte Rd, North Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.310080299999996,
+        "lng": -123.03386189999999
+      }
+    },
+    "formatted_phone_number": "(604) 770-2739",
+    "places": {
+      "place_id": "ChIJ67olRJtwhlQR_VR0S96yej4",
+      "rating": 4.6,
+      "user_ratings_total": 512,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Bridge Brewing Company- Charlotte",
+      "synced_at": "2026-12-10"
+    },
+    "place_id": "ChIJ67olRJtwhlQR_VR0S96yej4",
+    "city": "North Vancouver",
+    "is_bar": true,
+    "found_via": "brewery taproom Edgemont North Vancouver",
+    "found_at": "2026-12-10"
   }
 }

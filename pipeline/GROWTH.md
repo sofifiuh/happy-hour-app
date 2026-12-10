@@ -64,3 +64,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-07 | 711 → 712 | 1 | 0 | Legends Bistro |
 | 2026-12-08 | 712 → 713 | 1 | 0 | The Garden Strathcona |
 | 2026-12-09 | 713 → 713 | 0 | 0 | — |
+| 2026-12-10 | 713 → 713 | 0 | 0 | — |
