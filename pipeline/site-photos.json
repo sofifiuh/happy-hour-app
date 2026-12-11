@@ -8312,53 +8312,18 @@
       "https://eveloungeyyc.com/about-us/",
       "https://eveloungeyyc.com/gallery/"
     ],
-    "cover_problem": null,
-    "cover": null,
-    "gallery": [
-      {
-        "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4651-scaled.jpg",
-        "page": "https://eveloungeyyc.com/reservation/",
-        "w": 1600,
-        "h": 1200
-      }
-    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4651-scaled.jpg",
+      "page": "https://eveloungeyyc.com/reservation/",
+      "w": 1600,
+      "h": 1200
+    },
+    "gallery": [],
     "review": {
-      "at": "2026-12-10",
-      "key": "93fd7765ed4f",
-      "rejected": [
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4647-scaled.jpg",
-          "why": "near-duplicate of photo1"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/12/IMG_7949-2048x1496.jpg",
-          "why": "group photo posing"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104218-2048x1365.jpeg",
-          "why": "group photo posing"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104215-2048x1365.jpeg",
-          "why": "people posing"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104214-2048x1365.jpeg",
-          "why": "people posing"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104217-2048x1365.jpeg",
-          "why": "crowd event photo"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_2024071315104220-2048x1365.jpg",
-          "why": "couple posing"
-        },
-        {
-          "url": "https://eveloungeyyc.com/wp-content/uploads/2024/07/IMG_202407131510420-2048x1365.jpg",
-          "why": "crowd event photo"
-        }
-      ]
+      "at": "2026-12-11",
+      "key": "3e589eb08731",
+      "rejected": []
     }
   },
   "famoso-italian-pizzeria-westhills": {
@@ -13972,9 +13937,19 @@
       "https://luavkb.com/",
       "https://luavkb.com/visit"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo/wordmark",
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "review": {
+      "at": "2026-12-11",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://luavkb.com/assets/favicon/og-image.png",
+          "why": "logo/wordmark"
+        }
+      ]
+    }
   },
   "l-abattoir": {
     "checked_at": "2026-11-24",
@@ -14763,39 +14738,23 @@
     "cover": null,
     "gallery": [
       {
-        "url": "https://static.wixstatic.com/media/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg/v1/fill/w_1600,h_1184,al_c/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg",
-        "page": "https://www.lilchefbistro.ca/",
-        "w": 1600,
-        "h": 1184
-      },
-      {
         "url": "https://static.wixstatic.com/media/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp/v1/fill/w_1440,h_684,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f24bc5_c0e4aca05bf344a288ca304803db0ff6~mv2.webp",
         "page": "https://www.lilchefbistro.ca/",
         "w": 1440,
         "h": 684
-      },
-      {
-        "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
-        "page": "https://www.lilchefbistro.ca/",
-        "w": 486,
-        "h": 608
       }
     ],
     "review": {
-      "at": "2026-12-10",
-      "key": "bce275c89d59",
+      "at": "2026-12-11",
+      "key": "3c0dc5da7899",
       "rejected": [
         {
-          "url": "https://static.wixstatic.com/media/f24bc5_5b63cc1a959d4877b6d4ef5dc86e9044~mv2.jpg/v1/fill/w_571,h_422,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_3325.jpg",
-          "why": "coffee bags with price labels, mostly text"
+          "url": "https://static.wixstatic.com/media/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg/v1/fill/w_1600,h_1184,al_c/f24bc5_12b3e5ea0e554469a105a948023a1d5f~mv2.jpg",
+          "why": "near-duplicate of photo1 - identical dish and composition"
         },
         {
-          "url": "https://static.wixstatic.com/media/f24bc5_7d4d900a998940c7a7efdf096dd526ea~mv2.webp/v1/fill/w_486,h_608,fp_0.59_0.18,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-72.webp",
-          "why": "person as subject, staff cooking demonstration"
-        },
-        {
-          "url": "https://static.wixstatic.com/media/f24bc5_c57b6f246dd544a6a675af66ba43edd6~mv2.jpg/v1/fill/w_486,h_608,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Happy-hour-1.jpg",
-          "why": "near-duplicate of photo1"
+          "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
+          "why": "near-duplicate of photo1 (same eggs dish), and person's arm visible in frame"
         }
       ]
     }
@@ -18739,6 +18698,64 @@
         {
           "url": "https://static.spotapps.co/assets/admin/hybrid_approach/holiday_party/website_casual.jpg",
           "why": "promotional flyer - mostly text"
+        }
+      ]
+    }
+  },
+  "no-1-beef-noodle": {
+    "checked_at": "2026-12-11",
+    "pages": [
+      "https://jynoodle.com/",
+      "https://jynoodle.com/our-menu/",
+      "https://jynoodle.com/about-us/",
+      "https://jynoodle.com/more-than-a-meal%ef%bd%9c%f0%9f%9a%98your-parking-guide-awaits/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://jynoodle.com/wp-content/uploads/2024/04/Image_20240411121416-scaled.jpg",
+      "page": "https://jynoodle.com/",
+      "w": 2560,
+      "h": 1708
+    },
+    "gallery": [
+      {
+        "url": "https://jynoodle.com/wp-content/uploads/2020/08/%E9%A2%A8%E5%91%B3%E5%A5%B6%E8%8C%B6.jpg",
+        "page": "https://jynoodle.com/",
+        "w": 3456,
+        "h": 1896
+      }
+    ],
+    "review": {
+      "at": "2026-12-11",
+      "key": "99aba79f4f01",
+      "rejected": [
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/01/2026-%E4%BA%AC%E5%9C%92NEW-YEAR_1-scaled.jpg",
+          "why": "menu with promotional offers and prices"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/01/2025-%E7%81%AB%E9%8D%8B-%E7%A1%AC%E5%8D%A1%E7%B4%991-1_1-scaled.jpg",
+          "why": "hot pot menu"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/09/00-%E8%8F%9C%E5%96%AE%E4%BB%8B%E7%B4%B9-1-scaled.jpg",
+          "why": "menu page"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/09/01-%E8%8F%9C%E5%96%AE%E4%BB%8B%E7%B4%B9-2-scaled.jpg",
+          "why": "noodle customization menu"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/09/02-%E8%8F%9C%E5%96%AE%E4%BB%8B%E7%B4%B9-3-scaled.jpg",
+          "why": "rice dish menu"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/01/%E5%81%9C%E8%BB%8A%E4%BD%8D%E7%A4%BA%E6%84%8F%E5%9C%96-%E7%A1%AC%E5%8D%A1%E7%B4%992-1_1-1-scaled.jpg",
+          "why": "parking map graphic"
+        },
+        {
+          "url": "https://jynoodle.com/wp-content/uploads/2026/01/%E7%B6%A0%E8%B1%86%E5%86%B0-%E6%B5%B7%E5%A0%B1.jpg",
+          "why": "promotional flyer for mung bean drink"
         }
       ]
     }
@@ -32655,48 +32672,16 @@
       "https://www.marriott.com/loyalty.mi",
       "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/rooms/"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo/graphic on surface dominates; not bar/dining area",
     "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-12-10",
-      "key": "11f24dd2ea40",
+      "at": "2026-12-11",
+      "key": "da39a3ee5e6b",
       "rejected": [
         {
-          "url": "https://marriott.scene7.com/is/image/marriotts7prod/mc-ngodt-working-30421:Wide-Hor?wid=1340&fit=constrain",
-          "why": "person as subject (woman on call)"
-        },
-        {
-          "url": "https://marriott.scene7.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
-          "why": "prominent logo sign (54), appears to be hotel pool area not bar"
-        },
-        {
-          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-refuel-5611-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
-          "why": "not this venue - appears to be a coffee shop or casual restaurant"
-        },
-        {
-          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-wxyz-lobby-2748-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1336px:*",
-          "why": "near-duplicate of photo1 (same bar interior scene)"
-        },
-        {
-          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-queens-5606-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "hotel bedroom, not bar or dining area"
-        },
-        {
-          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-standard-room-2746-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "hotel bedroom, not bar or dining area"
-        },
-        {
-          "url": "https://marriott.scene7.com/is/image/marriotts7prod/pdt-GettyImages-522935821-756816936548092:Wide-Hor?wid=2880&hei=1152",
-          "why": "tropical beach scene, not related to venue"
-        },
-        {
-          "url": "https://cache.marriott.com/content/dam/marriott-renditions/YYCUL/yycul-bathroom-5605-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1140px:*",
-          "why": "hotel bathroom, not venue"
-        },
-        {
-          "url": "https://marriott.scene7.com/is/image/marriotts7prod/mi-photo-coming-soon:Wide-Hor?wid=1140&fit=constrain",
-          "why": "bedding close-up, not venue"
+          "url": "https://cache.marriott.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
+          "why": "logo/graphic on surface dominates; not bar/dining area"
         }
       ]
     }

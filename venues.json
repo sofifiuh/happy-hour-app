@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-11-28a0e1b8",
+ "data_version": "2026-12-11-1caec75c",
  "venues": [
   {
    "id": "ancora",
@@ -8740,7 +8740,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://jynoodle.com/wp-content/uploads/2020/08/%E9%A2%A8%E5%91%B3%E5%A5%B6%E8%8C%B6.jpg",
+     "credit_name": "No. 1 Beef Noodle",
+     "credit_url": "https://jynoodle.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8793,10 +8800,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/no-1-beef-noodle.jpg",
-    "credit_name": "No.1 Beef Noodle",
-    "credit_url": "https://maps.google.com/maps/contrib/112033311861707841140",
-    "source": "google_places"
+    "url": "https://jynoodle.com/wp-content/uploads/2024/04/Image_20240411121416-scaled.jpg",
+    "credit_name": "No. 1 Beef Noodle",
+    "credit_url": "https://jynoodle.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-11",
    "primary_type": null,
@@ -17791,12 +17798,6 @@
      "credit_name": "Lil Chef Bistro",
      "credit_url": "https://www.lilchefbistro.ca/",
      "source": "official_website"
-    },
-    {
-     "url": "https://static.wixstatic.com/media/f24bc5_fb1cf665465e4b5088b4d24dda3d8dc9~mv2.jpg/v1/crop/x_379,y_0,w_847,h_1058/fill/w_486,h_608,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Lil-Chef-Welcome-2.jpg",
-     "credit_name": "Lil Chef Bistro",
-     "credit_url": "https://www.lilchefbistro.ca/",
-     "source": "official_website"
     }
    ],
    "amenities": {
@@ -18684,14 +18685,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4651-scaled.jpg",
-     "credit_name": "Eve Lounge",
-     "credit_url": "https://eveloungeyyc.com/reservation/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -18784,10 +18778,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/eve-lounge.jpg",
-    "credit_name": "Prem Saini",
-    "credit_url": "https://maps.google.com/maps/contrib/116791383541699044697",
-    "source": "google_places"
+    "url": "https://eveloungeyyc.com/wp-content/uploads/2023/11/IMG_4651-scaled.jpg",
+    "credit_name": "Eve Lounge",
+    "credit_url": "https://eveloungeyyc.com/reservation/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-09",
    "primary_type": "hookah_bar",
@@ -19179,12 +19173,7 @@
     "source_url": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
     "deals": []
    },
-   "cover_image": {
-    "url": "https://cache.marriott.com/is/image/marriotts7prod/yycul-pool-wide-2744:Wide-Hor?wid=1336&fit=constrain",
-    "credit_name": "WXYZ Bar & Lounge",
-    "credit_url": "https://www.marriott.com/en-us/hotels/yycul-aloft-calgary-university/dining/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-09",
    "primary_type": "restaurant",
    "reservable": true,
@@ -21251,10 +21240,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://luavkb.com/assets/favicon/og-image.png",
-    "credit_name": "LÚA Vietnamese Kitchen + Bar",
-    "credit_url": "https://luavkb.com/",
-    "source": "official_website"
+    "url": "photos/l-a-vietnamese-kitchen-bar.jpg",
+    "credit_name": "Insu Kim",
+    "credit_url": "https://maps.google.com/maps/contrib/109241921541607761230",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-17",
    "primary_type": "vietnamese_restaurant",
