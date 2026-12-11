@@ -25,6 +25,73 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "no-1-beef-noodle",
+    "name": "No. 1 Beef Noodle",
+    "formatted_address": "4741 Willingdon Ave, Burnaby, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.242514799999995,
+        "lng": -123.0040686
+      }
+    },
+    "formatted_phone_number": "(604) 438-6648",
+    "website": "http://no1beefnoodle.com/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "start": "21:00",
+      "end": "23:00",
+      "extra_windows": [
+        {
+          "days": [
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": "23:30",
+          "label": "Weekend"
+        }
+      ],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://jynoodle.com/happy-hour-drink-9pm-close-everyday/",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-11"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "the-garden-strathcona",
     "name": "The Garden Strathcona",
     "formatted_address": "868 E Hastings St, Vancouver, BC",
@@ -3498,37 +3565,37 @@
       ],
       "verified": false,
       "verified_source": null,
-      "source_url": "https://prairiedog.bbq.beer/brewpub-calgary-chinook/menu/",
+      "source_url": "https://prairiedog.bbq.beer/brewpub-calgary-chinook/menu/drink-menu/",
       "deals": [
         {
           "name": "House Draft Pints",
           "price": "$6.50",
           "category": "drink",
-          "description": ""
+          "description": "House draft pints, dine-in only."
         },
         {
           "name": "Corn Fritters",
           "price": "$3 off",
           "category": "food",
-          "description": ""
+          "description": "Jalapeño cornbread fritters with whipped maple butter."
         },
         {
           "name": "Nachos",
           "price": "$3 off",
           "category": "food",
-          "description": ""
+          "description": "Applies to nachos on the menu."
         },
         {
           "name": "Smoked Chicken Wings",
           "price": "$3 off",
           "category": "food",
-          "description": ""
+          "description": "The Wednesday 15% off wings special takes precedence over the happy hour wing deal."
         },
         {
-          "name": "5oz House Wine Pours",
+          "name": "House Wine 5oz Pours",
           "price": "20% off",
           "category": "drink",
-          "description": ""
+          "description": "All 5oz house wine pours."
         }
       ]
     },
@@ -3538,7 +3605,7 @@
       "credit_url": "https://prairiedog.bbq.beer/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-20"
+    "last_synced_at": "2026-12-11"
   },
   {
     "place_id": null,

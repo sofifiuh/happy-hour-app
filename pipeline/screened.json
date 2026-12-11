@@ -18663,7 +18663,7 @@
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "verdict": "hours_only",
-    "checked_at": "2026-12-10"
+    "checked_at": "2026-12-11"
   },
   "ChIJdWULgytyhlQR9EUQyHopKL0": {
     "id": "davie-dosa-company",
@@ -32518,5 +32518,11 @@
     "name": "Navvy House",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-08"
+  },
+  "ChIJKcpb3qFBhFQRXBclKwDoNJE": {
+    "id": "molson-coors-fraser-valley-brewery",
+    "name": "Molson Coors Fraser Valley Brewery",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-11"
   }
 }

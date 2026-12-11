@@ -65,3 +65,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-08 | 712 → 713 | 1 | 0 | The Garden Strathcona |
 | 2026-12-09 | 713 → 713 | 0 | 0 | — |
 | 2026-12-10 | 713 → 713 | 0 | 0 | — |
+| 2026-12-11 | 713 → 714 | 1 | 0 | No. 1 Beef Noodle |

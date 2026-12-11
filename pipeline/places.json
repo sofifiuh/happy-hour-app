@@ -50139,5 +50139,22 @@
     },
     "matched_name": "The Garden Strathcona",
     "synced_at": "2026-12-08"
+  },
+  "no-1-beef-noodle": {
+    "place_id": "ChIJicy1veR2hlQR5vGSwViEVGo",
+    "rating": 4.2,
+    "user_ratings_total": 2866,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "No. 1 Beef Noodle",
+    "synced_at": "2026-11-07"
   }
 }

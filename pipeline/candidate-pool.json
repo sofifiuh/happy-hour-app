@@ -40642,5 +40642,41 @@
     "is_bar": true,
     "found_via": "brewery taproom Edgemont North Vancouver",
     "found_at": "2026-12-10"
+  },
+  "ChIJKcpb3qFBhFQRXBclKwDoNJE": {
+    "id": "molson-coors-fraser-valley-brewery",
+    "name": "Molson Coors Fraser Valley Brewery",
+    "website": "http://molsoncoors.com/",
+    "formatted_address": "45620 Kerr Ave, Chilliwack, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.1461383,
+        "lng": -121.95973279999998
+      }
+    },
+    "formatted_phone_number": null,
+    "places": {
+      "place_id": "ChIJKcpb3qFBhFQRXBclKwDoNJE",
+      "rating": 4.3,
+      "user_ratings_total": 27,
+      "price_level": null,
+      "business_status": "OPERATIONAL",
+      "amenities": {
+        "outdoor_seating": null,
+        "serves_cocktails": null,
+        "serves_beer": null,
+        "serves_wine": null,
+        "live_music": null,
+        "good_for_groups": null
+      },
+      "matched_name": "Molson Coors Fraser Valley Brewery",
+      "synced_at": "2026-12-11"
+    },
+    "place_id": "ChIJKcpb3qFBhFQRXBclKwDoNJE",
+    "city": "Chilliwack",
+    "is_bar": true,
+    "found_via": "brewery taproom Sardis Chilliwack BC",
+    "found_at": "2026-12-11"
   }
 }
