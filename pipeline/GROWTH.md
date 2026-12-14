@@ -68,3 +68,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-11 | 713 → 714 | 1 | 0 | No. 1 Beef Noodle |
 | 2026-12-12 | 714 → 714 | 0 | 0 | — |
 | 2026-12-13 | 714 → 714 | 0 | 0 | — |
+| 2026-12-14 | 714 → 714 | 0 | 0 | — |
