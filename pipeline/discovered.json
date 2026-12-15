@@ -1529,8 +1529,8 @@
         5,
         6
       ],
-      "start": "14:00",
-      "end": "17:00",
+      "start": "15:00",
+      "end": "18:00",
       "extra_windows": [
         {
           "days": [
@@ -1542,7 +1542,7 @@
           ],
           "start": "20:00",
           "end": "21:00",
-          "label": "Last hour"
+          "label": "Late night"
         },
         {
           "days": [
@@ -1551,7 +1551,7 @@
           ],
           "start": "21:00",
           "end": "22:00",
-          "label": "Last hour"
+          "label": "Late night"
         }
       ],
       "verified": false,
@@ -1559,58 +1559,64 @@
       "source_url": "https://briggsbar.ca/menu",
       "deals": [
         {
-          "name": "Crispy Potato Tictacs",
-          "price": "$11",
+          "name": "Deviled Eggs",
+          "price": "$5",
+          "category": "food",
+          "description": "4 pc"
+        },
+        {
+          "name": "Crispy Potato Tic Tacs",
+          "price": "$7",
           "category": "food",
           "description": "Asiago, garlic aioli"
         },
         {
+          "name": "Shaved Brussels Sprouts",
+          "price": "$9",
+          "category": "food",
+          "description": "Hot honey, bacon, pumpkin seeds"
+        },
+        {
           "name": "Humboldt Calamari",
-          "price": "$16",
+          "price": "$10",
           "category": "food",
           "description": "Panko crust, pickled fennel, spicy aioli"
         },
         {
-          "name": "Josper Wings",
-          "price": "$17",
+          "name": "Margherita Flatbread",
+          "price": "$12",
           "category": "food",
-          "description": "Chili ketchup, lime salt, Briggs blue cheese dip"
+          "description": "San Marzano sauce, mozza, asiago, basil"
         },
         {
-          "name": "Briggseroni Flatbread",
-          "price": "$19",
+          "name": "The Briggs Burger",
+          "price": "$12",
           "category": "food",
-          "description": "Pepperoni, hot honey, mozzarella, chili flakes"
+          "description": "Single patty; add fries for $5"
         },
         {
-          "name": "Steak Frites",
-          "price": "$29",
-          "category": "food",
-          "description": "6 oz Flat Iron signature cut fire grilled, hand-cut fries, petite salad, peppercorn sauce"
+          "name": "Bottles of Wine",
+          "price": "50% off",
+          "category": "drink",
+          "description": "Half price bottles of wine"
         },
         {
-          "name": "Ahi Tuna Salad",
-          "price": "$22",
-          "category": "food",
-          "description": "Seared ahi tuna, creamy dressing, crunchy slaw, crispy chow mein"
-        },
-        {
-          "name": "Briggs Burger",
-          "price": "$20",
-          "category": "food",
-          "description": "2 smashed patties, American cheese, LTO, solid sauce"
-        },
-        {
-          "name": "Drafts & Wines",
+          "name": "Drafts",
           "price": "$7",
           "category": "drink",
-          "description": "5 oz wine pours"
+          "description": "All drafts"
+        },
+        {
+          "name": "Wine (5 oz)",
+          "price": "$7",
+          "category": "drink",
+          "description": "All 5 oz wine pours"
         },
         {
           "name": "Cocktails / Mocktails",
-          "price": "$5 OFF",
+          "price": "$10",
           "category": "drink",
-          "description": "All cocktails and mocktails"
+          "description": "2oz cocktails on the menu; zero proof included"
         }
       ]
     },
@@ -1620,7 +1626,7 @@
       "credit_url": "https://briggsbar.ca/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-12-04"
+    "last_synced_at": "2026-12-15"
   },
   {
     "place_id": null,
