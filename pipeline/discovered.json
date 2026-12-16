@@ -23951,20 +23951,209 @@
     "website": "https://blowersgrafton.com/mission-reopening/",
     "happy_hour": {
       "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
         6
       ],
-      "start": "20:00",
-      "end": "21:00",
-      "extra_windows": [],
+      "start": "14:00",
+      "end": "18:00",
+      "extra_windows": [
+        {
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "21:00",
+          "end": null,
+          "label": "Late night"
+        }
+      ],
       "verified": false,
       "verified_source": null,
-      "source_url": "https://blowersgrafton.com/menus/happy-hour",
+      "source_url": "https://blowersgrafton.com/mission/menu/hali-hour/",
       "deals": [
         {
-          "name": "Drinks",
-          "price": "50% off",
+          "name": "Potato Chips & Dip",
+          "price": "$5",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Fish Taco",
+          "price": "$5",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Brothers Fried Pepperoni (half)",
+          "price": "$7",
+          "category": "food",
+          "description": "Half order"
+        },
+        {
+          "name": "Truffle Parm Fries",
+          "price": "$7",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Fried Dill Pickle Spears",
+          "price": "$10",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Haddock Bites",
+          "price": "$10",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Shrimp & Dip",
+          "price": "$10",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Donair Egg Rolls",
+          "price": "$10",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Garlic Fingers",
+          "price": "$10",
+          "category": "food",
+          "description": "8 inch"
+        },
+        {
+          "name": "Brothers Pepperoni Pizza",
+          "price": "$10",
+          "category": "food",
+          "description": "8 inch"
+        },
+        {
+          "name": "Donair Quesadilla",
+          "price": "$14",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Donair Meatballs",
+          "price": "$14",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Truffle Mushroom Poutine",
+          "price": "$14",
+          "category": "food",
+          "description": "Hali Hour food special"
+        },
+        {
+          "name": "Grafton Street draft (14 oz)",
+          "price": "$5",
           "category": "drink",
-          "description": "1/2 price drinks during Power Hour"
+          "description": "Lager, Amber, IPA or NEPA"
+        },
+        {
+          "name": "Well Highballs",
+          "price": "$5",
+          "category": "drink",
+          "description": "1 oz"
+        },
+        {
+          "name": "Razzle Dazzle",
+          "price": "$5",
+          "category": "drink",
+          "description": "1 oz"
+        },
+        {
+          "name": "Classic Caesar",
+          "price": "$5",
+          "category": "drink",
+          "description": "1 oz"
+        },
+        {
+          "name": "House Wine",
+          "price": "$5",
+          "category": "drink",
+          "description": "6 oz, red or white"
+        },
+        {
+          "name": "Moxford Mule 0.0",
+          "price": "$5",
+          "category": "drink",
+          "description": "Non-alcoholic"
+        },
+        {
+          "name": "Grafton Street draft (20 oz)",
+          "price": "$7",
+          "category": "drink",
+          "description": "Lager, Amber, IPA or NEPA"
+        },
+        {
+          "name": "Grafton Street Ultra (20 oz)",
+          "price": "$7",
+          "category": "drink",
+          "description": "Draft"
+        },
+        {
+          "name": "Raspberry Mojito",
+          "price": "$7",
+          "category": "drink",
+          "description": "2 oz"
+        },
+        {
+          "name": "Margarita",
+          "price": "$7",
+          "category": "drink",
+          "description": "1.5 oz"
+        },
+        {
+          "name": "Fried Pickled Caesar",
+          "price": "$7",
+          "category": "drink",
+          "description": "1 oz"
+        },
+        {
+          "name": "Selaks Sauvignon Blanc",
+          "price": "$7",
+          "category": "drink",
+          "description": "6 oz"
+        },
+        {
+          "name": "Carmen Gran Reserva Cabernet",
+          "price": "$7",
+          "category": "drink",
+          "description": "6 oz"
+        },
+        {
+          "name": "Wilfred's Spritz 0.0",
+          "price": "$7",
+          "category": "drink",
+          "description": "Non-alcoholic"
+        },
+        {
+          "name": "Espresso Martini",
+          "price": "$10",
+          "category": "drink",
+          "description": "2 oz"
+        },
+        {
+          "name": "Jalapeño Passion Fruit Margarita",
+          "price": "$10",
+          "category": "drink",
+          "description": "2 oz"
         }
       ]
     },
@@ -23974,7 +24163,7 @@
       "credit_url": "https://blowersgrafton.com/mission-reopening/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-04"
+    "last_synced_at": "2026-12-16"
   },
   {
     "place_id": null,
