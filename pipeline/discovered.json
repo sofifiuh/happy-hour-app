@@ -12038,13 +12038,104 @@
         5,
         6
       ],
-      "start": "17:00",
-      "end": "18:00",
+      "start": "15:00",
+      "end": "17:00",
       "extra_windows": [],
       "verified": false,
       "verified_source": null,
-      "source_url": "http://www.88mekong.com/",
-      "deals": []
+      "source_url": "https://88mekong.com/s/Dec-18-Apres-Menu-Website-pdf.pdf",
+      "deals": [
+        {
+          "name": "West Coast oysters",
+          "price": "$2.25/pc",
+          "category": "food",
+          "description": "Effingham Inlet, Beachcombers"
+        },
+        {
+          "name": "East Coast oysters",
+          "price": "$3.25/pc",
+          "category": "food",
+          "description": "Malpeque Bay, Atlantic Gems"
+        },
+        {
+          "name": "Roti with curry",
+          "price": "$10",
+          "category": "food",
+          "description": "Savoury Thai pancake with daily changing curry"
+        },
+        {
+          "name": "Popcorn mushrooms",
+          "price": "$15",
+          "category": "food",
+          "description": "Sweet Thai chili sauce"
+        },
+        {
+          "name": "Mekong chicken wings",
+          "price": "$20",
+          "category": "food",
+          "description": "Signature wings with a house blend of six spices mimicking tom yum soup"
+        },
+        {
+          "name": "Pork skewer",
+          "price": "$15",
+          "category": "food",
+          "description": "Grilled fermented pork, pickled ginger; 3 pc"
+        },
+        {
+          "name": "The Sando",
+          "price": "$18",
+          "category": "food",
+          "description": "Turmeric chicken, brioche bun, sriracha mayo, pickled ginger"
+        },
+        {
+          "name": "Khao Soi",
+          "price": "$32",
+          "category": "food",
+          "description": "Slow-braised beef shin, egg noodles, pickled mustard greens"
+        },
+        {
+          "name": "Pad Thai",
+          "price": "$26",
+          "category": "food",
+          "description": "Tofu, rice noodles, peanuts, bean sprouts, fish sauce, tamarind"
+        },
+        {
+          "name": "Glass of wine",
+          "price": "$10",
+          "category": "drink",
+          "description": "5 oz. pour"
+        },
+        {
+          "name": "Cocktail",
+          "price": "$12",
+          "category": "drink",
+          "description": "Daily creation"
+        },
+        {
+          "name": "Sake",
+          "price": "$15",
+          "category": "drink",
+          "description": "Jar"
+        },
+        {
+          "name": "Champagne",
+          "price": "$28",
+          "category": "drink",
+          "description": "Served with a straw"
+        },
+        {
+          "name": "Margarita",
+          "price": "$14",
+          "category": "drink",
+          "description": "Tequila, Cointreau, 100% lime juice"
+        },
+        {
+          "name": "Bottle of beer",
+          "price": "$5",
+          "category": "drink",
+          "description": "Singha"
+        }
+      ]
     },
     "cover_image": {
       "url": "http://static1.squarespace.com/static/66a92a06c42cdf323a15b844/t/66c37b2adb3ce7338a12a643/1724087083069/SOCIAL+SHARING+SQUARESPACE+%2816%29.png?format=1500w",
@@ -12052,7 +12143,7 @@
       "credit_url": "http://www.88mekong.com/",
       "source": "official_website"
     },
-    "last_synced_at": "2026-11-07"
+    "last_synced_at": "2026-12-19"
   },
   {
     "place_id": null,
@@ -70130,29 +70221,23 @@
     "happy_hour": {
       "days": [
         0,
+        1,
+        2,
+        3,
+        4,
         5,
         6
       ],
-      "start": "12:00",
+      "start": "15:00",
       "end": "17:00",
       "extra_windows": [
-        {
-          "days": [
-            2,
-            3,
-            4
-          ],
-          "start": "15:00",
-          "end": "17:00",
-          "label": "Tue-Thu (after opening)"
-        },
         {
           "days": [
             1
           ],
           "start": "12:00",
           "end": "21:00",
-          "label": "Monday open to close"
+          "label": "Monday all day (open to close)"
         }
       ],
       "verified": false,
@@ -70163,13 +70248,13 @@
           "name": "Lager",
           "price": "$6",
           "category": "drink",
-          "description": "Happy hour lager"
+          "description": "Draft lager (16 oz pour on tap)"
         },
         {
           "name": "Pineapple daiquiri",
           "price": "$8",
           "category": "drink",
-          "description": "Cocktail"
+          "description": "Happy hour price on pineapple daiquiri"
         },
         {
           "name": "Aperol spritz",
@@ -70179,7 +70264,7 @@
         },
         {
           "name": "House wine",
-          "price": "$8/12",
+          "price": "$8/$12",
           "category": "drink",
           "description": "5oz/8oz pour"
         },
@@ -70235,7 +70320,7 @@
           "name": "Alla vodka",
           "price": "$16",
           "category": "food",
-          "description": "Pasta"
+          "description": "Pasta with vodka sauce"
         },
         {
           "name": "Margherita",
@@ -70258,7 +70343,7 @@
       ]
     },
     "cover_image": null,
-    "last_synced_at": "2026-11-30"
+    "last_synced_at": "2026-12-19"
   },
   {
     "place_id": null,
