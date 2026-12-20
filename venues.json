@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-20-a9939518",
+ "data_version": "2026-12-20-658085e9",
  "venues": [
   {
    "id": "ancora",
@@ -8740,7 +8740,26 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://patiotime.loftocean.com/demo2/wp-content/uploads/sites/2/2022/04/img-58.jpg",
+     "credit_name": "Social House Beachside",
+     "credit_url": "https://socialhouse.bar/about/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Bar4-e1792865902264.png",
+     "credit_name": "Social House Beachside",
+     "credit_url": "https://socialhouse.bar/about/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Social-House-View1.png",
+     "credit_name": "Social House Beachside",
+     "credit_url": "https://socialhouse.bar/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -8785,10 +8804,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "photos/social-house-beachside.jpg",
-    "credit_name": "Hpk",
-    "credit_url": "https://maps.google.com/maps/contrib/110605155926499270161",
-    "source": "google_places"
+    "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Catering.png",
+    "credit_name": "Social House Beachside",
+    "credit_url": "https://socialhouse.bar/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-12-20",
    "primary_type": null,
@@ -15381,10 +15400,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/red-lobster.jpg",
-    "credit_name": "Sandeep Singh Goraya",
-    "credit_url": "https://maps.google.com/maps/contrib/117534506850508434501",
-    "source": "google_places"
+    "url": "https://www.redlobster.ca/ecomm/images/togo-logo.png",
+    "credit_name": "Red Lobster",
+    "credit_url": "https://www.redlobster.ca/seafood-restaurants/locations/ab/calgary/100-6100-macleod-trail-sw",
+    "source": "official_website"
    },
    "last_synced_at": "2026-11-20",
    "primary_type": "seafood_restaurant",
@@ -15511,14 +15530,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034203-O9OTBA8L05KMRL2O6GJV/MadeWithLove.png",
-     "credit_name": "Blue Star Diner",
-     "credit_url": "https://www.bluestardiner.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -15625,9 +15637,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1591807097789-K3IGXDOLN03TMAL87RCR/image-asset.jpeg",
+    "url": "http://static1.squarespace.com/static/5d02c963f41c850001672cca/t/5d07ee2262a30e0001609ebd/1560800804119/BlueStar_Logo_light.png?format=1500w",
     "credit_name": "Blue Star Diner",
-    "credit_url": "https://www.bluestardiner.ca/about-us",
+    "credit_url": "http://bluestardiner.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-20",

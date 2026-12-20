@@ -3356,54 +3356,50 @@
     }
   },
   "blue-star-diner": {
-    "checked_at": "2026-11-20",
+    "checked_at": "2026-12-20",
     "pages": [
       "https://www.bluestardiner.ca/",
       "https://www.bluestardiner.ca/about-us",
       "https://www.bluestardiner.ca/our-suppliers"
     ],
-    "cover_problem": "transparent graphic",
-    "cover": {
-      "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1591807097789-K3IGXDOLN03TMAL87RCR/image-asset.jpeg",
-      "page": "https://www.bluestardiner.ca/about-us",
-      "w": 640,
-      "h": 426
-    },
-    "gallery": [
-      {
-        "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034203-O9OTBA8L05KMRL2O6GJV/MadeWithLove.png",
-        "page": "https://www.bluestardiner.ca/",
-        "w": 1621,
-        "h": 834
-      }
-    ],
+    "cover_problem": null,
+    "cover": null,
+    "gallery": [],
     "review": {
-      "at": "2026-11-20",
-      "key": "29ce7f379d36",
+      "at": "2026-12-20",
+      "key": "4634848588be",
       "rejected": [
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880522904-48489125AN3FJXM8V3UK/AllSpecials.jpg",
-          "why": "promotional graphic, mostly text"
+          "why": "menu/specials graphic, mostly text"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880537678-24KP8SJ6VWGFY5BO4BWD/HappyHour.jpg",
-          "why": "promotional graphic, mostly text"
+          "why": "happy hour pricing menu, mostly text"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880564515-THZEHQAM7CTW5EP1KLG0/Wednesdays.jpg",
-          "why": "promotional special graphic with overlay text"
+          "why": "promotional overlay with text"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034372-S4O706SVXJ3AGQEF14LQ/Thursdays.png",
-          "why": "promotional special graphic with overlay text"
+          "why": "promotional overlay with text"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807084340-ARDORRTW99J5RPSPGSPS/Tuesday.png",
-          "why": "promotional special graphic with overlay text"
+          "why": "promotional overlay with text"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034203-O9OTBA8L05KMRL2O6GJV/MadeWithLove.png",
+          "why": "promotional graphic with branding text overlay"
         },
         {
           "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807042097-6QGSZ8RBUPDG3CATY8JS/Breakfast.png",
-          "why": "promotional special graphic with overlay text"
+          "why": "promotional overlay with text"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1591807097789-K3IGXDOLN03TMAL87RCR/image-asset.jpeg",
+          "why": "near-duplicate of photo1"
         }
       ]
     }
@@ -20512,16 +20508,14 @@
     }
   },
   "pho-mr-q-vietnamese-restaurant": {
-    "checked_at": "2026-11-20",
-    "pages": [
-      "https://phomrq.com/.well-known/sgcaptcha/?r=%2F%3Futm_source%3DGoogle%26utm_medium%3DGMB&y=ipr:3.41.210.69:1795207382.269"
-    ],
-    "cover_problem": null,
+    "checked_at": "2026-12-20",
+    "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://phomrq.com/?utm_source=Google&utm_medium=GMB\nCall log:\n  - navigating to \"https://phomrq.com/?utm_source=Goo",
+    "pages": [],
     "cover": null,
     "gallery": []
   },
   "pho-time-authentic-vietnamese-cuisine": {
-    "checked_at": "2026-11-20",
+    "checked_at": "2026-12-20",
     "pages": [
       "https://photime.ca/",
       "https://photime.ca/gallery/"
@@ -20535,7 +20529,7 @@
     },
     "gallery": [],
     "review": {
-      "at": "2026-11-20",
+      "at": "2026-12-20",
       "key": "123dc785635c",
       "rejected": []
     }
@@ -22085,23 +22079,13 @@
     }
   },
   "red-lobster": {
-    "checked_at": "2026-11-20",
+    "checked_at": "2026-12-20",
     "pages": [
-      "http://validate.perfdrive.com/?ssa=e1ae3dc5-7cee-4ee1-835b-dd8f81ca9fdc&ssb=18513248052&ssc=https%3A%2F%2Fwww.redlobster.ca%2Fseafood-restaurants%2Flocations%2Fab%2Fcalgary%2F100-6100-macleod-trail-sw%2F&ssi=ba12a3ed-baf2-4b34-8419-8ced940a1e9a&ssk=support@shieldsquare.com&ssm=76557652792428830134010177961300&ssn=6ea8345007fc567c3c620c4496fb75512ea16f964504-940c-4aa8-968715&sso=39bea11d-912b5bc1adb9f3b1264580d137b2bef9252792e55b36da87&ssp=56251190291795235280179528261683444&ssq=55822130737869530463807378972551286493539&ssr=My40MS4yMTAuNjk=&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2Zjk2NDUwNC05NDBjLTRhYTgtOTExZC05MTJiNWJjMWFkYjkxLTE3OTUyMDczNzg1ODkyNjQtMDA1N2E2MWI4MzQxM2JmZmYzMjEzIiwicmQiOiJyZWRsb2JzdGVyLmNhIiwidXpteCI6IjdmYzAwMGU5ZWM2MWVlLWYwMmYtNGJkNS1iNWE0LTFlMjkwOTRlNjEyNjEtMTc5NTIwNzM3ODU4OTI2NC0wMGU5YjE1ZTQwMmZmYzY4ZDhiMTMifQ=="
+      "http://validate.perfdrive.com/?ssa=327dae0a-b9e3-447a-970f-d0a4f87c717e&ssb=90604279115&ssc=https%3A%2F%2Fwww.redlobster.ca%2Fseafood-restaurants%2Flocations%2Fab%2Fcalgary%2F100-6100-macleod-trail-sw%2F&ssi=ccfc38b2-baf2-446e-8fb8-fa391ff01d26&ssk=support@shieldsquare.com&ssm=07974575896542010133535165933898&ssn=ddfdcc587ceb696c784b796f5f4632732f952d89b77f-5e38-4e9f-b8ece3&sso=299c439b-adc81c30d7a6d451ebe4de692a46f9cf42023afe568f55ce&ssp=67719786801797793700179774954737129&ssq=12277918777248309843587770305300491585153&ssr=NC4yMjcuMTcwLjEyOA==&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjk0ZDU2NzItNWU2NC00MTE4LWJkYzktYmE2OWZjNDMyNjQ4MS0xNzk3Nzg3NzcxMDA3MTEyMy0wMTIyZDFiNjBjYzNlNDRlMWFhMTMiLCJfX3V6bWYiOiI3ZjkwMDAyZDg5Yjc3Zi01ZTM4LTRlOWYtYjM5Yi1hZGM4MWMzMGQ3YTYxLTE3OTc3ODc3NzEwMDcxMTI0LTAwNjBmMjhlMDJmMWQxNDM5ZDcxMyIsInJkIjoicmVkbG9ic3Rlci5jYSJ9"
     ],
-    "cover_problem": "review: logo",
+    "cover_problem": null,
     "cover": null,
-    "gallery": [],
-    "review": {
-      "at": "2026-11-20",
-      "key": "da39a3ee5e6b",
-      "rejected": [
-        {
-          "url": "https://www.redlobster.ca/ecomm/images/togo-logo.png",
-          "why": "logo"
-        }
-      ]
-    }
+    "gallery": []
   },
   "red-robin-gourmet-burgers-and-brews": {
     "checked_at": "2026-10-24",
@@ -24495,6 +24479,58 @@
         {
           "url": "https://persesocialcorner.com/wp-content/uploads/2026/07/4.jpg",
           "why": "close-up of hanging floral chandelier decoration only"
+        }
+      ]
+    }
+  },
+  "social-house-beachside": {
+    "checked_at": "2026-12-20",
+    "pages": [
+      "https://socialhouse.bar/",
+      "https://socialhouse.bar/about/"
+    ],
+    "cover_problem": "review: a better photo",
+    "cover": {
+      "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Catering.png",
+      "page": "https://socialhouse.bar/",
+      "w": 1536,
+      "h": 1024
+    },
+    "gallery": [
+      {
+        "url": "https://patiotime.loftocean.com/demo2/wp-content/uploads/sites/2/2022/04/img-58.jpg",
+        "page": "https://socialhouse.bar/about/",
+        "w": 2500,
+        "h": 1667
+      },
+      {
+        "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Bar4-e1792865902264.png",
+        "page": "https://socialhouse.bar/about/",
+        "w": 941,
+        "h": 1148
+      },
+      {
+        "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Social-House-View1.png",
+        "page": "https://socialhouse.bar/",
+        "w": 1482,
+        "h": 1061
+      }
+    ],
+    "review": {
+      "at": "2026-12-20",
+      "key": "6eea8b88eef9",
+      "rejected": [
+        {
+          "url": "https://socialhouse.bar/wp-content/uploads/2026/10/samosa-1.png",
+          "why": "logo is the primary subject of the image"
+        },
+        {
+          "url": "https://socialhouse.bar/wp-content/uploads/2026/10/Ocean-e1792971861821.png",
+          "why": "logo watermark/graphic overlay on the food"
+        },
+        {
+          "url": "https://patiotime.loftocean.com/demo2/wp-content/uploads/sites/2/2022/04/img-15.jpg",
+          "why": "styled stock-looking cocktail photo with props, not clearly from this venue"
         }
       ]
     }
