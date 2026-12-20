@@ -25,6 +25,65 @@
       "transit": null
     },
     "data_source": "discovery",
+    "id": "social-house-beachside",
+    "name": "Social House Beachside",
+    "formatted_address": "1162 Denman St, Vancouver, BC",
+    "address_components": null,
+    "geometry": {
+      "location": {
+        "lat": 49.2876068,
+        "lng": -123.14096090000001
+      }
+    },
+    "formatted_phone_number": "(604) 751-0314",
+    "website": "https://socialhouse.bar/",
+    "happy_hour": {
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "14:00",
+      "end": "17:00",
+      "extra_windows": [],
+      "verified": false,
+      "verified_source": null,
+      "source_url": "https://socialhouse.bar/",
+      "deals": []
+    },
+    "cover_image": null,
+    "last_synced_at": "2026-12-20"
+  },
+  {
+    "place_id": null,
+    "international_phone_number": null,
+    "types": [
+      "restaurant",
+      "bar",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "price_level": null,
+    "rating": null,
+    "user_ratings_total": null,
+    "opening_hours": {
+      "weekday_text": []
+    },
+    "photos": [],
+    "amenities": {
+      "outdoor_seating": null,
+      "gluten_free_options": null,
+      "wheelchair_accessible_entrance": null,
+      "parking": null,
+      "transit": null
+    },
+    "data_source": "discovery",
     "id": "no-1-beef-noodle",
     "name": "No. 1 Beef Noodle",
     "formatted_address": "4741 Willingdon Ave, Burnaby, BC",
@@ -3143,13 +3202,14 @@
       "days": [
         0,
         1,
+        2,
         3,
         4,
         5,
         6
       ],
-      "start": "17:00",
-      "end": "18:00",
+      "start": "16:00",
+      "end": "17:00",
       "extra_windows": [],
       "verified": false,
       "verified_source": null,
@@ -3157,44 +3217,44 @@
       "deals": [
         {
           "name": "East Coast Oysters",
-          "price": "$3ea",
+          "price": "$3 ea",
           "category": "food",
-          "description": "50% off"
+          "description": "50% off oysters during happy hour"
         },
         {
           "name": "West Coast Oysters",
-          "price": "$2.50ea",
+          "price": "$2.50 ea",
           "category": "food",
-          "description": "50% off"
+          "description": "50% off oysters during happy hour"
         },
         {
-          "name": "Crémant de Bourgogne",
-          "price": "$7",
+          "name": "Bailly Lapierre Crémant de Bourgogne",
+          "price": "$7 glass / $35 bottle",
           "category": "drink",
-          "description": "Bailly Lapierre glass, 50% off"
+          "description": "Sparkling wine, 50% off"
         },
         {
-          "name": "Champagne",
-          "price": "$19",
+          "name": "Louis Roederer Champagne",
+          "price": "$19 glass / $90 bottle",
           "category": "drink",
-          "description": "Louis Roederer glass, 50% off"
+          "description": "Champagne, 50% off"
         },
         {
-          "name": "Two Sip Martini",
+          "name": "Two Sip Martinis",
           "price": "$5",
           "category": "drink",
-          "description": "Gin or vodka with house vermouth"
+          "description": "1oz gin or vodka martini with house dry vermouth blend, lemon oil or olive infused oil"
         },
         {
-          "name": "L'Apéritif",
+          "name": "L'Apéritif (non-alcoholic)",
           "price": "$9",
           "category": "drink",
-          "description": "Alcohol-free PLACEBO"
+          "description": "Placebo: Giffard grapefruit alcohol-free, Glimmer blanc de blanc, soda, orange"
         }
       ]
     },
     "cover_image": null,
-    "last_synced_at": "2026-12-02"
+    "last_synced_at": "2026-12-20"
   },
   {
     "place_id": null,

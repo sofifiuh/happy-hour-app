@@ -32524,5 +32524,41 @@
     "name": "Molson Coors Fraser Valley Brewery",
     "verdict": "no_happy_hour",
     "checked_at": "2026-12-11"
+  },
+  "ChIJYczMx-FzhlQRs31Ol0csSVQ": {
+    "id": "fable-diner",
+    "name": "Fable Diner",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-20"
+  },
+  "ChIJpyvDw_FncVMRFZxaWnVLYLY": {
+    "id": "monsoon-izakaya-japanese-restaurant-country-hills-location",
+    "name": "Monsoon Izakaya Japanese Restaurant (Country Hills Location)",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-20"
+  },
+  "ChIJh4i5u4VzhlQR6ktPRI8yMNI": {
+    "id": "social-house-beachside",
+    "name": "Social House Beachside",
+    "verdict": "hours_only",
+    "checked_at": "2026-12-20"
+  },
+  "ChIJ0e8lwmFxhlQRBjcIrg-6Jvs": {
+    "id": "pho-quynh-express",
+    "name": "Pho Quynh Express",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-20"
+  },
+  "ChIJzcPoNhOZcVMRbeOBx-daxpA": {
+    "id": "rose-of-sharon",
+    "name": "Rose of Sharon",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-20"
+  },
+  "ChIJU6RdNiN3cVMRSuAZwoqoVvM": {
+    "id": "zenshi-handcrafted-sushi-2",
+    "name": "ZENSHI Handcrafted Sushi",
+    "verdict": "no_happy_hour",
+    "checked_at": "2026-12-20"
   }
 }

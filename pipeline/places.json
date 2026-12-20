@@ -50156,5 +50156,22 @@
     },
     "matched_name": "No. 1 Beef Noodle",
     "synced_at": "2026-11-07"
+  },
+  "social-house-beachside": {
+    "place_id": "ChIJh4i5u4VzhlQR6ktPRI8yMNI",
+    "rating": 4.9,
+    "user_ratings_total": 16,
+    "price_level": 2,
+    "business_status": "OPERATIONAL",
+    "amenities": {
+      "outdoor_seating": null,
+      "serves_cocktails": null,
+      "serves_beer": null,
+      "serves_wine": null,
+      "live_music": null,
+      "good_for_groups": null
+    },
+    "matched_name": "Social House Beachside",
+    "synced_at": "2026-12-20"
   }
 }
