@@ -3362,44 +3362,16 @@
       "https://www.bluestardiner.ca/about-us",
       "https://www.bluestardiner.ca/our-suppliers"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo/wordmark",
     "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-12-20",
-      "key": "4634848588be",
+      "at": "2026-12-21",
+      "key": "da39a3ee5e6b",
       "rejected": [
         {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880522904-48489125AN3FJXM8V3UK/AllSpecials.jpg",
-          "why": "menu/specials graphic, mostly text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880537678-24KP8SJ6VWGFY5BO4BWD/HappyHour.jpg",
-          "why": "happy hour pricing menu, mostly text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1782880564515-THZEHQAM7CTW5EP1KLG0/Wednesdays.jpg",
-          "why": "promotional overlay with text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034372-S4O706SVXJ3AGQEF14LQ/Thursdays.png",
-          "why": "promotional overlay with text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807084340-ARDORRTW99J5RPSPGSPS/Tuesday.png",
-          "why": "promotional overlay with text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807034203-O9OTBA8L05KMRL2O6GJV/MadeWithLove.png",
-          "why": "promotional graphic with branding text overlay"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1719807042097-6QGSZ8RBUPDG3CATY8JS/Breakfast.png",
-          "why": "promotional overlay with text"
-        },
-        {
-          "url": "https://images.squarespace-cdn.com/content/v1/5d02c963f41c850001672cca/1591807097789-K3IGXDOLN03TMAL87RCR/image-asset.jpeg",
-          "why": "near-duplicate of photo1"
+          "url": "http://static1.squarespace.com/static/5d02c963f41c850001672cca/t/5d07ee2262a30e0001609ebd/1560800804119/BlueStar_Logo_light.png?format=1500w",
+          "why": "logo/wordmark"
         }
       ]
     }
@@ -22083,9 +22055,19 @@
     "pages": [
       "http://validate.perfdrive.com/?ssa=327dae0a-b9e3-447a-970f-d0a4f87c717e&ssb=90604279115&ssc=https%3A%2F%2Fwww.redlobster.ca%2Fseafood-restaurants%2Flocations%2Fab%2Fcalgary%2F100-6100-macleod-trail-sw%2F&ssi=ccfc38b2-baf2-446e-8fb8-fa391ff01d26&ssk=support@shieldsquare.com&ssm=07974575896542010133535165933898&ssn=ddfdcc587ceb696c784b796f5f4632732f952d89b77f-5e38-4e9f-b8ece3&sso=299c439b-adc81c30d7a6d451ebe4de692a46f9cf42023afe568f55ce&ssp=67719786801797793700179774954737129&ssq=12277918777248309843587770305300491585153&ssr=NC4yMjcuMTcwLjEyOA==&sst=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_15_7)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/126.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjk0ZDU2NzItNWU2NC00MTE4LWJkYzktYmE2OWZjNDMyNjQ4MS0xNzk3Nzg3NzcxMDA3MTEyMy0wMTIyZDFiNjBjYzNlNDRlMWFhMTMiLCJfX3V6bWYiOiI3ZjkwMDAyZDg5Yjc3Zi01ZTM4LTRlOWYtYjM5Yi1hZGM4MWMzMGQ3YTYxLTE3OTc3ODc3NzEwMDcxMTI0LTAwNjBmMjhlMDJmMWQxNDM5ZDcxMyIsInJkIjoicmVkbG9ic3Rlci5jYSJ9"
     ],
-    "cover_problem": null,
+    "cover_problem": "review: logo and wordmark",
     "cover": null,
-    "gallery": []
+    "gallery": [],
+    "review": {
+      "at": "2026-12-21",
+      "key": "da39a3ee5e6b",
+      "rejected": [
+        {
+          "url": "https://www.redlobster.ca/ecomm/images/togo-logo.png",
+          "why": "logo and wordmark"
+        }
+      ]
+    }
   },
   "red-robin-gourmet-burgers-and-brews": {
     "checked_at": "2026-10-24",

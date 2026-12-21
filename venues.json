@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-21-44ba8841",
+ "data_version": "2026-12-21-80a44ae6",
  "venues": [
   {
    "id": "ancora",
@@ -15400,10 +15400,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://www.redlobster.ca/ecomm/images/togo-logo.png",
-    "credit_name": "Red Lobster",
-    "credit_url": "https://www.redlobster.ca/seafood-restaurants/locations/ab/calgary/100-6100-macleod-trail-sw",
-    "source": "official_website"
+    "url": "photos/red-lobster.jpg",
+    "credit_name": "Sandeep Singh Goraya",
+    "credit_url": "https://maps.google.com/maps/contrib/117534506850508434501",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-20",
    "primary_type": "seafood_restaurant",
@@ -15636,12 +15636,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "http://static1.squarespace.com/static/5d02c963f41c850001672cca/t/5d07ee2262a30e0001609ebd/1560800804119/BlueStar_Logo_light.png?format=1500w",
-    "credit_name": "Blue Star Diner",
-    "credit_url": "http://bluestardiner.ca/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-11-20",
    "primary_type": "diner",
    "reservable": true,
