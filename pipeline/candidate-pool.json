@@ -40607,114 +40607,6 @@
     "found_via": "brewery taproom Edgemont North Vancouver",
     "found_at": "2026-12-10"
   },
-  "ChIJU6RdNiN3cVMRSuAZwoqoVvM": {
-    "id": "zenshi-handcrafted-sushi",
-    "name": "ZENSHI Handcrafted Sushi",
-    "website": "https://www.zenshisushi.com/",
-    "formatted_address": "20 McKenzie Towne Ave SE, Calgary, AB",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 50.9172709,
-        "lng": -113.9598328
-      }
-    },
-    "formatted_phone_number": "(403) 257-4343",
-    "places": {
-      "place_id": "ChIJU6RdNiN3cVMRSuAZwoqoVvM",
-      "rating": 5,
-      "user_ratings_total": 1,
-      "price_level": null,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "ZENSHI Handcrafted Sushi",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJU6RdNiN3cVMRSuAZwoqoVvM",
-    "city": "Calgary",
-    "is_bar": false,
-    "found_via": "nearby:50.913,-113.958,700:restaurant",
-    "found_at": "2026-12-20"
-  },
-  "ChIJpyvDw_FncVMRFZxaWnVLYLY": {
-    "id": "monsoon-izakaya-japanese-restaurant-country-hills-location",
-    "name": "Monsoon Izakaya Japanese Restaurant (Country Hills Location)",
-    "website": "https://monsoonizakaya.com/country-hills/",
-    "formatted_address": "388 Country Hills Blvd NE Unit 707, Calgary, AB",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 51.154193,
-        "lng": -114.0669447
-      }
-    },
-    "formatted_phone_number": "(587) 349-3288",
-    "places": {
-      "place_id": "ChIJpyvDw_FncVMRFZxaWnVLYLY",
-      "rating": 4.3,
-      "user_ratings_total": 110,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Monsoon Izakaya Japanese Restaurant (Country Hills Location)",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJpyvDw_FncVMRFZxaWnVLYLY",
-    "city": "Calgary",
-    "is_bar": true,
-    "found_via": "nearby:51.153,-114.064,700:bar",
-    "found_at": "2026-12-20"
-  },
-  "ChIJzcPoNhOZcVMRbeOBx-daxpA": {
-    "id": "rose-of-sharon",
-    "name": "Rose of Sharon",
-    "website": "https://www.roseofsharon-okotoks.com/",
-    "formatted_address": "94 Elizabeth St, Okotoks, AB",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 50.7260166,
-        "lng": -113.9802741
-      }
-    },
-    "formatted_phone_number": "(403) 422-1424",
-    "places": {
-      "place_id": "ChIJzcPoNhOZcVMRbeOBx-daxpA",
-      "rating": 4.9,
-      "user_ratings_total": 434,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Rose of Sharon",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJzcPoNhOZcVMRbeOBx-daxpA",
-    "city": "Okotoks",
-    "is_bar": false,
-    "found_via": "nearby:50.727,-113.975,700:restaurant",
-    "found_at": "2026-12-20"
-  },
   "ChIJ04S7gdVzhlQRTZKXyp77NaI": {
     "id": "the-roxy-cabaret",
     "name": "The Roxy Cabaret",
@@ -42371,42 +42263,6 @@
     "found_via": "nearby:49.29,-123.137,400:bar",
     "found_at": "2026-12-20"
   },
-  "ChIJh4i5u4VzhlQR6ktPRI8yMNI": {
-    "id": "social-house-beachside",
-    "name": "Social House Beachside",
-    "website": "https://socialhouse.bar/",
-    "formatted_address": "1162 Denman St, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.2876068,
-        "lng": -123.14096090000001
-      }
-    },
-    "formatted_phone_number": "(604) 751-0314",
-    "places": {
-      "place_id": "ChIJh4i5u4VzhlQR6ktPRI8yMNI",
-      "rating": 4.9,
-      "user_ratings_total": 16,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Social House Beachside",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJh4i5u4VzhlQR6ktPRI8yMNI",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "nearby:49.29,-123.137,400:bar",
-    "found_at": "2026-12-20"
-  },
   "ChIJoY9oa7RzhlQRkrvyYSSD6Kg": {
     "id": "just-dance",
     "name": "Just Dance",
@@ -43019,42 +42875,6 @@
     "found_via": "nearby:49.262,-123.101,500:bar",
     "found_at": "2026-12-20"
   },
-  "ChIJYczMx-FzhlQRs31Ol0csSVQ": {
-    "id": "fable-diner",
-    "name": "Fable Diner",
-    "website": "http://www.fablediner.com/",
-    "formatted_address": "151 E Broadway, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.263056500000005,
-        "lng": -123.1015395
-      }
-    },
-    "formatted_phone_number": "(778) 655-0518",
-    "places": {
-      "place_id": "ChIJYczMx-FzhlQRs31Ol0csSVQ",
-      "rating": 4.3,
-      "user_ratings_total": 2310,
-      "price_level": 2,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Fable Diner",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJYczMx-FzhlQRs31Ol0csSVQ",
-    "city": "Vancouver",
-    "is_bar": true,
-    "found_via": "nearby:49.262,-123.101,500:bar",
-    "found_at": "2026-12-20"
-  },
   "ChIJh5IG619xhlQRC2qFug3XR8Y": {
     "id": "brassneck-brewery",
     "name": "Brassneck Brewery",
@@ -43554,42 +43374,6 @@
       "synced_at": "2026-12-20"
     },
     "place_id": "ChIJQ9JWfABzhlQRcW4gpy-6uds",
-    "city": "Vancouver",
-    "is_bar": false,
-    "found_via": "nearby:49.27,-123.111,400:restaurant",
-    "found_at": "2026-12-20"
-  },
-  "ChIJ0e8lwmFxhlQRBjcIrg-6Jvs": {
-    "id": "pho-quynh-express",
-    "name": "Pho Quynh Express",
-    "website": "https://phoquynhexpress.com/location/west_2/location/west_2/",
-    "formatted_address": "89 W 2nd Ave, Vancouver, BC",
-    "address_components": null,
-    "geometry": {
-      "location": {
-        "lat": 49.2694286,
-        "lng": -123.10619399999999
-      }
-    },
-    "formatted_phone_number": "(604) 620-5628",
-    "places": {
-      "place_id": "ChIJ0e8lwmFxhlQRBjcIrg-6Jvs",
-      "rating": 3.9,
-      "user_ratings_total": 491,
-      "price_level": 1,
-      "business_status": "OPERATIONAL",
-      "amenities": {
-        "outdoor_seating": null,
-        "serves_cocktails": null,
-        "serves_beer": null,
-        "serves_wine": null,
-        "live_music": null,
-        "good_for_groups": null
-      },
-      "matched_name": "Pho Quynh Express",
-      "synced_at": "2026-12-20"
-    },
-    "place_id": "ChIJ0e8lwmFxhlQRBjcIrg-6Jvs",
     "city": "Vancouver",
     "is_bar": false,
     "found_via": "nearby:49.27,-123.111,400:restaurant",
