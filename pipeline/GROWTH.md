@@ -77,3 +77,4 @@ One row per refresh run (written by `pipeline/refresh.js`).
 | 2026-12-20 | 714 → 715 | 1 | 0 | Social House Beachside |
 | 2026-12-21 | 715 → 715 | 0 | 0 | — |
 | 2026-12-22 | 715 → 715 | 0 | 0 | — |
+| 2026-12-23 | 715 → 715 | 0 | 0 | — |
