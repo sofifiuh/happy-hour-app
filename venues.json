@@ -1,5 +1,5 @@
 {
- "data_version": "2026-12-25-8cdc8a6a",
+ "data_version": "2026-12-25-6b68f067",
  "venues": [
   {
    "id": "ancora",
@@ -6955,16 +6955,9 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://theparlourrestaurants.com/wp-content/uploads/2014/07/2369d4_5579af6e9f574ca2ad0c3cf0e0bf5ae9-mv2_d_8632_5755_s_4_2-2048x1152.jpg",
-     "credit_name": "The Parlour",
-     "credit_url": "https://theparlourrestaurants.com/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "cover_image": {
-    "url": "https://theparlourrestaurants.com/wp-content/uploads/2017/05/pizza-grid-lft-1000x1600.jpg",
+    "url": "https://theparlourrestaurants.com/wp-content/uploads/2014/07/2369d4_5579af6e9f574ca2ad0c3cf0e0bf5ae9-mv2_d_8632_5755_s_4_2-2048x1152.jpg",
     "credit_name": "The Parlour",
     "credit_url": "https://theparlourrestaurants.com/",
     "source": "official_website"
@@ -8265,12 +8258,7 @@
     ]
    },
    "photos": [],
-   "cover_image": {
-    "url": "https://www.alchemybar-kitchen.ca/images/ALCHEMY5.jpg",
-    "credit_name": "Alchemy Bar & Kitchen",
-    "credit_url": "https://www.alchemybar-kitchen.ca/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "happy_hour": {
     "days": [
      0,
@@ -63504,7 +63492,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://dahlia-restaurant.ca/wp-content/uploads/2024/06/about-carousel-4.jpg",
+    "url": "https://dahlia-restaurant.ca/wp-content/uploads/2024/06/about-carousel-1.jpg",
     "credit_name": "Dahlia",
     "credit_url": "https://dahlia-restaurant.ca/",
     "source": "official_website"
@@ -68272,10 +68260,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/664ea0ba3054de67a5e2d38d/t/69d6dc5ce87ead2ceaed6da4/1775688796664/taco-loco9.png?format=1500w",
+    "url": "photos/tacoloco.jpg",
     "credit_name": "TacoLoco",
-    "credit_url": "https://www.tacolocokits.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/100949075331651990184",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "mexican_restaurant",
@@ -70407,18 +70395,6 @@
      "credit_name": "East Van Brewing Company",
      "credit_url": "https://www.eastvanbrewing.com/events",
      "source": "official_website"
-    },
-    {
-     "url": "https://4c08105a5b2c9032e2e8.cdn6.editmysite.com/uploads/b/4c08105a5b2c9032e2e818a91c0b9b51c4974b20caa7c1129532f9c885534ec9/EVB_MainFloorImage_1779931434.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
-     "credit_name": "East Van Brewing Company",
-     "credit_url": "https://www.eastvanbrewing.com/",
-     "source": "official_website"
-    },
-    {
-     "url": "https://4c08105a5b2c9032e2e8.cdn6.editmysite.com/uploads/b/4c08105a5b2c9032e2e818a91c0b9b51c4974b20caa7c1129532f9c885534ec9/EF6255DD-B89C-4206-97DF-4629F880A124_1780436582.JPG?width=2400&optimize=medium&height=480&fit=cover&dpr=1",
-     "credit_name": "East Van Brewing Company",
-     "credit_url": "https://www.eastvanbrewing.com/happy-hour-menu",
-     "source": "official_website"
     }
    ],
    "amenities": {
@@ -70514,10 +70490,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/east-van-brewing-company.jpg",
-    "credit_name": "Rob Siiberg",
-    "credit_url": "https://maps.google.com/maps/contrib/116708327269458990786",
-    "source": "google_places"
+    "url": "https://4c08105a5b2c9032e2e8.cdn6.editmysite.com/uploads/b/4c08105a5b2c9032e2e818a91c0b9b51c4974b20caa7c1129532f9c885534ec9/EVB_MainFloorImage_1779931434.jpg?width=1600&optimize=medium&height=480&fit=cover&dpr=1",
+    "credit_name": "East Van Brewing Company",
+    "credit_url": "https://www.eastvanbrewing.com/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "brewery",
@@ -70871,18 +70847,6 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/6483777b13d0023e9093594c/1aca8ee0-c8b0-45fe-af3f-1ae5fe5681ff/SXR02907%2Bcopy.png",
-     "credit_name": "Way Back Brew Co.",
-     "credit_url": "https://www.waybackbrewco.com/tap-room-new",
-     "source": "official_website"
-    },
-    {
-     "url": "https://video.squarespace-cdn.com/content/v1/6483777b13d0023e9093594c/c1cb6916-2748-4660-a6ed-221b19db997a/thumbnail",
-     "credit_name": "Way Back Brew Co.",
-     "credit_url": "https://www.waybackbrewco.com/",
-     "source": "official_website"
-    },
-    {
      "url": "https://images.squarespace-cdn.com/content/v1/6483777b13d0023e9093594c/9ffec04d-65f5-49f5-bb1c-9669ecb9c51c/SXR02867%2Bcopy.png",
      "credit_name": "Way Back Brew Co.",
      "credit_url": "https://www.waybackbrewco.com/tap-room-new",
@@ -70945,9 +70909,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/6483777b13d0023e9093594c/t/6696fa754b776b2c7ed87b65/1768940232881/Way+Back+Brewing+Logo.jpg?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/6483777b13d0023e9093594c/1aca8ee0-c8b0-45fe-af3f-1ae5fe5681ff/SXR02907%2Bcopy.png",
     "credit_name": "Way Back Brew Co.",
-    "credit_url": "https://www.waybackbrewco.com/",
+    "credit_url": "https://www.waybackbrewco.com/tap-room-new",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -73026,10 +72990,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/698192_b256ced9c04242a8b7c5d5f6a83005bb~mv2.jpg/v1/fill/w_2500,h_1872,al_c/698192_b256ced9c04242a8b7c5d5f6a83005bb~mv2.jpg",
-    "credit_name": "Hoshi Japanese Cuisine",
-    "credit_url": "https://hoshijapanesecuisine.com/",
-    "source": "official_website"
+    "url": "photos/hoshi-japanese-cuisine.jpg",
+    "credit_name": "Phah Sajjaphot",
+    "credit_url": "https://maps.google.com/maps/contrib/107277165672844030479",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "japanese_restaurant",
@@ -73750,10 +73714,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://mercatodiluigi.com/cdn/shop/files/327937603_151672304381132_1083130301921734912_n.jpg?v=1677001976",
+    "url": "photos/mercato-di-luigi-chinatown.jpg",
     "credit_name": "Mercato di Luigi Chinatown",
-    "credit_url": "https://www.mercatodiluigi.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/115543298474456086754",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "italian_restaurant",
@@ -74774,10 +74738,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/6958291df3f62c42463c37e7/t/69582967e49be87856b735f3/1767385447125/MisoTacoLogoNew.png?format=1500w",
+    "url": "photos/miso-taco-cambie.jpg",
     "credit_name": "Miso Taco - Cambie",
-    "credit_url": "https://www.misotaco.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/100824489673425381920",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "restaurant",
@@ -74948,10 +74912,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "https://www.arcanabar.com/images/arcana-og-preview.jpg",
+    "url": "photos/arcana-food-and-spirits.jpg",
     "credit_name": "Arcana Food and Spirits",
-    "credit_url": "https://www.arcanabar.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/115823968450155957629",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "restaurant",
@@ -76666,10 +76630,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/641a48cd52797c3556d18b08/t/6427142c3e3883346d87a8c8/1680282668797/SandcastleLanes-White.png?format=1500w",
+    "url": "photos/sandcastle-bowl-bar-grill.jpg",
     "credit_name": "Sandcastle Bowl Bar & Grill",
-    "credit_url": "http://www.sandcastlelanes.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/112265809690018351423",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "bowling_alley",
@@ -77345,10 +77309,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/5a1f73af8dd04196f96c1a4d/t/5e7bed686b8b1f1cdbcbf417/1585180010022/the+gull+facbeook+logo.jpg?format=1500w",
-    "credit_name": "The Gull Bar and Kitchen",
-    "credit_url": "https://thegull.ca/",
-    "source": "official_website"
+    "url": "photos/the-gull-bar-and-kitchen.jpg",
+    "credit_name": "Daphne A. Yang",
+    "credit_url": "https://maps.google.com/maps/contrib/111131797552340114171",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "restaurant",
@@ -77877,18 +77841,6 @@
      "credit_name": "Back and Forth Bar",
      "credit_url": "https://www.backandforthbar.com/gallery-1",
      "source": "official_website"
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/5892b875d2b857d223033974/1741825615315-MYLEM0WAXCNNEVBM3BTY/IMG_3636.jpg",
-     "credit_name": "Back and Forth Bar",
-     "credit_url": "https://www.backandforthbar.com/gallery-1",
-     "source": "official_website"
-    },
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/5892b875d2b857d223033974/1741825636495-VWR8IKS3Z6SPZ8SWRII6/IMG_3637.jpg",
-     "credit_name": "Back and Forth Bar",
-     "credit_url": "https://www.backandforthbar.com/gallery-1",
-     "source": "official_website"
     }
    ],
    "amenities": {
@@ -77967,10 +77919,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/back-and-forth-bar.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/5892b875d2b857d223033974/1741825636495-VWR8IKS3Z6SPZ8SWRII6/IMG_3637.jpg",
     "credit_name": "Back and Forth Bar",
-    "credit_url": "https://maps.google.com/maps/contrib/102262747681733495778",
-    "source": "google_places"
+    "credit_url": "https://www.backandforthbar.com/gallery-1",
+    "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "bar",
@@ -78308,10 +78260,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/5778360537c581dd7deeddfa/t/57a905f803596e915f8cfd01/1470694906992/barra-logo.png?format=1500w",
+    "url": "photos/barra-41.jpg",
     "credit_name": "Barra 41",
-    "credit_url": "http://www.barra41.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/108447064892600134497",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "cocktail_bar",
@@ -79169,10 +79121,10 @@
     "deals": []
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/6958291df3f62c42463c37e7/t/69582967e49be87856b735f3/1767385447125/MisoTacoLogoNew.png?format=1500w",
-    "credit_name": "Miso Taco - West Pender",
-    "credit_url": "https://misotaco.ca/",
-    "source": "official_website"
+    "url": "photos/miso-taco-west-pender.jpg",
+    "credit_name": "Collector Guy",
+    "credit_url": "https://maps.google.com/maps/contrib/106857209222412542439",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "bar",
@@ -87281,10 +87233,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/583c7a8ab3db2b24515a3ee2/t/624b37e4faf0d468d9ee7e1a/1649096676531/TheBurrow_OwlBadge_Black.png?format=1500w",
+    "url": "photos/the-burrow.jpg",
     "credit_name": "The Burrow",
-    "credit_url": "http://www.theburrowrestaurant.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/113189711558482155361",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "vegetarian_restaurant",
@@ -91637,10 +91589,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9jYXRhbmRmaWRkbGVwdWIuY2FcL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjFcLzA3XC9jcm9wcGVkLW5lb24tY2F0LWNyb3AuanBnP2ZpdD01NjUlMkM1NjUmc3NsPTEiLCJ0eHQiOiJDYXQgJmFtcDsgRmlkZGxlIFB1YiIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjo2Njg3Mjk0M30.QaT0kP8-XDIvEwRnEmvdukXFPYmcsD5euhRX1TotANgMQ",
+    "url": "photos/cat-fiddle-sports-bar-restaurant.jpg",
     "credit_name": "Cat & Fiddle Sports Bar & Restaurant",
-    "credit_url": "http://catandfiddlepub.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/117815940959243415548",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "pub",
@@ -94398,10 +94350,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/8f0180_31aee8bbd4594f27a93dfa4afe55f034%7Emv2.png/v1/fit/w_2500,h_1330,al_c/8f0180_31aee8bbd4594f27a93dfa4afe55f034%7Emv2.png",
-    "credit_name": "Two Parrots Bar & Grill",
-    "credit_url": "http://www.twoparrotsvancouver.com/",
-    "source": "official_website"
+    "url": "photos/two-parrots-bar-grill.jpg",
+    "credit_name": "Angus Praught",
+    "credit_url": "https://maps.google.com/maps/contrib/115367665338872173201",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "bar_and_grill",
@@ -94689,12 +94641,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "https://jimymacspub.com/wp-content/uploads/2022/08/jimy-logo-ball.png",
-    "credit_name": "Jimy Mac's Pub",
-    "credit_url": "http://jimymacspub.com/",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-09-03",
    "primary_type": "pub",
    "reservable": true,
@@ -94809,12 +94756,6 @@
     ]
    },
    "photos": [
-    {
-     "url": "https://kingfisherspub.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-11-at-9.46.33-AM-scaled.jpeg",
-     "credit_name": "Kingfishers Waterfront Bar & Grill",
-     "credit_url": "https://kingfisherspub.com/?utm_campaign=gmb",
-     "source": "official_website"
-    },
     {
      "url": "https://kingfisherspub.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-24-at-12.49.41-AM-scaled.jpeg",
      "credit_name": "Kingfishers Waterfront Bar & Grill",
@@ -94949,9 +94890,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://kingfisherspub.com/wp-content/uploads/2025/01/DOVF_LogoStacked_Pos_Dates-1.png",
+    "url": "https://kingfisherspub.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-11-at-9.46.33-AM-scaled.jpeg",
     "credit_name": "Kingfishers Waterfront Bar & Grill",
-    "credit_url": "http://www.kingfisherspub.com/?utm_campaign=gmb",
+    "credit_url": "https://kingfisherspub.com/?utm_campaign=gmb",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -98893,14 +98834,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://narrowgroup.ca/2020baby/wp-content/uploads/2020/05/narrow-group.jpg",
-     "credit_name": "The Narrow Lounge",
-     "credit_url": "https://narrowgroup.ca/project/the-narrow/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -98996,10 +98930,10 @@
     ]
    },
    "cover_image": {
-    "url": "photos/the-narrow-lounge.jpg",
-    "credit_name": "Elle Lawrence",
-    "credit_url": "https://maps.google.com/maps/contrib/102168049695149635607",
-    "source": "google_places"
+    "url": "https://narrowgroup.ca/2020baby/wp-content/uploads/2020/05/narrow-group.jpg",
+    "credit_name": "The Narrow Lounge",
+    "credit_url": "https://narrowgroup.ca/project/the-narrow/",
+    "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "cocktail_bar",
@@ -100036,10 +99970,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://brewsterspub.ca/wp-content/uploads/2020/03/img-new-2-copyright.png",
+    "url": "photos/brewster-s-sports-pub.jpg",
     "credit_name": "Brewster's Sports Pub",
-    "credit_url": "https://www.brewsterspub.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/116923114269280057131",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -100612,10 +100546,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://thereachpub.ca/wp-content/uploads/2017/07/the-reach-logo-white-mobile.png",
-    "credit_name": "The Reach Neighbourhood Pub & Grill",
-    "credit_url": "http://thereachpub.ca/",
-    "source": "official_website"
+    "url": "photos/the-reach-neighbourhood-pub-grill.jpg",
+    "credit_name": "Corey Reynolds",
+    "credit_url": "https://maps.google.com/maps/contrib/115907647723759069261",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": "bar_and_grill",
@@ -105007,10 +104941,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://elwoods.ca/wp-content/uploads/2021/08/image0.png",
+    "url": "photos/elwoods.jpg",
     "credit_name": "Elwoods",
-    "credit_url": "http://www.elwoods.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/114469932820227043531",
+    "source": "google_places"
    },
    "last_synced_at": "2026-11-18",
    "primary_type": "restaurant",
@@ -105203,10 +105137,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://brownsville.ca/wp-content/uploads/2025/07/Brownsville_Logos_White-e1753652150494.png",
-    "credit_name": "The Brownsville Pub",
-    "credit_url": "https://brownsville.ca/",
-    "source": "official_website"
+    "url": "photos/the-brownsville-pub.jpg",
+    "credit_name": "Mark McFadyen",
+    "credit_url": "https://maps.google.com/maps/contrib/111596576062528897802",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -108944,10 +108878,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://irp.cdn-website.com//1e43ec2c/dms3rep/multi/opt/Jacksonson4th_b%3Aw+logo-f6c9c82e-1920w.png",
-    "credit_name": "Jackson's Resto Butcher",
-    "credit_url": "http://www.jacksonsrestobutcher.com/",
-    "source": "official_website"
+    "url": "photos/jackson-s-resto-butcher.jpg",
+    "credit_name": "Jackson's on 4th",
+    "credit_url": "https://maps.google.com/maps/contrib/113562190628741234599",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -110126,12 +110060,7 @@
      }
     ]
    },
-   "cover_image": {
-    "url": "http://strathconabeer.com/cdn/shop/files/Strathcona-Logo.png?v=1728161361",
-    "credit_name": "Strathcona North",
-    "credit_url": "https://strathconabeer.com/pages/strathcona-north",
-    "source": "official_website"
-   },
+   "cover_image": null,
    "last_synced_at": "2026-10-24",
    "primary_type": null,
    "reservable": null,
@@ -110530,10 +110459,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/850880_130f8407ce374914b2679fe5f346a589%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/850880_130f8407ce374914b2679fe5f346a589%7Emv2.jpg",
+    "url": "photos/the-flapper-lounge.jpg",
     "credit_name": "The Flapper Lounge",
-    "credit_url": "http://www.flapperlounge.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/104255021793944822070",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -110953,10 +110882,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/a752b5_462f46fb705a4bfb86389058c2fd4ef1%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a752b5_462f46fb705a4bfb86389058c2fd4ef1%7Emv2.png",
-    "credit_name": "Stages Bistro & Lounge",
-    "credit_url": "http://www.stagesbistroandlounge.com/",
-    "source": "official_website"
+    "url": "photos/stages-bistro-lounge.jpg",
+    "credit_name": "Godwin C",
+    "credit_url": "https://maps.google.com/maps/contrib/105228349541098182324",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -111146,10 +111075,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://fraserbar.com/wp-content/uploads/2025/07/opengraph-fraserbar.png",
+    "url": "photos/fraser-bar.jpg",
     "credit_name": "Fraser Bar",
-    "credit_url": "https://fraserbar.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/107323887554492320125",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -111369,14 +111298,7 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/664fc1ecbb65052f9d51f1f3/b83555bc-4d32-4dd2-aead-0ab27212b3cb/Mainstay+-+Mar+27-47.jpg",
-     "credit_name": "The Mainstay",
-     "credit_url": "https://www.themainstay.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -113332,9 +113254,15 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/5691aa27df40f361d6f0c093/1559090336944-JENHIZ60JQADB8ETSOJE/20190319_LAbattoir_Gaolers_Connaughton_5329.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/5691aa27df40f361d6f0c093/1652893756198-4IS4DGGC5H5IC7A9DUYF/DSC09455.jpg",
      "credit_name": "L'Abattoir",
      "credit_url": "https://www.labattoir.ca/private-dining",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5691aa27df40f361d6f0c093/1660939719045-X4FG6YXS95AD2BKED0TC/220608_Lab_Milic_7560shrp+copy.jpg",
+     "credit_name": "L'Abattoir",
+     "credit_url": "https://www.labattoir.ca/upcomingdinners",
      "source": "official_website"
     },
     {
@@ -113448,9 +113376,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/5691aa27df40f361d6f0c093/1740322818881-6H25FJNC7TINDXGJJA6C/L%27Abattoir+-+bar+horozontal+-+0Q3A5095.jpg",
+    "url": "http://static1.squarespace.com/static/5691aa27df40f361d6f0c093/t/6a7e27205056bc414d190358/1786652449025/labattoir_est2010__logo_black2.jpg?format=1500w",
     "credit_name": "L'Abattoir",
-    "credit_url": "https://www.labattoir.ca/upcomingdinners",
+    "credit_url": "https://www.labattoir.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -115304,9 +115232,9 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/61185ddde306641394d0d9c2/t/6470e4328029a848778303a1/1685120070402/Ora+King+Salmon+Soba.JPG?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/v1/61185ddde306641394d0d9c2/1709435930120-O0VHF6RXZQSB9481Y8UL/VCW2024%2BLine%2BUp.jpg",
     "credit_name": "Okini Restaurant & Bar",
-    "credit_url": "http://www.okiniyvr.com/",
+    "credit_url": "https://okiniyvr.com/events",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -115515,7 +115443,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg/v1/fill/w_1440,h_1000,al_b,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg",
+    "url": "https://static.wixstatic.com/media/a0d525_eaaae675961e4c7a90c3c43ca2b06494~mv2.jpg/v1/fill/w_1440,h_1200,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a0d525_eaaae675961e4c7a90c3c43ca2b06494~mv2.jpg",
     "credit_name": "Little Mexico Cantina",
     "credit_url": "https://www.littlemexicocantina.ca/",
     "source": "official_website"
@@ -117247,6 +117175,12 @@
    },
    "photos": [
     {
+     "url": "https://farmhouseon10th.com/assets/images/room.jpg",
+     "credit_name": "The Farmhouse",
+     "credit_url": "https://farmhouseon10th.com/",
+     "source": "official_website"
+    },
+    {
      "url": "https://farmhouseon10th.com/assets/images/wine.jpg",
      "credit_name": "The Farmhouse",
      "credit_url": "https://farmhouseon10th.com/",
@@ -117382,7 +117316,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://farmhouseon10th.com/assets/images/room.jpg",
+    "url": "https://farmhouseon10th.com/assets/images/menu.jpg",
     "credit_name": "The Farmhouse",
     "credit_url": "https://farmhouseon10th.com/",
     "source": "official_website"
@@ -117896,10 +117830,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/630e71970bc8ea7374d32eb7/t/6658e8a325f8e350a29ba1c7/1717102755970/FugglesBC-logo-rgb-white-2500px%4072dpi.png?format=1500w",
+    "url": "photos/fuggles-beer-co.jpg",
     "credit_name": "Fuggles Beer Co.",
-    "credit_url": "http://www.fuggles.beer/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/115987893966747965441",
+    "source": "google_places"
    },
    "last_synced_at": "2026-10-25",
    "primary_type": null,
@@ -118552,9 +118486,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/65833e46b62242013a8e05b3/4b294a9d-e377-465b-a030-fe97930af314/1DX_2095.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/65833e46b62242013a8e05b3/a6eea22e-dbf8-4f3a-81ff-f0c83a04b485/Tasting+Room+events.jpg",
     "credit_name": "Trading Post Brewery & Tasting Room",
-    "credit_url": "https://www.tradingpostbrewing.com/brewery-tastingroom",
+    "credit_url": "https://www.tradingpostbrewing.com/upcoming-events",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -118588,7 +118522,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://cerveceria-astilleros.com/cdn/shop/files/IMG_8209.jpg?v=1673907957&width=1500",
+     "credit_name": "La Cervecería Astilleros | Brewery & Craft Beer",
+     "credit_url": "https://cerveceria-astilleros.com/pages/tap-room-food-menu",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -118668,9 +118609,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://cerveceria-astilleros.com/cdn/shop/files/IMG_8209.jpg?v=1673907957&width=1500",
+    "url": "http://cerveceria-astilleros.com/cdn/shop/collections/4A812066-CE40-46B2-AB14-0F5A7A1BC514_1_105_c.jpg?v=1791929117",
     "credit_name": "La Cervecería Astilleros | Brewery & Craft Beer",
-    "credit_url": "https://cerveceria-astilleros.com/pages/tap-room-food-menu",
+    "credit_url": "https://cerveceria-astilleros.com/collections/events-tickets",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -119095,7 +119036,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://irp.cdn-website.com/70ac8689/dms3rep/multi/opt/KV1-1920w.jpg",
+     "credit_name": "Rail & River Bistro",
+     "credit_url": "https://www.railandriversteakandseafood.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -119175,9 +119123,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://irp.cdn-website.com/70ac8689/dms3rep/multi/opt/seafood_platter-1920w.jpg",
+    "url": "https://irp.cdn-website.com/70ac8689/dms3rep/multi/opt/rail_river_bistro_share_image-1920w.jpg",
     "credit_name": "Rail & River Bistro",
-    "credit_url": "https://www.railandriversteakandseafood.com/",
+    "credit_url": "http://www.railandriverbistro.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -120156,10 +120104,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://soiram.ca/img/SoiRambuttriSign.jpg",
-    "credit_name": "Soi ram",
-    "credit_url": "http://soiram.ca/",
-    "source": "official_website"
+    "url": "photos/soi-ram.jpg",
+    "credit_name": "George",
+    "credit_url": "https://maps.google.com/maps/contrib/118143057451268068425",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -122207,9 +122155,9 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/663e672e7e6d3a5a7924d2ff/e6f06343-6932-4b94-8c3d-037ea35ccb04/SOV-TheDistillery-74.jpg",
+     "url": "https://images.squarespace-cdn.com/content/v1/663e672e7e6d3a5a7924d2ff/02ff1efe-0a27-4bf9-8160-a028b72b5034/SOV_whiskyMenu_March2024-17.jpg",
      "credit_name": "Sons of Vancouver Distillery",
-     "credit_url": "https://www.sonsofvancouver.ca/",
+     "credit_url": "https://www.sonsofvancouver.ca/menu-4",
      "source": "official_website"
     }
    ],
@@ -122258,9 +122206,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/663e672e7e6d3a5a7924d2ff/d5018622-3afa-420a-8a14-2b007d61ff7f/SOV2023-Spring-25.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/663e672e7e6d3a5a7924d2ff/e6f06343-6932-4b94-8c3d-037ea35ccb04/SOV-TheDistillery-74.jpg",
     "credit_name": "Sons of Vancouver Distillery",
-    "credit_url": "https://www.sonsofvancouver.ca/menu-4",
+    "credit_url": "https://www.sonsofvancouver.ca/",
     "source": "official_website"
    },
    "last_synced_at": "2026-10-25",
@@ -123338,10 +123286,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://rickysrestaurants.ca/wp-content/uploads/2022/06/Rickys-1807fill-Kbanner.png",
+    "url": "photos/ricky-s-all-day-grill.jpg",
     "credit_name": "Ricky's All Day Grill",
-    "credit_url": "https://rickysrestaurants.ca/locations/cloverdale/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/104169788069454834934",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -124519,7 +124467,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://cdn.prod.website-files.com/69cae6668fe820e7bc2e2f28/6a207d2a102f1fc9e6795788_P1522882.avif",
+    "url": "https://cdn.prod.website-files.com/69cae6668fe820e7bc2e2f28/6a207db794790b69dc207a86_P1500554.avif",
     "credit_name": "Nova Kitchen & Bar",
     "credit_url": "https://www.novarestaurant.ca/",
     "source": "official_website"
@@ -124713,6 +124661,12 @@
    "photos": [
     {
      "url": "https://images.squarespace-cdn.com/content/v1/5e5845c62aa1030a16f53952/eccd888e-de51-4628-8eb5-164bb681c77a/DOM-0597.jpg",
+     "credit_name": "Dominion Bar + Kitchen",
+     "credit_url": "https://www.dominionkitchen.com/our-story",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/5e5845c62aa1030a16f53952/efaa997e-9bc1-473e-bde8-2c1141b78874/DOM-0625.jpg",
      "credit_name": "Dominion Bar + Kitchen",
      "credit_url": "https://www.dominionkitchen.com/our-story",
      "source": "official_website"
@@ -125250,7 +125204,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://meneds.ca/wp-content/uploads/2023/12/meneds-web-photo-pizza-beer-comp.png",
+    "url": "https://meneds.ca/wp-content/uploads/2024/02/meneds-web-logo-header-retina-300x117-1.png",
     "credit_name": "Me-n-Ed's Pizza Parlors",
     "credit_url": "https://meneds.ca/",
     "source": "official_website"
@@ -125567,10 +125521,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://cdn.shopify.com/s/files/1/0578/3217/7832/files/headlogoeatdrinkenjoy.png?height=628&pad_color=ffffff&v=1635455064&width=1200",
+    "url": "photos/sfinaki-greek-taverna.jpg",
     "credit_name": "Sfinaki Greek Taverna",
-    "credit_url": "http://www.sfinaki.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/106044241941404789965",
+    "source": "google_places"
    },
    "last_synced_at": "2026-10-26",
    "primary_type": null,
@@ -126155,9 +126109,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/668344be74bf803cf31ee5c3/ec585632-b345-45de-b6d5-c166f4b713d0/DSC07306.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/668344be74bf803cf31ee5c3/115bc285-58cc-48ce-b0e1-575c6b8dc8df/DSC07403.jpg",
     "credit_name": "Loam Bistro",
-    "credit_url": "https://www.loambistro.ca/",
+    "credit_url": "https://www.loambistro.ca/about",
     "source": "official_website"
    },
    "last_synced_at": "2026-11-14",
@@ -129034,10 +128988,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/683e7aa6fbc1a5266be61daa/t/68469c09cc6de75b44dc6e2f/1749457929370/moth1.png?format=1500w",
-    "credit_name": "Lucia",
-    "credit_url": "https://www.luciaonmain.com/",
-    "source": "official_website"
+    "url": "photos/lucia.jpg",
+    "credit_name": "Byron Sheardown",
+    "credit_url": "https://maps.google.com/maps/contrib/102022222275245034688",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -129506,7 +129460,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg/v1/fill/w_1440,h_933,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg",
+     "credit_name": "Hestia Kitchen + Bar",
+     "credit_url": "https://www.hestiakitchenlab.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": false,
     "gluten_free_options": null,
@@ -129627,7 +129588,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg/v1/fill/w_1440,h_933,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/11062b_c996aa7f864f4893b59aeb454ec36a0cf000.jpg",
+    "url": "https://static.wixstatic.com/media/0400d7_c91bf388e6a149979772073dcda9a94b~mv2.jpg/v1/fill/w_3600,h_3250,q_90,enc_avif,quality_auto/0400d7_c91bf388e6a149979772073dcda9a94b~mv2.jpg",
     "credit_name": "Hestia Kitchen + Bar",
     "credit_url": "https://www.hestiakitchenlab.ca/",
     "source": "official_website"
@@ -129902,7 +129863,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/a87bfc_603b075fa45f468598c71092f05fbec5~mv2.jpg/v1/fill/w_3591,h_1670,fp_0.73_0.6,q_90,enc_avif,quality_auto/a87bfc_603b075fa45f468598c71092f05fbec5~mv2.jpg",
+     "credit_name": "London Pub",
+     "credit_url": "https://www.londonpubvan.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": false,
     "gluten_free_options": null,
@@ -129990,9 +129958,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/a87bfc_6ae2a18004004755afa19caf030b8e85~mv2.jpg/v1/fill/w_3469,h_1614,q_90,enc_avif,quality_auto/a87bfc_6ae2a18004004755afa19caf030b8e85~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/746711_e476f92ae61d4f149f6ee6feab4e4e12~mv2.jpg/v1/fill/w_2500,h_1662,al_c/746711_e476f92ae61d4f149f6ee6feab4e4e12~mv2.jpg",
     "credit_name": "London Pub",
-    "credit_url": "https://www.londonpubvan.com/",
+    "credit_url": "http://londonpubvan.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -130263,7 +130231,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/9fcea2_d360954c73824399af3b18074326204b~mv2.jpg/v1/fill/w_2223,h_1875,q_90,enc_avif,quality_auto/9fcea2_d360954c73824399af3b18074326204b~mv2.jpg",
+     "credit_name": "Sapperton District Taphouse",
+     "credit_url": "https://www.sappertondistricttaphouse.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/9fcea2_f582072cdd034729afec84bfdec84d16~mv2.png/v1/fill/w_1024,h_875,al_c,q_90,enc_avif,quality_auto/9fcea2_f582072cdd034729afec84bfdec84d16~mv2.png",
+     "credit_name": "Sapperton District Taphouse",
+     "credit_url": "https://www.sappertondistricttaphouse.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -130371,9 +130352,9 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/9fcea2_9f033af051e54b0a817f77841a38c5f4~mv2.jpg/v1/fill/w_2500,h_1875,al_c/9fcea2_9f033af051e54b0a817f77841a38c5f4~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/9fcea2_3d3868f8d9cd4331b42c26d2777536f0~mv2.jpg/v1/fill/w_2222,h_1874,q_90,enc_avif,quality_auto/9fcea2_3d3868f8d9cd4331b42c26d2777536f0~mv2.jpg",
     "credit_name": "Sapperton District Taphouse",
-    "credit_url": "http://www.sappertondistricttaphouse.com/",
+    "credit_url": "https://www.sappertondistricttaphouse.com/",
     "source": "official_website"
    },
    "last_synced_at": "2026-09-03",
@@ -133476,7 +133457,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/c2afbc_c8f9dcd4b0614acdbd6ef8800e16ec39f000.jpg/v1/fill/w_1440,h_725,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/c2afbc_c8f9dcd4b0614acdbd6ef8800e16ec39f000.jpg",
+     "credit_name": "Hynes' Irish Pub",
+     "credit_url": "https://www.hynesirishpub.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/c2afbc_3d7564e9794b4cdbbeb2be00d3d8d04f~mv2.jpg/v1/fill/w_720,h_613,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c2afbc_3d7564e9794b4cdbbeb2be00d3d8d04f~mv2.jpg",
+     "credit_name": "Hynes' Irish Pub",
+     "credit_url": "https://www.hynesirishpub.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -133535,7 +133529,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/c2afbc_a8330a4455f242fea45b1aeb0bd81b97~mv2.jpg/v1/fill/w_720,h_544,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c2afbc_a8330a4455f242fea45b1aeb0bd81b97~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/c2afbc_c1681342091340449a1ac722ece737c7~mv2.jpg/v1/fill/w_720,h_524,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c2afbc_c1681342091340449a1ac722ece737c7~mv2.jpg",
     "credit_name": "Hynes' Irish Pub",
     "credit_url": "https://www.hynesirishpub.com/",
     "source": "official_website"
@@ -134400,7 +134394,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "http://static1.squarespace.com/static/67216fb414797f637d0085e6/t/6723c476b6329e78020e175d/1730397302096/Oyster+Bar.jpg?format=1500w",
+     "credit_name": "Bar Bravo",
+     "credit_url": "https://www.bravovancouver.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/67216fb414797f637d0085e6/96b0bc03-c6f6-4c27-9c9d-2e03d761f63b/89127246-1.jpg",
+     "credit_name": "Bar Bravo",
+     "credit_url": "https://www.bravovancouver.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -134713,10 +134720,10 @@
     ]
    },
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/609ac6162013d659830647a8/t/613524ea7a172e50d6c29956/1630872810232/CG-FinalLogo-HandDrawn-3k-TransparentBlue.png?format=1500w",
-    "credit_name": "Collective Goods",
-    "credit_url": "https://www.collectivegoods.ca/",
-    "source": "official_website"
+    "url": "photos/collective-goods.jpg",
+    "credit_name": "Collective Goods Bistro",
+    "credit_url": "https://maps.google.com/maps/contrib/108591311822891271567",
+    "source": "google_places"
    },
    "last_synced_at": "2026-09-03",
    "primary_type": null,
@@ -135983,7 +135990,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/11062b_8afde548d3904e5486ebaf2c5a920dd6~mv2.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_8afde548d3904e5486ebaf2c5a920dd6~mv2.jpg",
+     "credit_name": "Davie Social",
+     "credit_url": "https://www.daviesocial.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -136101,7 +136115,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/b777c5_daa1f482d76245379dbc4ece4de5209d~mv2.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b777c5_daa1f482d76245379dbc4ece4de5209d~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/b777c5_3396126030b44bfd93905807443f6ee8%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/b777c5_3396126030b44bfd93905807443f6ee8%7Emv2.jpg",
     "credit_name": "Davie Social",
     "credit_url": "https://www.daviesocial.ca/",
     "source": "official_website"
@@ -137389,7 +137403,7 @@
    },
    "photos": [
     {
-     "url": "https://cocoricocafe.ca/wp-content/uploads/2025/06/Cocorico-241022.jpg",
+     "url": "https://cocoricocafe.ca/wp-content/uploads/2025/06/Banner-1280x832-1.png",
      "credit_name": "Coco Rico Cafe",
      "credit_url": "https://www.cocoricocafe.ca/",
      "source": "official_website"
@@ -137570,7 +137584,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://cocoricocafe.ca/wp-content/uploads/2025/06/Banner-1280x832-1.png",
+    "url": "https://cocoricocafe.ca/wp-content/uploads/2025/06/Cocorico-241022.jpg",
     "credit_name": "Coco Rico Cafe",
     "credit_url": "https://www.cocoricocafe.ca/",
     "source": "official_website"
@@ -138245,10 +138259,10 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://pizzacomingsoon.com/images/PepEyes.gif",
+    "url": "photos/pizza-coming-soon.jpg",
     "credit_name": "Pizza Coming Soon",
-    "credit_url": "http://pizzacomingsoon.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/114547482930277438464",
+    "source": "google_places"
    },
    "primary_type": null,
    "reservable": null,
@@ -139289,7 +139303,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://cdn.prod.website-files.com/62fea9f2f542729be727d1af/62fea9f2f5427243f127d227_cambie-exterior.avif",
+     "credit_name": "The Cambie Bar & Grill",
+     "credit_url": "https://cambiepubs.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -139500,9 +139521,9 @@
    },
    "last_synced_at": "2026-10-24",
    "cover_image": {
-    "url": "https://cdn.prod.website-files.com/62fea9f2f542729be727d1af/679ab8679ca36805e5855be9_IMG_7703.avif",
+    "url": "https://cdn.prod.website-files.com/62fea9f2f542729be727d1af/6925144e26dafdde14d3a2c2_6916abb8d2861347aa74ab12_691014e720de4e6f3fec889b_CambiePub%25281%2529.avif",
     "credit_name": "The Cambie Bar & Grill",
-    "credit_url": "https://cambiepubs.com/",
+    "credit_url": "http://www.cambiepubs.com/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -139920,7 +139941,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://marcellopizzeria.com/wp-content/uploads/2019/11/MARCELLO_CREATION05_SEP04.png",
+    "url": "https://marcellopizzeria.com/wp-content/uploads/2019/11/MARCELLO_HEADER_01.jpg",
     "credit_name": "Marcello Ristorante & Pizzeria",
     "credit_url": "https://marcellopizzeria.com/",
     "source": "official_website"
@@ -139955,7 +139976,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://cdn.prod.website-files.com/66e4aa1187500023f415575c/66ed18e5db551da37bd0dfa0_2148716315.jpg",
+     "credit_name": "Mangos Kitchen Bar",
+     "credit_url": "https://www.mangosvancouver.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/66e4aa1187500023f415575c/674a1cb167d9965c3ab22c7a__DSC0347%20(1).avif",
+     "credit_name": "Mangos Kitchen Bar",
+     "credit_url": "https://www.mangosvancouver.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -140120,7 +140154,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://cdn.prod.website-files.com/66e4aa1187500023f415575c/674a1cfc67d9965c3ab2978f_IMG_8598.avif",
+    "url": "https://cdn.prod.website-files.com/66e4aa1187500023f415575c/674a1c8cba87c699b9dc1531_5.jpg",
     "credit_name": "Mangos Kitchen Bar",
     "credit_url": "https://www.mangosvancouver.com/",
     "source": "official_website"
@@ -140223,10 +140257,10 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://staugustinesvancouver.com/assets/logo-50782319.png",
-    "credit_name": "St. Augustine's",
-    "credit_url": "http://staugustinesvancouver.com/",
-    "source": "official_website"
+    "url": "photos/st-augustine-s.jpg",
+    "credit_name": "Kevin T",
+    "credit_url": "https://maps.google.com/maps/contrib/114288042566495812069",
+    "source": "google_places"
    },
    "primary_type": null,
    "reservable": null,
@@ -140856,9 +140890,21 @@
    },
    "photos": [
     {
-     "url": "https://images.squarespace-cdn.com/content/v1/5b294ea4c258b4a050850cbc/6c86b1f5-a3d8-44fd-98ca-9d4cbcd3d0df/2022-11-19+19.27.05.JPG",
+     "url": "http://static1.squarespace.com/static/5b294ea4c258b4a050850cbc/t/6b105cf698589b7099f92c75/1796234486936/la-mezcaleria-social.jpg?format=1500w",
      "credit_name": "La Mezcaleria",
-     "credit_url": "https://www.lamezcaleria.ca/full-service-catering-events-and-buy-outs",
+     "credit_url": "https://www.lamezcaleria.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/5b294ea4c258b4a050850cbc/a7d52137-042a-43c8-94cd-c76e3fef94ce/mzweb-n_table.jpg",
+     "credit_name": "La Mezcaleria",
+     "credit_url": "https://www.lamezcaleria.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/5b294ea4c258b4a050850cbc/994b1e9a-5e48-4cd3-9e4d-9013c73208ec/mzweb-n_diabla.jpg",
+     "credit_name": "La Mezcaleria",
+     "credit_url": "https://www.lamezcaleria.ca/",
      "source": "official_website"
     }
    ],
@@ -140990,9 +141036,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/5b294ea4c258b4a050850cbc/t/674e656d6d3dc06fbd267050/1733191027522/5H6A5734.jpg?format=1500w",
+    "url": "https://images.squarespace-cdn.com/content/5b294ea4c258b4a050850cbc/a2c7314d-97f6-4765-8cd7-1db343f2a3bf/mzweb-n_papel.jpg",
     "credit_name": "La Mezcaleria",
-    "credit_url": "http://www.lamezcaleria.ca/",
+    "credit_url": "https://www.lamezcaleria.ca/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -141295,9 +141341,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://www.datocms-assets.com/75587/1664254616-restaurant-toronto-walrus-cocktail-cheers.jpg?auto=format&fit=max&w=1200",
+    "url": "https://www.datocms-assets.com/75587/1663193492-restaurant-vancouver-singsing-patio-server.jpg?auto=format&fit=max&w=1200",
     "credit_name": "Sing Sing Main St",
-    "credit_url": "https://www.freehouse.co/events-booking",
+    "credit_url": "https://www.freehouse.co/locations/sing-sing?utm_source=google&utm_medium=organic&utm_campaign=gmb",
     "source": "official_website"
    },
    "primary_type": null,
@@ -141495,6 +141541,12 @@
      "url": "https://biminis1975.ca/wp-content/uploads/2026/09/DSCF8829-scaled.png",
      "credit_name": "Bimini's Since 1975",
      "credit_url": "https://biminis1975.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://biminis1975.ca/wp-content/uploads/2026/09/corporate-event-venue.jpg",
+     "credit_name": "Bimini's Since 1975",
+     "credit_url": "https://biminis1975.ca/corporate-events-at-biminis/",
      "source": "official_website"
     }
    ],
@@ -141738,14 +141790,7 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [
-    {
-     "url": "https://92d68659ce5e5e8d9368.cdn6.editmysite.com/uploads/b/92d68659ce5e5e8d936829b5b42439726bf1695c218aeb03067d0012374430ee/10_1766279334.png?width=2400&optimize=medium",
-     "credit_name": "Between 2 Buns Burgers",
-     "credit_url": "https://www.between2bunsburgers.ca/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": false,
     "gluten_free_options": null,
@@ -141836,7 +141881,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://92d68659ce5e5e8d9368.cdn6.editmysite.com/uploads/b/92d68659ce5e5e8d936829b5b42439726bf1695c218aeb03067d0012374430ee/2025-12-20_17-16-50_1766279822.jpg?width=2400&dpr=1",
+    "url": "https://92d68659ce5e5e8d9368.cdn6.editmysite.com/uploads/b/92d68659ce5e5e8d936829b5b42439726bf1695c218aeb03067d0012374430ee/10_1766279334.png?width=2400&optimize=medium",
     "credit_name": "Between 2 Buns Burgers",
     "credit_url": "https://www.between2bunsburgers.ca/",
     "source": "official_website"
@@ -141876,6 +141921,12 @@
      "url": "https://www.datocms-assets.com/75587/1664222269-restaurant-vancouver-ballyhoo-appetizers.jpg?auto=format&fit=max&w=1200",
      "credit_name": "The Butcher & Bullock Public House",
      "credit_url": "https://www.freehouse.co/locations",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.datocms-assets.com/75587/1774912998-freehouse-lamplighter-vancouver-pub-square-burger.jpg?auto=format&q=40&dpr=0.25",
+     "credit_name": "The Butcher & Bullock Public House",
+     "credit_url": "https://www.freehouse.co/locations/butcher-and-bullock?utm_source=google&utm_medium=organic&utm_campaign=gmb",
      "source": "official_website"
     }
    ],
@@ -141965,9 +142016,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://www.datocms-assets.com/75587/1664254616-restaurant-toronto-walrus-cocktail-cheers.jpg?auto=format&fit=max&w=1200",
+    "url": "https://www.datocms-assets.com/75587/1663200050-restaurant-vancouver-butcherbullock-neon-sign.jpg?auto=format&fit=max&w=1200",
     "credit_name": "The Butcher & Bullock Public House",
-    "credit_url": "https://www.freehouse.co/events-booking",
+    "credit_url": "https://www.freehouse.co/locations/butcher-and-bullock?utm_source=google&utm_medium=organic&utm_campaign=gmb",
     "source": "official_website"
    },
    "primary_type": null,
@@ -142244,7 +142295,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://www.thecharlatanrestaurant.com/wp-content/uploads/2016/06/spaces-bar-1.jpg",
+    "url": "https://thecharlatanrestaurant.com/wp-content/uploads/2016/06/patio.jpg",
     "credit_name": "The Charlatan",
     "credit_url": "https://thecharlatanrestaurant.com/spaces/",
     "source": "official_website"
@@ -142279,7 +142330,14 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://opushotel.com/media_files/images/Pancakes__Parking.max-1024x1024.jpg",
+     "credit_name": "OPUS Vancouver",
+     "credit_url": "https://opushotel.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -142325,9 +142383,9 @@
    },
    "last_synced_at": "2026-10-29",
    "cover_image": {
-    "url": "https://opushotel.com/media_files/images/34026980.max-1024x1024.jpg",
+    "url": "https://opushotel.com/media_files/images/Superior_King_2.max-1900x1900.jpg",
     "credit_name": "OPUS Vancouver",
-    "credit_url": "https://opushotel.com/",
+    "credit_url": "https://www.opushotel.com/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -142966,10 +143024,10 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "http://forecastcoffee.ca/cdn/shop/files/Forecast_Coffee_Stack.png?v=1671059059",
+    "url": "photos/forecast-coffee-main-street.jpg",
     "credit_name": "Forecast Coffee - Main Street",
-    "credit_url": "http://forecastcoffee.ca/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/113315648918602301082",
+    "source": "google_places"
    },
    "primary_type": null,
    "reservable": null,
@@ -143310,10 +143368,10 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/5d62eac6567e6b00010d19dd/t/68e74597dba01c1c30bced3e/1759987095874/barts+text+logo.png?format=1500w",
+    "url": "photos/bartholomew.jpg",
     "credit_name": "Bartholomew",
-    "credit_url": "https://www.bartholomewbar.com/",
-    "source": "official_website"
+    "credit_url": "https://maps.google.com/maps/contrib/105616840146967823246",
+    "source": "google_places"
    },
    "primary_type": null,
    "reservable": null,
@@ -143582,6 +143640,12 @@
    },
    "photos": [
     {
+     "url": "https://ciderhouserules.ca/wp-content/uploads/2024/01/ciderhouse-full-home.jpg",
+     "credit_name": "The Cider House",
+     "credit_url": "https://ciderhouserules.ca/",
+     "source": "official_website"
+    },
+    {
      "url": "https://ciderhouserules.ca/wp-content/uploads/2024/01/beach-life.jpg",
      "credit_name": "The Cider House",
      "credit_url": "https://ciderhouserules.ca/about/",
@@ -143784,9 +143848,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "http://ciderhouserules.ca/wp-content/uploads/2024/01/ch-brunch-300x300.jpg",
+    "url": "https://ciderhouserules.ca/wp-content/uploads/2024/01/about-2.jpg",
     "credit_name": "The Cider House",
-    "credit_url": "https://ciderhouserules.ca/",
+    "credit_url": "https://ciderhouserules.ca/about/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -143824,6 +143888,18 @@
      "url": "https://static.wixstatic.com/media/746711_02c8e789e3e942748234d8732c622722~mv2.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/746711_02c8e789e3e942748234d8732c622722~mv2.jpg",
      "credit_name": "Bar Corso",
      "credit_url": "https://www.barcorso.ca/our-story",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/ae468d_ee507800d4024a9cbfca3356f3734e0e~mv2.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ae468d_ee507800d4024a9cbfca3356f3734e0e~mv2.jpg",
+     "credit_name": "Bar Corso",
+     "credit_url": "https://www.barcorso.ca/events",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/ae468d_d937d43f297f465fa6aaf2e5b5dcd3aef000.jpg/v1/fill/w_1440,h_660,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/ae468d_d937d43f297f465fa6aaf2e5b5dcd3aef000.jpg",
+     "credit_name": "Bar Corso",
+     "credit_url": "https://www.barcorso.ca/",
      "source": "official_website"
     }
    ],
@@ -143955,9 +144031,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/ae468d_e30363139bd8454c96f851b941527cdd~mv2.png/v1/fill/w_969,h_673,al_c,q_90,enc_avif,quality_auto/ae468d_e30363139bd8454c96f851b941527cdd~mv2.png",
+    "url": "https://static.wixstatic.com/media/ae468d_4c44e75bc3fb439d8e3e6be7af43182d%7Emv2.png/v1/fit/w_2500,h_1330,al_c/ae468d_4c44e75bc3fb439d8e3e6be7af43182d%7Emv2.png",
     "credit_name": "Bar Corso",
-    "credit_url": "https://www.barcorso.ca/",
+    "credit_url": "http://www.barcorso.ca/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -143991,12 +144067,6 @@
     "weekday_text": []
    },
    "photos": [
-    {
-     "url": "https://images.squarespace-cdn.com/content/v1/637bd7471883712f534a69d5/e95c3f55-07e4-4afd-aa17-9866145528ac/Song-1410.jpg",
-     "credit_name": "Song (by Kin Kao)",
-     "credit_url": "https://www.songyvr.com/",
-     "source": "official_website"
-    },
     {
      "url": "https://images.squarespace-cdn.com/content/v1/637bd7471883712f534a69d5/7d8411b1-b5e6-40a2-bfd2-e65d87998e9b/Song-2599.jpg",
      "credit_name": "Song (by Kin Kao)",
@@ -144814,7 +144884,13 @@
    },
    "photos": [
     {
-     "url": "https://static.wixstatic.com/media/a096df_afe26543dec14023b9f96d20621a718b~mv2.jpeg/v1/fill/w_1440,h_621,al_c,q_85,usm_4.00_1.00_0.00,enc_avif,quality_auto/a096df_afe26543dec14023b9f96d20621a718b~mv2.jpeg",
+     "url": "https://static.wixstatic.com/media/a096df_046a559d40df4c198c82e7461b1d17c4~mv2.jpeg/v1/fill/w_720,h_515,al_c,q_85,usm_4.00_1.00_0.00,enc_avif,quality_auto/a096df_046a559d40df4c198c82e7461b1d17c4~mv2.jpeg",
+     "credit_name": "Junction",
+     "credit_url": "https://www.junctionpub.com/menu-1",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/a096df_5128bd1131444311aa9d63d92904c049~mv2.jpg/v1/crop/x_0,y_85,w_2016,h_1344/fill/w_2015,h_1344,al_c,q_90,usm_4.00_1.00_0.00,enc_avif,quality_auto/drag%20race.jpg",
      "credit_name": "Junction",
      "credit_url": "https://www.junctionpub.com/",
      "source": "official_website"
@@ -144914,9 +144990,9 @@
    },
    "last_synced_at": "2026-10-30",
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/a096df_5128bd1131444311aa9d63d92904c049~mv2.jpg/v1/crop/x_0,y_85,w_2016,h_1344/fill/w_2015,h_1344,al_c,q_90,usm_4.00_1.00_0.00,enc_avif,quality_auto/drag%20race.jpg",
+    "url": "https://static.wixstatic.com/media/a096df_afe26543dec14023b9f96d20621a718b~mv2.jpeg/v1/fill/w_720,h_515,al_c,q_85,usm_4.00_1.00_0.00,enc_avif,quality_auto/a096df_afe26543dec14023b9f96d20621a718b~mv2.jpeg",
     "credit_name": "Junction",
-    "credit_url": "https://www.junctionpub.com/",
+    "credit_url": "https://www.junctionpub.com/menu-1",
     "source": "official_website"
    },
    "primary_type": null,
@@ -145706,6 +145782,12 @@
    },
    "photos": [
     {
+     "url": "https://topofvancouver.com/wp-content/uploads/2025/12/Top-of-vancouver-restaurant-fine-dining.png",
+     "credit_name": "Top Of Vancouver Revolving Restaurant",
+     "credit_url": "https://topofvancouver.com/events/",
+     "source": "official_website"
+    },
+    {
      "url": "https://topofvancouver.com/wp-content/uploads/2025/10/top-of-vancouver-restaurant-harbour-tower.png",
      "credit_name": "Top Of Vancouver Revolving Restaurant",
      "credit_url": "https://topofvancouver.com/",
@@ -146415,9 +146497,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://sylviahotel.com/wp-content/uploads/Sylvia_Hotel_FULL-9-1024x683.jpg",
+    "url": "https://sylviahotel.com/wp-content/uploads/slider_2-1.jpeg",
     "credit_name": "Sylvia Hotel, Restaurant and Lounge",
-    "credit_url": "https://sylviahotel.com/history/",
+    "credit_url": "https://sylviahotel.com/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -146601,7 +146683,32 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://www.dibeppe.com/_astro/story-hero.BGAf2i63_Z1gVQYU.webp",
+     "credit_name": "Di Beppe Restaurant",
+     "credit_url": "https://www.dibeppe.com/our-story",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.dibeppe.com/_astro/Copy%20of%20DSC07966.fK8z0BeI_h1CA9.webp",
+     "credit_name": "Di Beppe Restaurant",
+     "credit_url": "https://www.dibeppe.com/happy-hour-menu",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.dibeppe.com/_astro/og.0MdHQWUo_JwISG.jpg",
+     "credit_name": "Di Beppe Restaurant",
+     "credit_url": "https://www.dibeppe.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://www.dibeppe.com/_astro/story-pride.DavJZoVB_ZOxmEJ.webp",
+     "credit_name": "Di Beppe Restaurant",
+     "credit_url": "https://www.dibeppe.com/our-story",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -147185,7 +147292,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://static.wixstatic.com/media/fc95b3_25f219b35cf0403c97839712896abc0ef000.jpg/v1/fill/w_1440,h_1000,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/fc95b3_25f219b35cf0403c97839712896abc0ef000.jpg",
+     "credit_name": "Tableau Bar Bistro",
+     "credit_url": "https://www.tableaubarbistro.com/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://static.wixstatic.com/media/fc95b3_e2a58d78c7914983aa91907cc9f6a36c~mv2.jpg/v1/fill/w_818,h_900,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_5672.jpg",
+     "credit_name": "Tableau Bar Bistro",
+     "credit_url": "https://www.tableaubarbistro.com/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -147328,9 +147448,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/fc95b3_5c9166f2d6454841907ef3fb0d4e9c38~mv2.jpg/v1/fill/w_1440,h_931,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fc95b3_5c9166f2d6454841907ef3fb0d4e9c38~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/fc95b3_19ef881016f849558266b1ef2de2b039%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fc95b3_19ef881016f849558266b1ef2de2b039%7Emv2.jpg",
     "credit_name": "Tableau Bar Bistro",
-    "credit_url": "https://www.tableaubarbistro.com/",
+    "credit_url": "http://tableaubarbistro.com/",
     "source": "official_website"
    },
    "primary_type": null,
@@ -149051,10 +149171,10 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "http://static1.squarespace.com/static/671af9d0bc57847c268ffd6c/t/672d9aaadb431b2e123f458d/1731041962507/Zoomak+Side+Sign+Logo_Logo+copy.png?format=1500w",
-    "credit_name": "Zoomak Korean Tavern",
-    "credit_url": "http://zoomakyvr.com/",
-    "source": "official_website"
+    "url": "photos/zoomak-korean-tavern.jpg",
+    "credit_name": "Joyce Chen",
+    "credit_url": "https://maps.google.com/maps/contrib/110857504028409768647",
+    "source": "google_places"
    },
    "primary_type": null,
    "reservable": null,
@@ -151136,7 +151256,20 @@
    "opening_hours": {
     "weekday_text": []
    },
-   "photos": [],
+   "photos": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/690fdab96331267ef7e86a2f/90a43f05-438a-4c62-87d1-87b61db27485/M+%26+R+Holiday+Mini-3.jpg",
+     "credit_name": "Six Acres",
+     "credit_url": "https://www.sixacres.ca/",
+     "source": "official_website"
+    },
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/690fdab96331267ef7e86a2f/1762646723572-8TTEG2O1MUTYF2FYNXDF/Goda+Recorded-12.jpg",
+     "credit_name": "Six Acres",
+     "credit_url": "https://www.sixacres.ca/",
+     "source": "official_website"
+    }
+   ],
    "amenities": {
     "outdoor_seating": true,
     "gluten_free_options": null,
@@ -151284,7 +151417,7 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://images.squarespace-cdn.com/content/v1/690fdab96331267ef7e86a2f/1762646723553-PEA64QVZTQ3ZKQ7MCHLV/sa-1.jpg",
+    "url": "http://static1.squarespace.com/static/690fdab96331267ef7e86a2f/t/690fdac76331267ef7e86c07/1757000454899/6A-Kitchen-and-Bar.png?format=1500w",
     "credit_name": "Six Acres",
     "credit_url": "https://www.sixacres.ca/",
     "source": "official_website"
@@ -151391,9 +151524,9 @@
    },
    "last_synced_at": "2026-09-03",
    "cover_image": {
-    "url": "https://static.wixstatic.com/media/61f744_4fbc234697984553a063ebd155f34d3d~mv2.jpg/v1/fill/w_818,h_546,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/61f744_4fbc234697984553a063ebd155f34d3d~mv2.jpg",
+    "url": "https://static.wixstatic.com/media/61f744_9c7da82f770e41c19a98eef5a773dee7%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/61f744_9c7da82f770e41c19a98eef5a773dee7%7Emv2.jpg",
     "credit_name": "The Boxcar",
-    "credit_url": "https://www.boxcarvancouver.com/",
+    "credit_url": "https://www.boxcarvancouver.com",
     "source": "official_website"
    },
    "primary_type": null,
