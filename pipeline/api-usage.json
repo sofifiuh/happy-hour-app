@@ -21,10 +21,6 @@
     "details_enterprise": 393
   },
   "daily": {
-    "2026-12-13": {
-      "text_enterprise": 1,
-      "nearby_enterprise": 0
-    },
     "2026-12-14": {
       "text_enterprise": 1,
       "nearby_enterprise": 0
@@ -78,6 +74,10 @@
       "nearby_enterprise": 0
     },
     "2026-12-27": {
+      "text_enterprise": 0,
+      "nearby_enterprise": 0
+    },
+    "2026-12-28": {
       "text_enterprise": 0,
       "nearby_enterprise": 0
     }
