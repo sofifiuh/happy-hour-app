@@ -1,5 +1,5 @@
 {
- "data_version": "2027-01-01-96b1a2e8",
+ "data_version": "2027-01-01-2a5b1be7",
  "venues": [
   {
    "id": "ancora",
@@ -15137,7 +15137,7 @@
     ]
    },
    "cover_image": {
-    "url": "https://walnutgrovepubandbistro.ca/img/night-packed.jpg",
+    "url": "https://walnutgrovepubandbistro.ca/img/p-longtable.jpg",
     "credit_name": "Walnut Grove Pub & Bistro",
     "credit_url": "https://walnutgrovepubandbistro.ca/",
     "source": "official_website"
@@ -16549,20 +16549,7 @@
      }
     ]
    },
-   "photos": [
-    {
-     "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-5.webp",
-     "credit_name": "Lorette Brasserie",
-     "credit_url": "https://lorettebrasserie.com/",
-     "source": "official_website"
-    },
-    {
-     "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-restaurant-seating.jpg",
-     "credit_name": "Lorette Brasserie",
-     "credit_url": "https://lorettebrasserie.com/",
-     "source": "official_website"
-    }
-   ],
+   "photos": [],
    "amenities": {
     "outdoor_seating": null,
     "gluten_free_options": null,
@@ -16646,10 +16633,10 @@
     ]
    },
    "cover_image": {
-    "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-guests.jpg",
-    "credit_name": "Lorette Brasserie",
-    "credit_url": "https://lorettebrasserie.com/about/",
-    "source": "official_website"
+    "url": "photos/lorette-brasserie.jpg",
+    "credit_name": "PJLife",
+    "credit_url": "https://maps.google.com/maps/contrib/109897106554402829848",
+    "source": "google_places"
    },
    "last_synced_at": "2026-12-20",
    "primary_type": "restaurant",

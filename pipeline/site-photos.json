@@ -13670,11 +13670,9 @@
     }
   },
   "kildares-ale-house": {
-    "checked_at": "2026-12-02",
-    "pages": [
-      "https://kildares.ca/"
-    ],
-    "cover_problem": null,
+    "checked_at": "2027-01-01",
+    "error": "page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"http://www.kildares.ca/\", waiting until \"domcontentloaded\"\n",
+    "pages": [],
     "cover": null,
     "gallery": []
   },
@@ -15616,50 +15614,13 @@
     }
   },
   "lorette-brasserie": {
-    "checked_at": "2026-12-02",
+    "checked_at": "2027-01-01",
     "pages": [
-      "https://lorettebrasserie.com/",
-      "https://lorettebrasserie.com/about/"
+      "https://lorettebrasserie.com/"
     ],
-    "cover_problem": "review: a better photo",
-    "cover": {
-      "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-guests.jpg",
-      "page": "https://lorettebrasserie.com/about/",
-      "w": 834,
-      "h": 991
-    },
-    "gallery": [
-      {
-        "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-5.webp",
-        "page": "https://lorettebrasserie.com/",
-        "w": 2000,
-        "h": 1333
-      },
-      {
-        "url": "https://lorettebrasserie.com/wp-content/uploads/2025/04/lorette-restaurant-seating.jpg",
-        "page": "https://lorettebrasserie.com/",
-        "w": 2048,
-        "h": 1152
-      }
-    ],
-    "review": {
-      "at": "2026-12-02",
-      "key": "e97c3eff35d7",
-      "rejected": [
-        {
-          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/lorette_head-chef_shane.webp",
-          "why": "chef portrait"
-        },
-        {
-          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/20240424_lorette_teasers-6.webp",
-          "why": "black and white"
-        },
-        {
-          "url": "https://lorettebrasserie.com/wp-content/uploads/2025/08/lorette-header-2.jpg",
-          "why": "near-duplicate of photo4"
-        }
-      ]
-    }
+    "cover_problem": "unreadable",
+    "cover": null,
+    "gallery": []
   },
   "los-cuervos-taqueria-cantina": {
     "checked_at": "2026-10-24",
@@ -33040,29 +33001,28 @@
     }
   },
   "walnut-grove-pub-bistro": {
-    "checked_at": "2026-12-02",
+    "checked_at": "2027-01-01",
     "pages": [
       "https://walnutgrovepubandbistro.ca/"
     ],
-    "cover_problem": "shape",
-    "cover": {
-      "url": "https://walnutgrovepubandbistro.ca/img/night-packed.jpg",
-      "page": "https://walnutgrovepubandbistro.ca/",
-      "w": 2200,
-      "h": 1467
-    },
+    "cover_problem": null,
+    "cover": null,
     "gallery": [],
     "review": {
-      "at": "2026-12-02",
+      "at": "2027-01-01",
       "key": "46135eebf89a",
       "rejected": [
         {
+          "url": "https://walnutgrovepubandbistro.ca/img/night-packed.jpg",
+          "why": "group event photo with people as primary subject"
+        },
+        {
           "url": "https://walnutgrovepubandbistro.ca/img/night-karaoke.jpg",
-          "why": "people performance as primary subject"
+          "why": "people portrait performing karaoke"
         },
         {
           "url": "https://walnutgrovepubandbistro.ca/img/night-cheers.jpg",
-          "why": "close-up of people/hands as primary subject"
+          "why": "close-up of people with drinks - people as primary subject"
         }
       ]
     }
